@@ -41,6 +41,25 @@
   const releaseName = (r) => 'Release ' + r + (releaseDates[r] ? ', ' + releaseDates[r] : '');
   const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+  // ---------- top findings: files ranked by hand ("top", "top_group", "top_reason" in files.json) ----------
+  let topOnly = false;
+  /** Label in the reader's language (i18n/translations.js), or the English fallback. */
+  const tr = (key, fallback) => {
+    if (typeof t !== 'function') return fallback;
+    const v = t(key);
+    return v && v !== key ? v : fallback;
+  };
+  // The four headings, in this order. A file's top_group is matched by its key words, so small wording changes still sort.
+  const GROUPS = [
+    { key: 'topGroupSensors', en: 'Unexplained, several sensors', test: /sensor/i },
+    { key: 'topGroupWitnesses', en: 'Unexplained, trained witnesses', test: /witness/i },
+    { key: 'topGroupVerdict', en: 'Key official verdict', test: /verdict|official/i },
+    { key: 'topGroupClaim', en: 'Big claim, weak evidence', test: /claim|weak/i },
+  ];
+  const isTop = (f) => f.top != null && f.top !== '' && !Number.isNaN(Number(f.top));
+  const groupNo = (f) => { const i = GROUPS.findIndex((g) => g.test.test(String(f.top_group || ''))); return i < 0 ? GROUPS.length : i; };
+  const groupName = (f) => { const i = groupNo(f); return i < GROUPS.length ? tr(GROUPS[i].key, GROUPS[i].en) : (f.top_group || tr('topGroupOther', 'Other')); };
+
   /** Search words from the box: lower case, common words left out. */
   function parseQuery(q) {
     return (q.match(/[a-z0-9][a-z0-9'’-]*[a-z0-9]|[a-z0-9]/gi) || []).map(norm)
@@ -135,6 +154,14 @@
       vals.forEach(([v, n]) => { const o = el('option', null, (key === 'release' ? releaseName(v) : v) + ' (' + n + ')'); o.value = v; sel.append(o); });
       if (key === 'verdict') $('#verdictBox').hidden = !vals.length;
     });
+    const tops = files.filter(isTop).length;          // the toggle appears once the data has top findings
+    $('#topToggle').hidden = !tops;
+    $('#lgTop').hidden = !tops;
+  }
+
+  function setTop(on) {
+    topOnly = on && !$('#topToggle').hidden;
+    $('#topToggle').setAttribute('aria-pressed', String(topOnly));
   }
 
   function readUrl() {
@@ -144,6 +171,7 @@
       const sel = $('#f-' + k), v = u.get(k) || '';
       sel.value = [...sel.options].some((o) => o.value === v) ? v : '';
     });
+    setTop(u.get('top') === '1');
     setView(u.get('view') === 'graph' ? 'graph' : 'list', false);
   }
 
@@ -152,6 +180,7 @@
     const q = $('#q').value.trim();
     if (q) u.set('q', q);
     FILTERS.forEach((k) => { const v = $('#f-' + k).value; if (v) u.set(k, v); });
+    if (topOnly) u.set('top', '1');
     if (view === 'graph') u.set('view', 'graph');
     const s = u.toString();
     const url = location.pathname + (s ? '?' + s : '') + location.hash;
@@ -165,7 +194,8 @@
     terms = parseQuery(q);
     const want = {};
     FILTERS.forEach((k) => { want[k] = $('#f-' + k).value; });
-    let pool = files.filter((f) => FILTERS.every((k) => !want[k] || (k === 'decade' ? f._decade : f[k]) === want[k]));
+    let pool = files.filter((f) => FILTERS.every((k) => !want[k] || (k === 'decade' ? f._decade : f[k]) === want[k]) &&
+      (!topOnly || isTop(f)));
 
     const hits = new Map();                          // file number -> {score, page}
     if (terms.length) {
@@ -189,11 +219,12 @@
       pool.sort((a, b) => String(b.release_date || '').localeCompare(String(a.release_date || '')) ||
         String(a.doc_date || '').localeCompare(String(b.doc_date || '')));
     }
+    if (topOnly) pool.sort((a, b) => groupNo(a) - groupNo(b) || Number(a.top) - Number(b.top));   // under each heading, by rank
     results = pool.map((f) => ({ f, page: hits.has(f._n) ? hits.get(f._n).page : null }));
     shown = 0;
     $('#results').replaceChildren();
     const filtered = FILTERS.some((k) => want[k]);
-    status(results.length + ' of ' + files.length + ' files' +
+    status(results.length + (topOnly ? ' top findings' : ' of ' + files.length + ' files') +
       (terms.length ? ' match "' + q + '"' : '') + (filtered ? ' (filtered)' : '') +
       (q && !terms.length ? ' — those words are too common to search on their own' : ''));
     if (!results.length) $('#results').append(el('p', 'empty', 'No files match. Try fewer words, or clear a filter.'));
@@ -202,8 +233,16 @@
 
   function showMore() {
     const box = $('#results');
-    const next = results.slice(shown, shown + PAGE);
-    next.forEach((r) => box.append(card(r)));
+    const next = topOnly ? results.slice(shown) : results.slice(shown, shown + PAGE);   // top findings: all at once
+    next.forEach((r, i) => {
+      const prev = shown + i ? results[shown + i - 1].f : null;
+      if (topOnly && (!prev || groupNo(prev) !== groupNo(r.f))) {
+        const h = el('h3', 'group-head', groupName(r.f));
+        h.append(el('span', 'n', '(' + results.filter((x) => groupNo(x.f) === groupNo(r.f)).length + ')'));
+        box.append(h);
+      }
+      box.append(card(r));
+    });
     shown += next.length;
     $('#more').hidden = shown >= results.length;
     $('#more').textContent = 'Show ' + Math.min(PAGE, results.length - shown) + ' more';
@@ -229,12 +268,26 @@
     return links;
   }
 
+  /** "⭐ Top finding #3 · Unexplained, several sensors" and why it was picked. */
+  function topBox(f) {
+    const box = el('div', 'topbox');
+    box.append(el('span', 'rank', '⭐ ' + tr('topRank', 'Top finding') + ' #' + f.top), el('span', 'group', groupName(f)));
+    if (f.top_reason) {
+      const why = el('span', 'why');
+      why.append(el('b', null, tr('topWhy', 'Why it stands out') + ': '));
+      highlight(why, String(f.top_reason));
+      box.append(why);
+    }
+    return box;
+  }
+
   function card(r) {
     const f = r.f;
-    const div = el('article', 'result');
+    const div = el('article', isTop(f) ? 'result top' : 'result');
     const h = el('h2');
     highlight(h, f.title || f.id);
     div.append(h);
+    if (isTop(f)) div.append(topBox(f));
     const meta = el('div', 'meta', [f.agency, f.release && releaseName(f.release), f.doc_date && 'document dated ' + f.doc_date, f.type,
       f.pages && f.pages + ' pages', f.verdict && 'verdict: ' + f.verdict].filter(Boolean).join(' · '));
     meta.append(el('br'));
@@ -343,7 +396,11 @@
     const add = (id, label, kind, extra) => { if (!nodes.has(id)) nodes.set(id, Object.assign({ id, label, kind, ...KINDS[kind], files: [] }, extra)); return nodes.get(id); };
     pick.forEach((f) => {
       const fid = 'f:' + f.id;
-      add(fid, '', 'file', { title: f.title || f.id, file: f });       // file names show on hover, so the shapes stay readable
+      // file names show on hover, so the shapes stay readable. Top findings: bigger, thick yellow border and a "⭐ N" label.
+      add(fid, isTop(f) ? '⭐ ' + f.top : '', 'file', isTop(f)
+        ? { title: '⭐ #' + f.top + ' ' + (f.title || f.id), file: f, size: 13, borderWidth: 4, borderWidthSelected: 5,
+            color: { background: '#8b949e', border: '#e3b341' }, font: { color: '#e3b341', size: 13, strokeWidth: 3, strokeColor: '#0d1117' } }
+        : { title: f.title || f.id, file: f });
       const link = (id, label, kind) => { const n = add(id, label, kind); n.files.push(f); edges.push({ from: fid, to: id }); };
       if (f.agency) link('a:' + f.agency, f.agency, 'agency');
       if (f.release) link('r:' + f.release, releaseName(f.release), 'release');
@@ -370,6 +427,7 @@
     if (n.kind === 'file') {
       const f = n.file;
       side.append(el('h3', null, f.title || f.id), el('p', 'meta', [f.agency, f.release && releaseName(f.release), f.doc_date].filter(Boolean).join(' · ')));
+      if (isTop(f)) side.append(topBox(f));
       if (f.summary) side.append(el('p', 'summary', f.summary.slice(0, 500)));
       side.append(linkRow(f, null));
       return;
@@ -403,7 +461,10 @@
     }
     $('#q').addEventListener('input', onType);
     FILTERS.forEach((k) => $('#f-' + k).addEventListener('change', () => { writeUrl(true); search(); }));
-    $('#clear').addEventListener('click', () => { $('#q').value = ''; FILTERS.forEach((k) => { $('#f-' + k).value = ''; }); writeUrl(true); search(); });
+    $('#clear').addEventListener('click', () => { $('#q').value = ''; FILTERS.forEach((k) => { $('#f-' + k).value = ''; }); setTop(false); writeUrl(true); search(); });
+    $('#topToggle').addEventListener('click', () => { setTop(!topOnly); writeUrl(true); search(); });
+    // The language switcher only relabels marked elements; redraw so the group headings follow the new language.
+    $('#languageSwitcherContainer').addEventListener('change', () => setTimeout(() => { if (files.length) search(); }, 0));
     $('#more').addEventListener('click', showMore);
     $('#viewList').addEventListener('click', () => setView('list'));
     $('#viewGraph').addEventListener('click', () => setView('graph'));

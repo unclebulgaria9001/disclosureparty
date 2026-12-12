@@ -93,6 +93,17 @@
         mark { background: rgba(227, 179, 65, 0.35); color: #fff; border-bottom: 2px solid var(--yellow); padding: 0 1px; }
         mark.current { background: rgba(219, 97, 162, 0.45); border-bottom-color: var(--magenta); }
         #more { margin: 16px auto; display: block; }
+        /* top findings: a star, a label and a thick yellow edge, so colour is never the only signal */
+        .top-toggle[aria-pressed="true"] { border: 2px solid var(--yellow); box-shadow: inset 0 -3px 0 var(--yellow); font-weight: 600; }
+        .result.top { border-left: 8px double var(--yellow); }
+        .topbox { margin: 4px 0 10px; padding: 8px 10px; background: rgba(227, 179, 65, 0.08); border: 1px dashed var(--yellow); border-radius: 6px; font-size: 14px; }
+        .topbox .rank { color: var(--yellow); font-weight: 700; margin-right: 8px; }
+        .topbox .group { color: var(--text); }
+        .topbox .why { display: block; margin-top: 4px; line-height: 1.5; }
+        .topbox .why b { color: var(--yellow); }
+        .group-head { font-size: 18px; color: #e6edf3; margin: 26px 0 4px; padding-bottom: 6px; border-bottom: 2px solid var(--yellow); }
+        .group-head .n { color: var(--dim); font-weight: 400; font-size: 14px; margin-left: 6px; }
+        .lg-top::before { content: "⭐"; }
         .empty { color: var(--dim); padding: 30px 0; text-align: center; }
 
         /* graph */
@@ -165,6 +176,8 @@
             <label>Decade of the document <select id="f-decade"><option value="">any decade</option></select></label>
             <label>Kind of file <select id="f-type"><option value="">any kind</option></select></label>
             <label id="verdictBox" hidden>Verdict <select id="f-verdict"><option value="">any verdict</option></select></label>
+            <button id="topToggle" class="btn top-toggle" type="button" aria-pressed="false" hidden
+                    title="Show only the files picked as the most important, grouped and in rank order" data-i18n="topFindings">⭐ Top findings</button>
             <button id="clear" class="btn" type="button">Clear search</button>
         </div>
         <p id="status" role="status">Loading the file list…</p>
@@ -180,6 +193,7 @@
             <div class="legend">
                 <span class="lg-file">a file</span><span class="lg-agency">agency</span><span class="lg-release">release</span>
                 <span class="lg-place">place</span><span class="lg-event">chronology event</span>
+                <span class="lg-top" id="lgTop" hidden>top finding (bigger, thick border)</span>
             </div>
             <div id="graph"></div>
         </div>
