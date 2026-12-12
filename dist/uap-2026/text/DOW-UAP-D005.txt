@@ -1,0 +1,29 @@
+=== page 1 ===
+1.4（
+a
+
+=== page 2 ===
+1.4(a
+a
+
+=== page 3 ===
+1.4(a
+a
+
+=== page 4 ===
+1.4(a
+a
+
+=== page 5 ===
+1.4(a)
+GENTEXT/UAP
+1.4(a)  WAS 40KNOTSAT FL160TOFL170.UAPSPEEDREMAINEDCONSTANT.
+
+=== page 6 ===
+1.4(a)
+GENTEXT/UAP 
+• Description: (S//REL) AT 2243Z, 1.4(a) OBSERVED 2X POSS UAPS IVO 35TQK1580995057. 
+VELOCITY WAS ESTIMATED AT 278 KNOTS. UAPS INCREASED SPEED AND CHANGED 
+DIRECTION TOWARDS THE SOUTH. 
+(b) (6)
+1.4(a)

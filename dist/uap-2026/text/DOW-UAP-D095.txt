@@ -1,0 +1,2001 @@
+=== page 1 ===
+CADET
+UNIDENTIPIED FLYDT OBJRCT (UFO
+INT2-2-7
+DECLASSIFIED
+Authority:
+NND 974373
+BestPossibleImage
+NW91198Docld:34745775
+Page 222
+
+=== page 2 ===
+品3-7
+SEORET
+AIR TECHNICAL INTELLIGENCE CENTER
+WRIGHT-PATTERSON AIR FORCE BASE
+OHIO
+17 January 1955
+Major General John A. Samford
+Director of Intelligence
+Headquarters,USAF
+Washington 25,D.C.
+Dear General Samford:
+I thought you might be interested in what is being done in the mat-
+ter of the A. V. Roe (Canada) Project Y-2 (Secret) which we dis-
+cussed recently and the subject of which was recently given pop-
+ular" treatment in the AID.
+We have been thoroughly briefed by the Bombardment Aircraft Divi-
+sion, Director of Weapons Systems Operations,WADC,on their
+present knowledge.This Division of WADC has issued a one-year
+study contract,dated 29 December 1954,to A.V.Roe,Canada,on
+subject project. This study will attempt to develop sufficient ana-
+lytical, design and test data to determine the practicability ofutiliz-
+ing the well known design principles which are employed,in the pro-
+posed vehicle.
+As you know, we feel very strongly that some truly factual data
+must be obtained to correct (or substantiate) the picture so far pre-
+sented on this device by the Press and by the Air Intelligence Di-
+gest,a picture which doubtless provides comfort and support to
+popular writers on the subject.
+Accordingly,we have initiated a joint WADC/ATIC project which
+will result in a Technical Report to be ready 15 February l955.
+This report will assemble all available information on the subject
+and will present such conclusions as can safely be drawn, this far
+ahead of the A.V.Roe study.It will be forwarded to you, without
+delay, upon completion.
+Sincerely,
+hrWauata
+HAROLD E.WATSON
+Brigadier General,USAF
+Commander
+SEORET
+T55-0663
+NW91198Doclld:34745775
+Page 233
+
+=== page 3 ===
+f , 
+DEPARTMENT OF THE AIR FORCE 
+Head.quarters United States Air Force 
+Washington 25 1 D. C. 
+SCIENTIFIC ADVISORY BOARD TO THE CHIEF OF STAFF, tJSAF' 
+scn;NrIFIC ADVISORY BOARD :REPORT ON AVRO 
+PROJECT Y2 
+~ 
+Novembex· 1951+ 
+----------:" 
+This document consists of ______ pages 
+Copy Number~-- of _,l.1,, ··- copies. 
+0 ECRB±'
+
+=== page 4 ===
+.... 
+. 
+, 
+t 
+DEPARTMENT OF TBE AIR FORCE 
+Head.quarters United States Air Foree 
+Washington 25, D. C. 
+10 December 1954 
+Lieutenant General Donald I .. Pu·tt 
+Deputy Chiet of Staff, Development 
+Headquarters United States Air Force 
+Washington, D. C.. 
+Dear Don: 
+In response to your request tor BAB commen·t,s on the Avco 
+"Saucer'' project, the SAB baa taken the following action: 
+The Aircraft and Propulsion Panels were brieted on September 
+28 ·by represente.tivea ot Bq. ARDC, at ·the time of the Fall meet~j.ng 
+of the Board in Omaha. 
+The tentat:ive conclusions ot bo·tb panels 
+immediately atter this briefing were to the ettect that th.is pro­
+.Ject warranted no more than limited support. l!oveve:r, to assu1·e 
+·thoro\lgb. consideration ot this project, I requested rt:?presentatives 
+of these two panels to supplement. the briefings given 'to -them at 
+~ 
+by a. Tisi·t to A. V. Roe- Canada Ltd., Malton., Ontario. 
+With the advice of Clark Millikan and Dean Soderberg., a select 
+committee ,ms choaen to conclude this study. It was c~sed ot 
+Dean Soderberg, Chairman of the Propulsion Panel and senior member 
+o'f the group; Professor Markham, of the Aircraft Panel; and Mr .. 
+Donovan, who has been serving both as a member or 'the Aircraft Panel 
+and as lie..:I.son member with the Propulsi,on Panel. 
+The attached report ot this ,group is ~orwarded with my «.PPt•oval, 
+representing the results ot the SAB's ccapleted study. 
+Sincerely, 
+/a/ 
+J. H. DOOLr.rTLE 
+Actins Chairman 
+Scient.itic Advisory Board 
+Office ot the Chief of Sta.ff 
+Inclosure 
+• 
+S E C Ft B 'f
+-
+
+=== page 5 ===
+ORCRET
+December 6,1954
+Goneral Jamos H.Doolittle,Aoting Chairman
+Scientific Adviaory Board
+Offico of the Chier of Staff
+Headquarters Uaited States Air Forco
+Waahington, D。 0.
+Dear General Doolittlo:
+At your roqueat we conatituted ourselves an ad hoc group to con-
+clude the studies oc the A.V. Roo Company projeot Y2, which vas pro-
+sented to the Solentific Advisory Board at the Omaha mestings in Sop-
+tember ol this year. We viaited tho A.V. Roo Company in Toronto on
+November 17 and 18.  Artor considering the information availablo to
+us, we pronont tho folloving report.
+We viah to comnend the ofriciale of the A. V. Roo Coupany for a
+most courteous and vell-planned racoption, meking the fullest possi-
+ble use of the available timo
+The Y2 is an airplane of circular plan form, originally built up
+around a radial flow turbojot with the cxhaust capable of being do-
+        
+the ground. The airplane ie designed for suparsonic flight at high
+altitudo,under which condition the exhaua Jot is directed horizont
+ally roarwards. Tbe air is taken in vertically from the above for
+SIUOBO
+NW91198Docld:34745775
+Page236
+
+=== page 6 ===
+hovering; for level flight the intake is changed to a normal
+Crontal inlet by a set of slides and doors. In later versiona the
+       
+turbojeta of conventional type. Thia modification was originally
+considerod as an intermediato veraion which might simplify the devel-
+opmont procodurea, but ae the radial engine has boen more realisti-
+cally appraised,it is nov looked upon as an alternative form of
+squal promise.
+It is evident thet tha invention involves a whole array of for-
+midable problems of research ana developmont. Even in the smallest
+versions the outer dianoter of the radial flow turbine ie about
+twenty feet. The entire rotor must be supported on air bearings in
+the radial as well as the axial direotion, and it is evident that
+The desigm requires that very large air flov (a minimua of about
+on the inlet as vell as on the outlet side.The problems of stability
+in hovering, in forward flight, and in the transition betveen the two
+modes naturally demand considerable attention. The many etructural
+problems of an unconventional nature likevise require much study.It
+is ovident, even with only a casual study, that the process of devel-
+opmant would be lengthy and costly in tho eztreme, oven by present
+atandards in military aircraft. The justification for entering into
+RRT
+SLORR
+NW91198Doclld.34745775
+Page 237
+
+=== page 7 ===
+SBORET
+Buch an undertaking muat depend on (a) the aignificance of tho ob
+Jootivea which the nev airplane clains to fill end (b) the sound-
+ness of the noans proposed to attain thoao objectives.
+The key featuro on which tho desigm of the Y2 ia based ia the
+utilization for hovering of the prossure built up in the center of
+an annular jet stream. ThiB pressura build-up increases the lift
+at standatill close to the ground in such a faahion as to indicate
+tho practicability of hovoring a few feat off the ground with en-
+gines whose static sea level thrust, without this augmentation from
+ground effect, vould be loss than tbe airplane gross weight. Also,
+bocauae of the naturo of tho ground affect, the aircraft would bo
+otable with respect to height when hovering; that i8, it would not
+require pilot attention to hold a beight above tho ground,although
+it would requiro control to mnintain its attitude.The thrust aug-
+montation for hovering obtained by A. V. Roo in amall scale tests is
+ofthe order of 60 to 80%.Because tho appropriato variables were
+tests,data are not available to extrapolate this result properly to
+predict accuretely full scale augmantation factors. There are many
+features which could make the full scale augmentation factors amaller
+but very little likelihocd of their being larger than in the model.
+The possibility of stable hovering is, nevertheles8, an engaging
+feature.Unfortunately,it has dominated the evolution of the con
+3
+NW91198Docld:34745775
+Page238
+
+=== page 8 ===
+figuratior to such an extent that perfornance in level flight ap
+poars to have boen sorlously compromised Since forvard flight is,
+after all, the important function of any airplano, wo bave attempted
+to examine into the inventor's claim for the flight charactoristics
+with partlcular care.
+Tho inventor has advanced claims for Cavorable forward rlight
+characteristics on tho basia that the radial flow engine bas a very
+favorable thruat to veight ratio (about 22), that the spocific thrust
+on the projected area of the plane (about 6o0, excluding air intakes)
+is unusually high, and that the drag charactaristics of the plane aro
+very favorable. While not enough information is available to settle
+all of these points,we are compelled to take excaption to all three
+of thoso clains. The specific engine veight ia no longer unusual and
+would not in itself juatify the radial ongine devolopment. Moreover,
+tho radial ongine pogsegses certain inhorent limitations in pressure
+ratio end coaponent efficienciea which are detrimontal to good fuel
+consumpticn in comparison vith the axial flow type   The shift to con-
+vontional turbojets has, of course, altered the situation, but it has
+not strongthened the claims based on the engine. The high thrust pez
+have been mede around planes with no pay load. The situation vith
+respect to drag appeara to ua the most serious, hovever, since e feal
+NW91198Doclld:34745775
+
+=== page 9 ===
+with finality.
+Tho inventor has assumed tbat some improvemont in the drag situ-
+ation might be obtained through boundary layer suction. The alleged
+gain from this source is asaociated with the distribution of tho ex-
+haust Jet over the trailing edge of the airplane. It is not wholly
+test information is available at the present tine ci this point.In
+this respect this airplane differs from more conventional types only
+because the exhaust jet ia distributed over the trailing edge of the
+wing. The circular plan form offers no particular advantage in this
+connection.
+We are confrontedy thereforo, with an airplane development which
+doos not appear to possess any intrinsic advantages either with the
+original radial engine or with the spoke arrangemont of conventional
+turbojeto. The preasure recovery on the induction side is cortain
+to be poor for both altarnatives; evon with the utmost developnent
+of details it could not approach the parforance of conventional air-
+planes. The ducting on the exhaust side presenta squally formidable
+difficulties from the point of view of lossos, and the gain due to
+boundary layer suction is only conjectural. These things might have
+been compensatod for if the drag characteristics of the plane con-
+figuretion could be demonstrated to be favorable. There is no
+5
+NW911198Doclld:34745775
+240
+
+=== page 10 ===
+information to indicate tbat this ia so. No basie laus appear to have
+been transgrossed in the design. It is merely a quostion of overempha-
+sls on tho hovering cbaracteristics without any aasurance that the
+leval flight characteristics wouid bo tolerable.
+In arriving at a reconmendation for aotion by the United States
+The kind of Jmaginative thinking about unconventional aircraft which
+haps not enough of it in the planning oporations of the UsaF. When a
+scheme of this kind ia ready for more Berious oxploitation, however,
+certain considerations are essential. Tha dreams must stand tho test
+of hardbeaded theoretical and experimontal ovaluation. The argumont
+that such a proceduro, if applied to aircraft developments fifty
+years ago,vould have prevented powered flight is a speoioua one.
+The development of an engine such as tho Y2,if it is to be carried
+to a fight artiolo of some kind, ia en undertaking or such a magni-
+tude thet it simply cannot be undertaksn On a mere hunch. We do not
+feel that the inventor can support the claims he has made for it,
+particularly with reference to level flight. Moroovor, we find a
+serious lack of attempt at a systematic axploration of the various
+key serodynemio phenonena involved. There must also be a set of
+goals for the aircraft, which would place it in a clans ahead of
+6
+NW91198Doclld:34745775
+Page241
+
+=== page 11 ===
+other dovelopments in performanco, if tho basie ideas should be
+capablo of realization. We do not fool thet tho objectives of
+the development bave been clearly formulated.  In partioular,wo
+acteristics to such an extent that tho more direct essentiala of
+tho aircraft have been lost sight of.
+We do not quostion the ability of the A.V. Roe Company to
+umdertake succossfully eny vell-conceived project in tho aircraft
+field uhich liea within their matorial resourcoo. Our visit con-
+firmed our high opinion of their design and production activities
+in jet aircraft and ongines. We have developed the suspicion,hou
+ever, that the reaponsible designera in the A. V. Roe engineering
+groups are not thoroughly sold on the Y2 project. It is mani-
+festly impossible for us to prove this contention or to make this
+assertion officially with tho company. We teel convinced, houever,
+draum upon in the evaluation of this project. This statement is
+made vithout prejudice tovard the inventor,who iapressod us as &
+telented and sincere men with a great deal of imagination, but who
+for this very reason cannot be expected to prosent a fully impartial
+critique.Full support from some of the leading desigmers outside
+of thia particular group could perhaps have presented e more con-
+vincing argumont for support.
+NW91198Doclldl:34745775
+
+=== page 12 ===
+On the basio of the above,we recoamend againat any contractual
+support for this project until much greater potentialities have been
+demonstrated by A.V. Roe's om analysis
+Sincarely yours,
+Signed: Allen F.Donovan
+John R.Merkham
+O.Richard Soderbarg, Chairman
+8
+SEORET
+NW91198Docld:34745775
+Page243
+
+=== page 13 ===
+SECRET
+MR
+AFOIN-2C1
+Mr Bollum/erh/55867
+1 0ctober 1954
+MEMORANDUM FOR RECORD
+PROBLEM:
+l.To make a final report on a special project assigmed to Mr. C. W.
+Bollum, Sr., for the purpose of investigating possible Soviet capabilities
+similar in appearance to a "Flying Saucer"
+2.In the Magazine Section of the Washington Post,dated l3 December
+1953, there appeared an article which reported the development of a flying
+saucer by the A.V. Roe Canada, Limited of Toronto.The article stated that
+Lt. Gen. Donald L.Putt, Director of ARDC,had visited this company and had
+viewed this flying saucer.Other information given in the article impressed
+           
+build a flying saucer, then it was also possible for the Soviets to build
+one.Mr. Bollum requested that he be authorized to initiate a special pro-
+ject for the purpose of determining Soviet capabilities in this field. Such
+permission was granted by Col. T. H. Wolfe, Chief of the Future Estimates
+Branch.
+3.With the aid and assistance of Squadron Leader George C. Wainwright,
+RAF, the project was launched by going to the U.s. Patent Office and reading
+a patent filed by the A.V. Roe people on a device entitled "A Gas-Turbine
+Engine Aircraft".The patent application for this device was first filed in
+the U.K. on 2l August l952.This patent pointed out the feasibility of the
+project.Bollum and Wainwright then traveled to Baltimore to discuss the
+project with personnel of ARDC.It was on this visit that Lt. Col.V.L.
+Gossick first disclosed the information regarding the application of the
+Coanda Effect to the Project "y design.Several more visits were made to
+ARDc and after discussing the project with several engineers and officers,
+Mr. Bollum and Squadron Leader Wainwright decided that there was little
+doubt that a "state of the art" capability did,in fact, exist,and that
+their next step was to investigate the possibility that the Soviets already
+had possession of such information.
+4.Through contacts with intelligence officers in the Office of the
+Director of Air Intelligence,Ottawa, Canada, Squadron Leader Wainwright
+learned of the existence of intelligence information concerning possible
+German Flying Saucer projects.T  These were rumored to have existed at the
+end of World War II.TDy was authorized for Bollum and Wainwright to travel
+result of this trip copies of the pertinent information were forwarded to
+Mr. Bollum from D.A.I.Ottawa.In brief,there is information on four
+Germans.
+SECRET
+DS S5-0323-3
+NW91198Doclld.34745775
+Page244
+
+=== page 14 ===
+SECRET
+a.George Klein who,as of April 1953 resided in Hamburg,
+claims to have been chief engineer of all flying disc projects.How
+ever,his principal importance seems to be that he kmew of the exist-
+            
+field.
+b.Otto Habermohl,who has not been heard of since the end of
+the war, is reported to have had a project for a l6 meter diameter fly
+c.Rudolf Schriever,who died in l945,was a designer/test pilot
+at BMw Works at Prague.He is reported to have constructed a flying
+saucer, which at a trial in April l945 failed to leave the ground.
+d.Robert Miethe,who is supposed to have entered the U.S.in
+called the y-7",which is reported to have flowm with a crew of three
+in 1944.In August l944 the Cesko-Moravske Works in Prague is reported
+to have received a production order for a short series, but none had been
+finished by the end of the war.Miethe remained in Breslaw, whence he
+escaped in an ME-l63 one jump ahead of the Russians.The Russians captured
+three of Methe's principal assistants and his workshope.  Miethe,according
+to the Canadians, came into this country as an emigrant.
+It is of interest to note that in March of l954, a man using the name Bruno
+Berberich and who claims to have entered this country in l953, forwarded to
+a Senator from Ohio a manuscript and drawings depicting how he would build
+a flying saucer.  These were in turn forwarded to the Legislation and Liaison
+Division of Headquarters, USAF,who sent them to AFoIN.AFoIN forwarded the
+documents to ATIc for translation and evaluation.Mr. Bollum was assured by
+Mr. Arcier of ATic that he would receive a copy of the results as soon as
+ATIc had completed the translation.To date no such information has been
+received and therefore Mr. Bollum is not able to report the results obtained.
+The big question would seem to be whether or not this man Berberich could be
+Miethe.
+5.Upon return to Washington Bollum and Wainwright again went to ARDC
+Baltimore where they were briefed on the U.s. interest in Canada'a project
+and informed of the political and international complication involved.At
+this time both were requested to handle the whole project on a sensitive
+basis until notified by ARDc that arrangements between U.S. and Canada had
+been completed.In accordance with such request, briefings were limited to
+General Samford, General Lewis, Colonel Morrow, Colonel Eriksen,Colonel
+True, Colonel Wolfe,Captain Rooney, UsN, and Lt. Colonel Farrior.
+of key AFoIN personnel, which was attended by the Branch and Division Chiefs.
+About the lst of May a request came for briefing the Classen Committee, who
+were considering the future material requirements for the Strategic Air
+Command.On 26 May l954 key analysts of the Rand Corporation, Santa Monica,
+California, were briefed at the request of Colonel True and permission was
+SECRET
+NW91198Docld:34745775
+Page245
+
+=== page 15 ===
+SECRET
+          
+Development Office.
+7.An #Air Force Only restriction was dropped in June l954 and the
+following have been briefed since: Chief of Naval Operations and Staff,
+Chief of Staff U.s. Army and Staff, Commandant of the Marine Corps and
+Staff,Key Personnel of CIA-OsI,Mr. Eiselstein of ATIc, Intelligence per
+sonnel of SAC, TAO,ADC, ARDC,AFSS,AFSSOP,NSA,and Requirementa Officer
+8.On l5 June l954,Bollum and Wainwright visited the A.V. Roe Limited,
+Toronto,Canada.One day was spent discussing Project #y" and information of
+German and/or Soviet interest in such unconventional aircraft.Mr. Frost,
+             
+demonstrated by use of laboratory models all the principles of the Coanda
+Effect, the air bearings, and the control system contemplated.Such demon
+strations left little doubt in the minds of anyone present that the project
+would be a success.Mr. Frost had previously gone to Europe to interrogate
+            
+from Europe.He firmly stated that there was no doubt in his mond that the
+Soviets are ahead of the Western Nations in the development of a true verti-
+cal take-off aircraft.
+9.Recent news articles indicate that both the U.S. and U.K. have other
+CONOLUSIONS:
+10.In conclusion, it appears that the chances of success are good for
+will revolutionize aircraft desigm and air warfare.If we accept the possi-
+bilities of such designs then we must also conclude that the Soviets must at
+the least have the capability to have such aircraft almost as soon as the
+Western Nations.At the other end of the possibilities, we must consider
+the chance that the Soviets are several years ahead of the U.s. at this time.
+Perhaps one of the most important results of this investigation has been that
+the emphasis will shift from disproving flying saucer reports to proving such
+reports.  The effect of a successful flight will be far reaching.A new look
+will have to be taken at the design of many categories of military equipment;
+1.e. radars, guided missiles, armament, antiaircraft artillery, etc.It is
+         
+periodof1960-65.
+RECOMMENDATIONS:
+ll. In the last part of the briefing （Tab A) certain recommendations have
+been made.It was felt at the time that the various offices of the Directorate
+            
+date Mr. Bollum is unaware of any action being taken by any other office to
+3
+SECRET
+NW91198Do.clld.34745775
+Page 246
+
+=== page 16 ===
+SECRET-
+assume any responsibility in this field.Informally, ATIC personnel have
+est or take any action other than that normally taken by the Unidentified
+Flying Object （uFo) personnel.As a result of this inactivity. very little
+new has been accomplished in the last few months toward ascertaining Soviet
+capabilities.It is therefore recommended that the following actions be
+requested by the Director of Intelligence.
+a.Inasmuch as Vertical Take-Off aircraft similar in appearance to
+a flying saucer will be test flown in a matter of l8 months with a possible
+production within three years, it is believed appropriate at this time to
+divorce the reports, analysis, and estimates of earth produced flying saucers
+from the UFO activity at ATIC.Such items of intelligence should be handled
+through normal material and equipment channels in the D/I.
+b.All reports of sightings of UFo's in areas immediately adjacent
+to the Soviet Union and Satellites should be re-examined in light of the
+the development and service testing of such an aircraft.
+c.A section should be inserted in the Basic Air Intelligence
+Requirement Manual and an AFM should be prepared on "Intelligence Collection
+Guidance Manual on Vertical Take-Off Aircraft"
+d.Necessary support should be requested of other government agencies
+in an attempt to locate Robert Miethe and Bruno Berberich.After location of
+the above men, eteps should be taken to have them interrogated by personnel
+familiar with the entire background on this project.
+e.A project should be established to estimate probable military
+applications for such an aircraft and the extent to which requirements and
+designs for other military equipment would be affected.As a part of this
+project, a short discourse on airfield requirements might be included.
+f.A collection requirement should be placed on all agencies in
+the field including Attaches.
+g.All intelligence estimates for the 1960-65 period should include
+a statement on the possibility of operational use of saucer shaped aircraft
+and the effect of such use on other equipment estimates.
+h.To insure that intelligence information and requirements for
+action are properly integrated into the existing intelligence organization,
+it is suggested that an individual who is kmowledgeable on the background
+of this project be appointed as coordinator for the Director of Intelligence,
+HQ, USAF,on Unconventional Vertical Take-Off Aircraft.This coordinator,in
+addition to his function with the Director of Intelligence,should also be
+the active liaison contact between the D/I and other interested commands and
+agencies when requeste are received for briefings,etc。
+SECREF
+NW91198Doclld:34745775
+Page247
+
+=== page 17 ===
+SECRET
+12.Subject matter will not be submitted for inclusion in the D/I
+Policy Book or the Daily Staff Digest.
+ACTION:
+l4.Inasmuch as Mr. Bollum is the most knowledgeable person in the
+D/I on the subject of this project,it is recommended that he be appointed
+tions made above.
+COORDINATION:
+-Bxt.71110Hh
+Col.J.J.Morrow,AFOIN-2
+5
+SECRET
+NW91198Doclld:34745775
+Page 248
+
+=== page 18 ===
+SECRET
+TAD
+TAB A"  A
+BRIEF ON AN UNCONVENTIONAL AIRCRAFT POSSIBLE
+BY1960
+INTRODUCTION
+The purpose of this briefing is two-fold.First,I will attempt to
+tell you of a project being financed by the U.s. Air Force and as a result
+thereof to dispel to the greatest extent possible any doubt in your minds
+that such a project is feasible and desirable.Second, I will attempt to
+show that there is a very good possibility that we may not be the first
+nation to successfully fly such an aircraft.In order not to take up your
+time with uninteresting technical considerations and information,I will
+make the first part very brief. However, if anyone desires more inform-
+ation on the design,performance, operation, etc.,I am prepared to go
+into a more detailed discussion complete with slides at the end of the
+regular briefing.
+The "state of the Art" being one of the most important considerations
+in a technical estimate, we have attempted to ascertain what effort is be-
+ing made in this field.T  Through various sources it was determined that
+the foremost authority on the theories surrounding such an aircraft was
+a Mr. Jack Frost, an aeronautical engineer presently employed by the A.v
+Roe Limited of Canada.Some indication of Mr. Frost's capability may be
+derived from the fact that he was project engineer on the CF-ioo in
+Canada.The principal sources of information covered in this brief
+were ARDC, Baltimore; AFDRD,Washington; DAI,Ottawa; and A. V. Roe
+Limited of Canada.
+Before going any further,I wiah to emphasize that
+foreign aspect and particularly as it concerns the Soviet capabilities.
+Any emphasis that we may give to the Research and Development program
+in this country is a bonus and not intentional.
+in Canada and as Project Ladybird by the USAF.This vehicle is desig-
+nated as a "Flat Vertical Take-Off Supersonic Gyroplane" by the A.V.Roe
+Company.Inappearance it is similar to the normal conception most people
+have of a flying saucer.This is probably the best reason for not call-
+ing this vehiole a flying saucer. This unconventional aircraft ia not
+strictly a new idea.This particular idea has been in existence for
+several years and during the last four years attempts have been made in
+Great Britain,Canada, and the U.S.A. to interest someone in financing
+the development of the gyroplane.In January of l954 the Canadian govern-
+ment agreed to finance the project to the extent of $2,ooo,ooo.However,
+due to some belief that Canada might be somewhat limited in facilities and
+finances to complete the development in the least possible time,and the
+SECRET
+DS$S-0323-4
+NW91198Docd34745775
+Page249
+
+=== page 19 ===
+SECRET
+further possidlity and danger that a foreign power not entirely friendly
+to the U.S. might achieve the desired results sooner, the UsAF has made
+over the complete development effort. The prime contract appears to be
+with the A.v. Roe Canada,Limited and upon my last visit to the factory.
+they were well along the way in the preparation of drawings and possibly
+at this time are starting fabrication of parts. As of the last report
+lmowm to us,it was expected that the flight test of the first model would
+take place in the Spring of l956.By this time some of you would like to
+see a picture of this aircraft.I have two artist conceptions （Slide l).
+This slide is to depict landings and take-offs from other than established
+airfields.（slide 2).This slide is for the purpose of showing a naval
+or marine use by launching from a submarine.An earlier model called
+           
+the letter Omega.Two versions of small research type Vertical Take-Off
+aircraft,identified as Project "y" and Project y2 have now been de-
+signed.Each project is essentially a simple proposal for the construction
+of a very large radial flow gas turbine engine, suitably shaped and covered
+to form a flying wing which is said to be the minimum aircraft that can be
+designed around a turbo-jet engine.
+as in the case of the more conventional types.Each engine is basically a
+large diameter airborne rotor disc, supported by an air bearing which employs
+compressor bleed air as its only form of lubrication.Stability and control,
+Such an aircraft would have some very fundamental advantages; such as:
+The manufacturing simplicity that results.
+8.
+b.  The much greater than one thrust/weight ratio.
+c.  The very high thrust/frontal area ratio.
+The gyroscopic stability.
+d.
+The ability to operate without prepared landing fields; this
+e.
+being the most important consequence of the thrust/weight
+ratio being much greater than one.
+The Project "y design which utiiized the same engine, but had a
+slightly different configuration was designed to take off and land with
+          
+            
+of a "Praying Mantis".The Project y2",unlike the earlier model,is
+designed to take off and land with its longitudinal axis parallel to the
+ground and has no landing gear whatsoever.One other great differenbe
+"flat vertical take-off" technique,in the Project "y2" version, has a
+further fundamental advantage of great significance in that the peripheral
+jet using the Coanda Effect produces a powerful cushion of air between the
+-SEORET
+NW91198Docld:34745775
+Page250
+
+=== page 20 ===
+-SECREF
+aircraft and the ground which eliminates the possibility of severe impact on
+landing.Tests have shown that the jet lift is increased several times over
+that of a flat disc near the ground.Advantages of such a technique are as
+follows:
+It is safer and more acceptable to pilots.
+8.
+b.  The gyroscopic plane is parallel with the ground.
+It improves the use of the aircraft in the transport category.
+c.
+flow gas turbine engine disposed between two concentric rings.It is estimated
+that the engine will produce nearly 50,oo0 lbs. Sea Level Static Thrust.De-
+pending on the final design and balance the circular plan form may need to be
+modified to accommodate trim flaps.The air intakes are also circular in plan,
+the skins extending across the central part of the plane.The pilot, fuel and
+disposable loads are contained in the central compartment which is well inaul-
+ated against aerodynamic heating by the fuel. The aircraft is shom in the
+take-off configuration with both air intakes closed and relieving doors on the
+top intake open all the way around.  This arrangement permits the air to sink
+in and over into the intake annulus, then radially outwaras to the jet exhausts
+from the edge.
+（Slide 6)Typical streamlines of the airflow through the aircraft are showm
+in this slide which represents any section through the circular form of the
+aircraft.This aircraft will have neither an oil system nor a hydraulic
+           
+under carriage nor hydraulic operated controls employed.The control equip-
+ment in the cockpit will be much simpler.Normal flight and navigational
+instruments and equipment will be installed in the aircraft.A simplified
+necessary for this tailless aircraft.
+Nov for a few general operational characteristics.The first model to be
+tested is expected to be able to have speeds up to Mach. 2.5, fly at altitudes
+up to 85,000 feet, and have a range of 1500 n.m.（one way).A later model
+with a diameter of loo ft. and configured as a bomber,recon,or transport
+intercontinental operations.  Time to climb from the ground to 65,000 feet
+would be about 2 minutes.
+Let us now review briefly what we have in the offing.We have an air-
+craft capable of taking off and landing vertically climbing to altitude in
+an exceedingly short period of time, and able to cruise at very high speeds.
+In addition, it can hover, and has great lifting capabilities.And what does
+this meani No requirements for long runways of concrete or other hard surface.
+No need for the new type aircraft carriers.Any naval vessel of sufficient
+size can carry an aircraft of this type.We have here an aircraft capable of
+great maneuverability and high altitudes. What would such capabilities mean
+to an invasion force.And how about its uses for pursuit, reconnaissance,
+ambulance,bomber, or transport.The artist conception of its use with a
+submarine is a particularly deadly combination.The installation of armament
+SEGRET
+NW91198Docld:34745775
+Page251
+
+=== page 21 ===
+SECRET
+isnot seen to present any specific difficulty. Guns or rockets may be
+mounted in the nose, or to fire out of the intake.Similarly, radar may
+            
+intakes, where the drag penalty will be less.New types of side look
+antennas may work very well on this type of configuration.Guided Missiles
+may be carried externally.A larger bomber version of the aircraft is
+visualized as having more available payload space in the central well.
+The aircraft under study has an ample margine of thrust/weight to lift
+additional military load from the ground.Performance penalty will there-
+fore only be felt at a somewhat reduced range and ceiling.  Top speed is
+unlikely to be affected, since the drag due to lift is extremely small for
+but no detail figures are yet available.However, intercontinental ranges
+do not appear to be impossible.
+When such an aircraft has been proven by tests, it will no doubt have
+be apparent.
+RADAr -Due to the speeds involved, it is possible that the present type
+of airborne radar will be entirely inadequate.And,due to the possible
+speeds and altitudes, our presently designed ground radar equipment might
+be useless for most purposes.
+ANTIAIRCRAFT ARTILLERY -It is Very doubtful that such weapons as now
+available in this field would be very useful.
+SURFACE-TO-AIR GUIDED MISSILES  The presently kmowm G/M designs would
+for maneuvering.
+As one of the principal requirements for SAM appears to be to overcome the
+time delay in getting interceptor A/C into the air and to the target, it
+is possible that the job could be done better with an interceptor model of
+the gyroplane.
+AIR-TO-AIR GUIDED MISSILES -There is some doubt present designs would be
+very useful against such bombers.
+SUB LAUNCH G/M -What would be better -a manned gyroplane flying from a
+sub from 500 n.m. out,or a guided missile launched from 200 to 300 n.m.
+with the inherent errors of such a system?
+From an intelligence aspect this type of aircraft should be watched
+very closely.Mr. Frost has stated that the idea is not entirely his owm.
+All of the basic infornation on the first model has been available to other
+nations for many years, especially those nations in Central Europe. Mr. Frost
+believes that other engineers could very easily have duplicated his effort.
+SECRET
+NW91198Docld:34745775
+Page 252
+
+=== page 22 ===
+SECRET
+While the application of the “Coanda Effect" appears to be Mr.Frost's idea
+he feels that such an application could have been apparent to engineers in
+Germany and the Soviet Bloc nations. Two particular reports, although of
+low reliability, are of interest.The first deals with an individual who,
+while riding a bicycle dowm a country road in one of the Satellite countries,
+observed a flying saucer descending from above and hovering above the ground.
+He stated that suddenly the saucer accelerated rapidly and while gaining speed
+and altitude wobbulated with a slight counter clockwise rotation until a cer-
+tain speed was attained.Mr. Frost has been quoted as making the statement
+that his prototype would act in the same manner if full thrust was applied
+after hovering.The second report deals with a PW fieldhand who, with others,
+was at work when a saucer-shaped aircraft landed in a nearby field.He re-
+ported that the aircraft had Soviet markings on it and that one or more
+persons climbed out of the aircraft.Immediately police or some sort of
+authority appeared on the scene,placed a cordon around the aircraft and
+arrested this man'a co-workers.  The informant escaped and reported the
+incident.While it is admitted that such reports may be fabricated, the
+possibility cannot be overlooked that the information is essentially true.
+As an example,in the electronic field a review of low reliability reports
+has indicated that a large proportion of the sources gave an honest
+description of what they observed and that intelligence analysts failed to
+identify the equipment from such descriptions.We have reports of the
+French interest in flying saucer designs and of reported German activities
+in this field during the World War.Of the Germans supposedly in this field
+of activity we have four names.  George Klein, who in April 1953 resided in
+However,his principal importance seems to be that he kmew of the existence
+of such projects and has called attention to other Germans in the field.
+Otto Habermohl,who has not been heard of since the end of the war,is re-
+ported to have had a project for a l6 meter diameter flying saucer which was
+test flighted on l4 February l945 at Holice.Rudolf Schriever,who died in
+1945, was a designer/test pilot at BMw Works at Prague. He is reported to
+leave the ground. Robert Miethe, who is supposed to have entered the U.sS.
+in l953,is reported to have constructed a 43 meter diameter flying saucer
+(V-7) which was flowm with a crew of three in l944.In August l944, the
+Cesko-Moravske Works in Prague is reported to have received a production
+order for a short series, but none was finiahed by the end of the war.
+Miethe remained in Breslaw, whence he escaped in an ME-l63 one jump ahead
+of the Russians.  The Russians captured three of Miethe's principal assist-
+ants and his workshops.In March of l954,a man by the name of Bruno
+Berbevich,who claims to have entered this country in 0ctober l953,forwarded
+flying saucer.  These were in turn sent to the Legislation and Liaison Division
+of Headquartera,UsAF,who sent them to AFoIN.General Samford's office had
+them sent to ATIc for translation from German to English.The big question
+is "Could this man be Robert Miethe# Last, projects on the Coanda Effect
+have existed at two Satellite universities.  It has been said that Mr. Frost
+has made the statement he personally believes that the Soviets could be as
+much as two years ahead of Canadaat this time.If such be the case,the
+interceptor application would have a serious effect on the effectiveness
+of the Soviet Air Defense capabilities.
+SECRET
+NW91198Docd:34745775
+Page253
+
+=== page 23 ===
+.. 
+We h&Te preaate4 to 7011 ao■e eT14ao• Uult fl7fac aaw,era ai-e w:lthia 
+the oapa'bili\iea of \he exiatinc •au.te •f Ille ar\1 in thia oeunv7 ad 
+0uad&. 
+!he ••tat• of \he art• ia well boa in ~opeaa ceU11tri••• !he 
+a.au.a effeo\ baa \••• bon to all oou.triea aad ~• &PJ)lica,1oa ta ut 
+be70n4 ill• oapa'bili\iea of th• Sevieta. It 1• poaaibl.e ta&\ hnan projeota 
+tor flT,lq •ucea ena\ed at th• •a4 of tile var. 
+91.e au 00•114.ered 
+P•••i'bl• tei>• la thia field ia auppoaecl to b• 1a ~ u.a. aov. 
+W• haYe 
+repor\a •• •P vit•••••• ot tl71ac aauea ia 8oTie\ \err1'9r7. 
+Ult.I 
+~1»11'211 
+1. !he eatlr• 1•-•lligen.oe oe1111W1l,7 be alerte4 to a poaalbl• SoT1et 
+aotivit7 h 11>.11 fiel4. 
+a. All exiatinc tt.1•• oa toreip tl.Jiac·aauoera ahoul.4 \e reT1ewe4 
+u4 anal7se4. 
+1. llrm Ba\eicah llhoul4 'be iaterropted '7 iatelllc•aoe aaalyata 
+11ho haTe a full baolr.gr.ad •• ex1a,1ac 1a,e111ceaoe. 
+,. le\•r• Kie\he llhould be feud. Poaail>l7 Kietae OM.14 1l&Ye uuce4 
+hi• name k llruao Jer'beioh er aoae • tiler al.iaa. 
+s • 
+.A. oolleotloa reca.uiN•nt aheul.l be plaeed. ea all aceoi•• ia the 
+field. i:D.Olu41q the .A.itach•••
+
+=== page 24 ===
+AFOIN-X/Lt Col Bloomer/tje/54738
+Wrtn 13 Jan 55
+SEORET
+JAN 131955
+MEMORANDUM FOR GENERAL SAMFORD
+Intelligence Digest
+lDuring the latter part of November I was approached by
+Major Hosford snd asked for e nev simmary or statement of position
+on uFo's, preferably classified, for use in the Air Intelligence
+of aircraft.I stated our position regarding uro'a and indicated
+that our best efforts in this field vere constantly directed to
+discouraging, minimizings and playing down any and all attempts
+at publicity, not excluding classified vehicles such as AID.
+2.Major Hoaford accepted this statement, indicating that
+the article on the new aircraft would be published vithout the
+companion piece on UFo's and suggeated that I glance at the final
+draft.
+3.I read the final draft and since I had not been previously
+briefed on thia project I gueried Major Hosford regarding AFoIn
+and Air Staff coordination. He replied in the affirmative and
+indicated thnt ve vere on solia ground but that the project hereto-
+which was probably overlooked before publication.
+h.since the receipt of the memorandum from the Executive
+Secretary of the Scientifie Advisory Board (Tab A), my investigations
+bave revealed the folloving:
+a.The extent of coordination on the article in AID was
+as follovs:
+Mr.Bollum
+Mr Bacbman
+Lt Colonel Farrior
+Colonel Zoller
+Mr.Gilmore
+Colonel Adams
+b.Mr. Bollum #as umder an erroneous impression that the
+advised Major Hosford.
+c.Colonel R.M. Wray, Chief of the Aeronautical Division,
+Directorate of Research and Development, advises that the present
+state of the project vithin Dcs/D is es follovs:
+SECRET
+NW91198Doclldl.34745775
+Page255
+
+=== page 25 ===
+SECRET
+(1)Deapite the unfavorable tone of the Scientific
+Advisory Board,report responsible key technicians
+vithin Dcs/D are split into two groups on the
+feasibility of the project.
+(2)In viev of this feeling within Dcs/D,General
+Putt's letter to ARDC the Last week in Decamber
+vas,in effect,a compromised position.The
+letter direoted ArDC to award a contract to
+A.V. Roe, Lta., for certain wind tumnel tests
+and further indicated that additional U.S.
+development fumds would be decided on the
+basis of the data analyais produced.
+5.During General Watson'a Last visit here he discussed with me
+staff but which he refused to sigm to you because of its tone.He feels
+strongly,however, that the monitorship of this project should be the
+province of ATIc snd differs greatly in his personal vievs vith the
+article in AID.
+6.The Memorandum for Record (Tab c) explains the full backcground
+of the entry of oin-2 into this project vhich briefly was governed by
+tvo considerations:
+no one else was acting for OIn.
+b.Availability and entree"afforded OI-2 by Squedron Leader
+Weinwright.
+in the M/R by Colonel Morrov and he bas instructed Mr. Bollum verbally
+to discontinue further work and briefings on the project.
+7.In view of the above I offer the following recommendations:
+a.Because of the divided opinlons within and outside of the
+Air Staff on the feasibility of Project "y no further articles or
+briefings on this project shoula be accomplished vithout your personal
+epprovel.(Colonel Adams and Colonel Morrov concur.)
+b.o attempt #houla be made in an early iesue of AID to
+Btate the case for Project #y in more objective terma since any attemgt
+to do so would only serve to further muddy the waters.Orn-2 and
+DCS/D concur.
+c.At their earliest convenience, General Watson and Colonel
+Morrow should have a discuasion directed touard the transition of
+Calonel Morrow and General Watson concur.
+2
+-SECRET
+NW91198Docld:34745775
+Paqe256
+
+=== page 26 ===
+SECRET
+aNo reply should be made to the memorandum from the
+JOSEPHA.BLOOMER
+Lt Colonel,UsAF
+Directorate of Intelligence
+VD/I File Cy,X2B2
+AFOIN-X
+Lt Col Bloomer
+-SEORET,
+NW91198Doclldl:34745775
+Page257
+
+=== page 27 ===
+SECRET 
+DEPARTMENT OF THE AIR FORCE 
+HEADQUARTBM UNITED STATES AIR P'ORCIE 
+WASHIN<aTON &I. D. C. 
+JAN 131955 
+-
+POI IIIIIAL UWOD 
+81IBJJIC!lt Anicle "91e J'qi.. Diao• ill DeCIIDW I•- of-. Air 
+Iatellipae• lt:l.·•t 
+1. 111r1J1a tM latter ,-n ot ...,.._er I wu annached. _, 
+Jll.1or Boated. u4 uud fer a ..., auaar:, or atataat flt peai't1• 
+oa UPO' ■, pnt.-..q cluaitie&, 'for ue 1a '1w Air Iatellipaoe 
+Dipat ia ooamectica Yi'tll .. &niel.• OD.. rnelJl.tioury -
+wne 
+of aircraft. I atatei. oar }'Olit.1• reprtiq IJO'• &al Uliea\N. 
+-U.t wr beat etton■ 1• '111• ti•l.4 wre coutaa1.ly tirecte4 'to 
+li■ ccvacillC, ld.aia:lsiaa, u4 Jl.ayiJaa 4on. Ul1' ... all &\tellpta 
+a\ ,ulioi'Q', an uclwliDC cluaitied Tebiclea a11Cla u AID. 
+2. Ma..1or Boaton &coepte4 "111• atataen, iaticat1111 tat 
+the artiele oa ta...,. aircraft 1NNl.t. lte ,ultliallei. withod ._ 
+•GIIJMlmoa piece • 
+WO'• _. nae•tea "1».t I gl.aaoe a, 'tile tiu.1. 
+tran. 
+3. I r-4 the tia&l iraft u4 aiaoe I Ml not l>ea ·pnm.~ 
+ltrietel. an 1-111• 
+ect I ...,.r1.a IIIJor -..tor,. nprt1ac aom 
+Ul4 Air fiatt 
+.•1;1oa. Be re.,lie4 in tu attimatift Ml 
+iatiea'W. \Mt we wre oa aolil pva4 em "11&, 'tbe »reJect llierne­
+fore .... -·- llad1e4 Tery CircnlllQeCi;q. .,. tiul. ·-•Uoa ,,.. 
+to el.1aillate the lut paracraph ~ the article witll a 1ll'O i1e-1a, 
+vtaicll vu prolNlltly cmarloek.e4 lteton ~lica\1011.. 
+•• liaoe the reoeipt ot "1le aaoru4a trca the :lan.\i'ft 
+Seere\&ry at tile 8ciertitic .lbiaory Join. (!alt A), ., iawa\ipUeu 
+Mft revealed. '1ae tollowiq: 
+a. !lie eneat ot coonliu.Uoa Oil the article ia AD waa 
+.. toll.on: 
+)Ir.~ 
+- 2Cl. 
+Irr Jl&o--
+- 2C1 
+Lt Colonel Pvrior - 2Cl 
+Celoul Zoller 
+- 2C 
+Jlr. C11lllor• 
+- 21 
+ColOIIMll. Mw 
+- 2l 
+•• )Ir. hlJJa vu lllller u. erroaeou illprueiea that tu 
+proJen 1IIM1. -..... fa'YOl'Uly cQU1UN4 lo" tu Air coaeil. aD4 ao 
+a4'Yiae4 JltJor »>atod. 
+e. eol.eul 1. •• VnQ-, m.tet ot tbe ~ical Xnaioa, 
+Diree\orate o'f Jleae&Nll ..a D~t., &bi••• tlaat ,u pruen-t 
+••• Gt tM :pro.)ect w1'111a BCIJ/JJ ia u tollwa: 
+SECRET 
+✓
+
+=== page 28 ===
+-SECRET
+(1)  Despite the unfavorable tone of the Scientific
+Advisory Board, reportresponsible key technicians
+within Dcs/D are split into two groups on the
+feasibility of the project.
+（2）  In view of this feeling within Dcs/D,General
+Putt's letter to ARDc the last week in December
+was, in effect,a compromiseg position.The
+letter directed ARDc to award a contract to
+A.V. Roe, Ltd., for certain wind tunnel tests,
+and further indicated that additional U. S.
+development funds would be decided on the
+basis of the data analysis produced.
+5.During General Watson's last visit here he discussed with me
+a letter （Tab B) which had been prepared for his sigmature by one of his
+staff but which he refused to sigm to you because of its tone. He feels
+strongly,however,that the monitorship of this project should be the
+province of ATic and differs greatly in his personal views with the
+article in AID.
+6.The Memorandum for Record （Tab C) explains the full background
+of the entry of OIN-2 into this project which briefly was governed by
+two considerations:
+a.A feeling in OIN-2C that this project was "hot"and that
+no one else was acting for OIN.
+b.Availability and "entree" afforded OIN-2 by Squadron Leader
+Wainwright.
+No action has been taken on any of the recommendations made
+in the M/R by Colonel Morrow and he has instructed Mr. Bollum verbally
+to discontinue further work and briefings on the project.
+7.In view of the above I offer the following recommendations:
+a.Because of the divided opinions within and outside of the
+Air Staff on the feasibility of Project "y",no further articles or
+briefings on this project should be accomplished without your personal
+approval.  （Colonel Adams and Colonel Morrow concur.)
+b.No attempt should be made in an early issue of AID to
+state the case for Project "y" in more objective terms since any attempt
+to do so would only serve to further "muddy the waters."OIN-2 and
+DCS/D concur.
+c.At their earliest convenience, General Watson and Colonel
+Morrow shoula have a discussion directed toward the transition of
+Colonel Morrow and General Watson concur.
+2
+SECRET
+NW91198Doclld:34745775
+Page259
+
+=== page 29 ===
+SECRET
+d.No reply should be made to the memorandum from the
+Executive Secretary of the Scientific Advisory Board.
+JOSEPHA.BLOOMER
+Lt Colonel,USAF
+Directorate of Intelligence
+3
+SECRET
+NW91198Docld:34745775
+Page 260
+
+=== page 30 ===
+DEPARTMENT .OF THE AIR FORCE 
+HEADQUARTERS UNITE£) STATES AIR··FORCE 
+WASHINGTON 25. D. C. 
+14 December 1954 
+MIIDWIDUM JOI. DIBl&TCll 07 IIDLLIGDCI, DOIi 
+SUBJJCT: 
+Scientitio Advisor, Board bport on .A.VIO •n11nc Saucer" 
+Project. 
+1. J.ttached tor yora: intonation. ia a cow of a recent n­
+port of the Scientitic Mriaor, Board on their atud7 ot the •t17­
+ing aaw»r• project ot .A.. v. aoe, Cu.ad&. 
+2. Your attention ia particul.arl.7 iDTited to ta. generally 
+negative tiDdiDga vit.b reprd to technical feasibility expreaaed
+1D thia report, in contrut to~ pnenJ. 1.lqateaeion ot techni­
+cal aouadDeaa ad optiJliatic expectation.a COllff,-d in the article. 
+on "The Pl1ing Diec• publiahed in the Decaber, 1954, iasue ot 
+1ihe .l1r Intelligence Dipat. 
+3. Thia report vu eul:aitted to Lt. Gen. D. L. Putt on 
+10 Deouber in reaponae to hie pretlou reqU11at tor SlB oaamta. 
+-,,,.' 
+Incloaure 
+CBIS!II I. IWDT 
+l . .lvro rpt, 07 2 
+._cutiw Secretary 
+lcien.titic .Adrlaor, Board 
+-ottice ot 'tM Ohief ot Statt
+
+=== page 31 ===
+•• 
+A 
+-.• 
+­
+.. 
+• 
+•••• 
+~
+. .................
+....................... 
+la 
+.... 
+. ....... 
+' 
+·, 
+, 
+,, 
+' 
+'\ 
+" 
+,, 
+''• 
+' 
+, 
+' 
+.:r,1,. 
+. 
+. 
+......
+...... ....
+• 
+•'• 
+IV.. UI
+.. ..-. .... 
+• 
+• 
+. • 
+·~
+.... 
+... 
+........1JN\ 
+•.·. • 
+........., ..... 
+............................ 
+• 
+II
+
+=== page 32 ===
+SECRET
+Major General John A. Samford  27 Dec 1954
+I,therefore, suggest that the monitorship of Project SILvERBUG
+(UNCL) be removed from AFoIN-2C, and that in the future all technical
+information on this project be acquired from my analysts.
+Sincerely,
+H.E.WATSON
+Brigadier General,uSAF
+Commander
+SECRET
+T54-18661
+NW91198Docd:34745775
+Page263
+
+=== page 33 ===
+AFOIN-2A4
+17 December 154
+MEMORANDUM FOR: CHIEF AFOIN-2A
+SUBJEcT:Flying dise artiole,Air Intelligence Digest
+l.Reference the Scientifio Advisory Board report throwing cold
+water on the idea of support for the Canadian project,I have contacted
+officers in Dos/D and the Secretariat, Air Force Council,and have
+talked with Mr. Bollum of AFoIN-2C,who submitted the article to us.
+2.Colonel R.M.Wray (x715l0.4B3hl). chief of the Aeronautics
+Division, Director of Research and Development, Dos/D, says that he
+has prepared a letter for General Putt's signature addressed to ArDC
+on the sub jct. He does not wish to reveal the contents of the lettor
+until he is sure that it has Coneral Putt's approval.He suggosted I
+contact him again next week.
+3.Ma jor Linn (x79175,50940).Secretariat.Air Force Council,
+representatives of A. V. Roo presonted the case for Project Y.The Council
+took no aotion and has taken none sinco thon.
+4.Mr.Carl W.Bollum Sr.(x55867).AFoIN-2C1, holds strongly
+Project Y theories, but that the roport instead states that it would
+take a good deal of excpense to prove the theories.He feels that he
+come down to him verbally to discontinue work on it.He mentioned the
+Soientifie Advisory Board report to Colonel Morrow this morning. and
+be instructed to look into the matter.
+5.Reccmmendations:
+a. That if a question comes fram General Samford on this
+taking any aotion.
+b. That the Dcs/D decision should strongly influence our
+own position on the subject.
+c.That,if the Dcs/D decision ia unfavorable,we consider
+additional material in the Digest modifying the original article.Hoeuver.
+company and that there are divergent views on the sub jct, we should be
+BOWEN I.HOSFORD
+Ma jor,UsAF
+NW91198Doclld:34745775
+Page 264
+
+=== page 34 ===
+AFOIN-2A4  28 December 1954
+MEMORANDUM FOR:CHIEFAFOIN-2A
+SUBJECT:Flying Disc Project
+Colonel Wraye of Dcs/D as yet (22 December 1954) has no final
+decision from General Putt on the above subject.When he receives
+the decision,he will notify me and has promised to get together in
+a discussion on it.
+BOWEN I.HOSFORD
+Major, USAF
+Directorate of Intelligence
+BAeHMANeI
+FoRRonze1
+BimnezB
+&A
+NW91198Doclld.34745775
+Page 265
+
+=== page 35 ===
+OIN-2x/Rewrtn 25Jul/colgchneider/gmk/
+77175
+XNEAe
+APOXI-2C4
+AFOOP  Cooraination
+2
+APODC  Sigmature
+L/col Whitman/bpe
+52466
+JUL281955
+1780
+(seeret) Reguest NEACror Immediate Pighter Seramble Against Flying Objects
+1.Oa 6 July the cxev of a kC-97 tanker reported the sighting of an unidentified
+orne object in the Rewfoundland area (4gion/595ow).At the time of the sighting a
+GcI radar in the Beme area obtained a radar return of an objeet vhich apparently was
+identical to the one the Kc-g7 crev had under visual obaervation.A comittee,appointed
+by this Direotorate to evaluate this sighting reviewed reports sumarizing the incident
+high performance umconventional aircraft.This Directorate ie of the opinion that the
+development of such en aircraft by an unfrieadly nation vould conatitute a Berious
+technological threat to the United States, and therefore every effort mst be mnde to
+identify sightings in the future.
+2.In its discussion of methods to be ueed to obtain iaentification of objects
+possessing the most likelihood of succees vould be interception of the object by fighter
+Northeast
+3.Attached es Tab A is a proposed message to the Cormender,sti#ie Air Comand
+RECONOENDATION
+h.Sigature of attsched messege.
+#RANK B.CHAPPE
+Colonel USAF
+Directorate of Intelligence
+Coord cy,OIN
+1Dael
+Proposed Msg to
+Cir AAC  Cy for AFODC
+Cy for AFODO
+Cy for AFOIN-2
+Cy for AFOTN-2C
+Summary & Read Cy
+NW911198Doclld:34745775
+Page 266
+
+=== page 36 ===
+SECRET
+AFOII-2C4
+AFOOP  Coordination
+AFODC  2  Signature
+Lt Col Whitmen/ope52466
+) Reguest AAC and BAc for Imediate Fighter Scremble Agninat Fying Objects.
+On 6 July the crew ofe c-g7 tanker reported the sighting of en unidentified
+airborne object in the Bevfoundland area(4glon/595ow).At the time of the slghting
+GcI radar in the same area obtained a radar return of an object which apparently vas
+identical to the one the Kc-g7 crew hed umder visual observation.A committee,appolnted
+by this Directorete to evaluate this sighting revleved reports surorizing the incident
+hovever,the cormittee discu#sed the possibility that the object mlght have been an
+high performence mconventional aircreft. This Directorate is of the opinion that the
+develoynent of auch an aircraft by an unfriendly nation would conatitute a serious
+identify sightings in the future.
+2.In its discussion of methods to be used to obtain identification of objects
+sighted in a sirllar feshion in the future,the conmittee concluded that the method
+po#neosing the most likelihood of success vould be intercepticn of the object by fighter
+if within range be scraabled witbout delay.
+3Attached co TaBs A end B eze tuo propo#ed mes#ages to the Ccmanders,Bortheast
+coamittee.
+RECOMMEHDATION
+h.Sigmature of attached messages.
+X Ineia
+Coord cy,AFOIN
+Cmbk ey,AFOIN-2C4
+MgcOCDRNE
+ey for AFODC
+COORDINATION:
+cy for AFoOP
+AFQt-2C
+AFOIN-2C4  AFOIN-2  AFOIN
+cy for AFOTN-2C
+Col.MaeDuff  Col.  toller  Stybk cy,AFOIN-2C4
+SEGRET
+NW91198Doclld.34745775
+Page 267
+
+=== page 37 ===
+•· 
+COYER$ 
+SUSPENSE 
+OIIIIIII a, 
+DATE 
+AIIISICiiNED .., 
+.,. 
+-..:r 
+( Un.cl) Memorandua for Record 
+Iniiial "lN" column to denote review prior to action. 
+Initial "OUT~' column to denote review of completed action. 
+{X for 
+action; ; for coordination.) 
+18: 
+AJOD-X
+.... 
+.Af0Df-2X 
+C0IIMIIITI (U. ......~-·•,,,.) 
+---,----
+IN 
+OUT 
+Olll-2X 
+1Porwar4ec1. ror your approval and signature. 
+2 Incl• 
+n./o 
+d,...) 
+inal{s) Bo. ---·--"·-
+---------
+/ar• •1)ed1:am (or not ~tt~obt4}, 
+------~----- cl:lSSL. icatlOD 
+this Co ...,...et"!•..,c·., .. ,.,11... e uill b, down-
+~.... 
+'.;.)k-' 
+..........,.,,,, 
+; 
+.ed to 
+!~"'-"~ 
+-·---- ln 
+cordance with Par 
+• A1B 20&-1. 
+OFFICE 
+OFFICE 
+OIN-Xl 
+OfN•lU 
+Sit ARMY OFF 
+o.\TI 
+2 5 JUL 1955 
+C:OMlfENT NO. 
+c. 
+Colonel, USAF 
+Directorate of Intelligenoe 
+PR!YIOUI EDITIONS OF THIS FORII
+AFHQ "~: 53 0-86
+
+=== page 38 ===
+COVER 
+ORIGIN OF 
+SIC 
+.. 
+SUSPENSE 
+ASS l&NED BY 
+ROUTIIQ 
+TE 12 Ju 55 
+SUBJECT 
+lleaonm4111. for Beeonl 
+prior to act ioi.. bitial "OOT• column to det.ote re..-iev of C<npleted 
+1 : 
+.aoD-2 
+P'RON: 
+DOil-20 
+Att&oMt. 1a an Air Statt 8wr7 Suet oGIIIIPlY1Jac nth paragrapll 2.a. of CWu 
+2. 
+2·Incla 
+Incl 1 
+MM~-1 Incl 
+.... ueet 
+2 1u1a 
+Colon.el, USAJ 
+Directorate of Inte1111..,. 
+VIRGIL L. ZOLLER 
+-
+..i.....t•) ... 
+.. ....,.
+.1~ •• "°' ..., ...... .. 
+ilasalf!catlon ot thia ­
+or__. \e
+........... 
+0-88 
+'EltVfOUS EDfTIONJ 0, Tttt• J'eRM W.Y K 
+USED,
+
+=== page 39 ===
+SUSPENSE 
+at 161H OF &AS IC 
+DATE 
+0IN-2Cl~ 
+D IY 
+TE 
+TYPE 
+SUBJECT 
+Memorandum. for Record 
+ROUTING 
+r to &ctioa. Initial "OUT" column to deuote reTiew of completed 
+T : 
+AFOIN-2 
+f'ltOM: AFOIN-2C 
+Col. Ma.cDuff 
+COMi£NTS( 
+!Ot AJOD-2C 
+15 JlllJ' 1,,,
+e-..•.a 
+l 
+AftD-lt' 
+1. A con ot ~ 
+•'"aebM. 
+te .UOD•ll ..._ .UOD-2.A.. 
+1. tt ia teaint tbat yow. tau the.tollolt1.nc two ~iou; 
+it. 
+•· PrQue a letter to t1ae »cs ,eJ=-tina, r.r . ....-.i SUrtor4'• a1patve, 
+GOat&iaiJla the i-ec-alat1ca of~ 9 of~ :a. 
+'b. 
+Prepare a ,-er for :rel-• to the BCD coataill1Jlc the 1.afort111.t1• 
+1:aclde4 iJl ~ 1 ~ 
+6 ~ ,-r 
+. 
+'!Ilia pqer alllul4 -• cocml1u.te4 
+tbnq'b .DGD-2 prior to rel-•. 
+.E. SCHIIIDD 
+·.·•·~:,~ 
+Illcl 
+Colonel, US.A.1' 
+~b7 
+Directorate ot Intellia•DO• 
+4M ll .r.l 55 
+COl. 
+7 
+FCRM
+AFHQ tt JUL 94 0-88 
+. ,£Rvtous u1n0Ns o, THtl '°""' MAY H usro. 
+l
+
+=== page 40 ===
+* 
+., 
+,. • 
+.;,' 
+,. 
+.AFOIN-2C4
+' 
+Col. MacDuff/bps/524-66 
+w/11 July 1955 
+MEMORANDtM FOR RECORD 
+PROBUM: 
+.. 
+.... -­
+1. 
+To evaluate Kc 97 crew sightings and ground radar returns of object in 
+the Newf'o,mdland.. area (491 
+5950W) . 
+FACTS AND DISCUSSION:
+--··· 
+.... ·----- ...... ­
+2. 
+OIN-2C directed ·the OIN-2C cotmllJ.ttee 011 8 July to evaluate the 6 July 
+Kc 97 sightings and GCI radar returns over Newfound.land as summarized and detailed 
+inCAF IN 15592, dtd 6 JuJ.y 55 and CAF IN 90703 dtd 7 July 55. 
+3. In arriving at the following conclusions the conmittee reviewed reports 
+summarizing the incident, the crew interrogations and the NEAD evaluation of 
+the j_nc1.dent. 
+In addition certain new U.S. and Canadian developments in high 
+performance unconventional aircraft were considered. 
+CONCLUSIONS: 
+4. It was concluded that no intelligence is available to support or deny 
+the existence of unconventional Soviet aircraft comparable to those un.der 
+consideration in the US and Canada and provid1.ng performance such as reported. 
+5. 
+The committee was unable to explain the simultaneous ground radar 
+returns and aircrew visual sightings, and tentatively accepts the NEAC evaluation 
+attributing the :i.ncident to electrical phenomenon on the one hand and mis­
+interpretation of -the s:i.ghtings by aircrew members on the other. 
+6. It was further concluded that this inc:f.dent should be classified as UFOB. 
+7. This i ten1 is not consj_dered suitable for inclusion in D/I Policy Book 
+or the Daily Staff Di..gest. 
+RECCMOOIDATIONS:
+....... 
+8. 
+Due to the serious technological threat should tmfriendly nations succeed 
+in developing high performance unconventional ai.rcraft increased effort should 
+be made by all collec·tion agencies to penetrate the Soviet Research and Development 
+establishments a.nd programs in order to give the U.S. adequate warning of any 
+developments in this area. 
+9. It is further recommended that in the event of future incidents of this 
+nature fighter scrambles be effected without delay. 
+COORDINATION: 
+....... i···• ■ •· 
+I ■■ 
+■ -■U 
+AFOIN-2C4, Col. MacDuff, ext. 52 
+AFOIN•-2Cl, Lt. Col. Farrior, ext. 
+AFOIN-2C2, CoJ.. Gould, ext. 56200 
+AFOIN-205, Col. OWynne,,ext. 55538
+
+=== page 41 ===
+TO 
+DEPARTMEN 
+----,---------+-----+--------«-------'I GRADE -
+SUMMARY 
+l. On 6 July the cm ot a 
+e'b.1ect 1n the l'elffnndlaa4 aNt& 1 
+CICI raclar in the aaae ar-. obtaiaed a raclar r•~ o~,aa !b.1ect vllich apparently,,.. 
+14-'tical to 1:he one the KC-97 crew ba4 Dier viaual obeenation. 
+by tbia Directorate t. eV&l:ct&te this sighting reviewed r-.,orta n111~:riz1Dg the inciclent 
+by the Bortlleaat Air CCIIIIM4. 
+' 
+A.F RQ- 50 fl!."' 21 June 48)
+44► 
+....,' 
+Hf}I 10-5 
+I 
+OFFICE OF PREPARATION 
+.UOil-204 
+TEL.
+SURNAME 
+Col Whitaain/t>PS 
+52466 
+l'.C-97 taker ~rtecl the aigb:tillg ot an Wli4entifie4 
+) • 
+At the tiae ot the aightiq a 
+A CQllllittee, appoiatec1. 
+!he e-:1ttee ten:tativel.1' attribute4 the sighting to 
+electrical ph-.eacm and visual Jliainte17retaticm by aircrew J1811ltera. . At the auae tiae, 
+honver, the P--~ttee 41acuee4 the poaaibility that the object might have been an 
+hip pertomu.ce 'IUlCODva.ticmal aircraft. !bi• Directorate is or the op1Jlien that tbe 
+clevelopaent of such an aircraft by u untri~_nation woucl. conetitute a aeriou 
+teolmelopcal threat to the Uaited states, and therefore eve-ry ettort mat be aa4e to 
+14eatity ·aightiaga 1n the tature. 
+... 
+2. In ita cliacuaaioa of aethecla to be uaed to obta:f.B 1i.ent11'1catien or objects 
+aighte41a a similar fashion ill th.e tuture, the CGIIM:Jttee eoael114ecl that the aetho4 
+po•••••iD& the ••t l1ke.l.ihoe4 of su.ceeaa YWl4 1-e interceptio ot the ob.1ect by tia;b.ter 
+'tile •~t •t :tat.are incicleJlta ot.thia natve fighters
+ulq. 
+, 
+, 
+•. •• 
+. 
+.• . 3•. Atta.cul u !ab A ia a JropNe4 •••ace to the ee.uMr IIACCII, tirectiBg •• 
+• aCJ:'lllllJi. ot 
+llaJra aa reecaanua 1t7 tu Nll■i ttee. 
+• 
+•• 
+DCCIIIIIDA.TIOJI 
+FRANK B. CHAPPELL
+It.. Sipature of attached •aaage. 
+Colonel USAF 
+Directorate ot Intelligex1ce 
+l Incl 
+PrQoae4 ••a to 
+C4r DAC 
+~1703 
+I 
+00 11579
+
+=== page 42 ===
+L13/  OSCOANIO
+RECEIVED
+AUG  HQ USAF
+1955AUG171454
+AFODC
+REC'D
+23AUG1955
+DIR/INT
+HQ USAF
+151
+1955AUG22
+AFODC
+DISPATCHED
+NM91198Docld:34745775
+Page273
+
+=== page 43 ===
+SECRET
+AFOIN-2C4/LtCol Trites/ops/52466
+w/5Aug55
+INT22
+INT2-2-2
+xaaCaal
+9AUG 1955
+AFOTIN
+TO:  Chief of Steff
+Royal Canndian Air Force
+Ottawa, Canada
+ATTn:Director of Air Intelligence
+1.Inelosed are summaries (TAB A and TAB B) of the Headquarters uSAF
+Committee that eveluated tvo incidents in which uBAF aircraft creus reported
+unusual sightings.The incidents are as follovs:
+a.A serles of sightings by B-l7 aircreft creus over the Canadian
+Archipelago between 1 and 8 Jume 1955.(TAB A)
+b.6 July 1955 sightings of Unidentified Object in the Newfoundland
+erea by Kc-g7 aircraft.(TAB B)
+2.If further information is desired in this matter,please address
+reguest to the attention of Director of Intelligence,Headquarters UsAF.
+FOR THE CHDEF OF STAFF:
+C.U.TRUE
+Colonel,USAF
+2Inels  Directorate of Intelligenoo
+1.TAB A
+2.TAB B
+OUT
+15AUG195
+206
+COORDINATION:  AFOIN-2C4  AFOE2C  AFOIN-2
+Aalebabbver
+Col MacDuff
+VAFOIN Coord.cy
+AFOIN-2 cy
+SECRET
+NW91198Doclldt:34745775
+Page 274
+
+=== page 44 ===
+SUBJECT:
+RB-47 Aircreft Crev Over Canadian Arehipelngo
+十A区
+1The Heedguerters UBAF Committee on 23 June 1955 considered all evailable  A
+aSubject to receipt of additional information,the visual sightings
+b.The sigmificance af the radar scope presentations cannot be
+evaluated due to lack of detailed information concerning the characteristics
+of the retuxno recefved and the exact nature of the surface below.
+cThe Soviets have the capability of operating reeiprocating engine
+aircraft from ice surfaces and this same capability could apply to Jet operations
+although no firm evidence of Soviet jet aircraft operations from ice is available.
+aThere is no firm evidence that Soviet aircraft were flying in the
+e.In the past fev years (since 195o), there have been a number of
+aircraft sightings in the Arctic region betveen Alaska end Greenland that have
+not been identified.The sightings were derived from reports of contrails,
+actual aircreft, sounds of Jets and reciprocating engines, end flying objects
+One sighting has been identified as Soviet eircraft.
+SECRET
+NW91198Doclld:34745775
+Page275
+
+=== page 45 ===
+SECRET
+(Unel) Headguarters USAF Evaluation of 6 July 1955 Sightinge of
+SUBJECT:
+Unidentified Object in the Nevfoumdland Area.
+1.The Headquarters USAF Committee on 8 July 1955 reviewed all available
+inNewfoundland area(491on/595ow)
+2.The committee findings are as follows:
+a.After reviewing all reports received,and considering certain
+nev U.S. and Canadian developments in high performance aircraft it is concluded
+that no intelligence is available to support or deny the existence of un-
+U.S. end Cenada and providing the performance ss reported in this incident.
+b.The committee was unable to explain the simultaneous ground radar
+returns and aircrew vleual sightings, and tentatively attributes the incident
+members.
+SECRET
+NW91198Doclld.34745775
+Page276
+
+=== page 46 ===
+SEGRET
+AFOIN-2C4
+Lt Col Trites/bps/52466
+w/3Aug55
+MEMORANDUM FOR RECORD
+PROBLEM:
+l.To forward to RCAF the findings of the Hg USAF Committee
+FACTS AND DISCUSSION:
+2.AFoIn-2 formed a committee to evaluate two incidents.The incidents
+were as follows:
+8.  Sightings by RB-47 crews in Canadian Archipelago between 1-8
+June 1955.
+b.Sightings by Kc-97 crew near Newfoundland area on 6 July 1955.
+3.Results of the Committee findings were forwarded and approved by
+AFOTN-2.AFoI-2 recommended that RcAF be appraised of the committee findings.
+4.Attached letter to Chief of Staff,RCAF,contains the committee
+findings.
+5.This item is not suitable for inclusion in the D/I Policy Book or
+the Daily Staff Digest.
+RECOMMENDATION:
+6.  That AFoIN-2 approve attached letter to Chief of Staff,RcAF.
+Letter should be forwarded to lB4 for further transmission to RcAF.
+COORDINATTON:
+AFOIN-2CCo1.Zoller,ext.71577
+AFOIN-2  Col.Morrow,ext.7lll0
+SECRET
+NW91198Docldl:34745775
+Page 277
+
+=== page 47 ===
+SECRET
+AFOIN-1A3/Maj Bogan/31r/76095
+Wrtn9 Sep 55,rewrtn13Sep55
+Rewrtn Col Richman/Maj Voorhees/mvr/75818
+on23Sep55
+HNT2-2-7
+29SEP1955X9F0/N-4
+MEMORANDUM FOR THE DIRECTORAFOIN4,WRIGHT-PATTERSON AFBQHIO
+Xmeteovt
+SUBJECT:（Unclasaified) Meteor Data Obtained by AN/FPS-17
+lReference is made to the attached letter from Rome Air
+Developnent Center,dated 6 July l955,letter your Headquarters,
+Command,dated 22 July 1955,all with subject as above.
+2.This Headquarters has notified Headquarters ARDc that your
+organization is responsible for distributing technical data from
+AN/Fps-l7.If any unusual dissemination problems arise,which are
+not covered by current security policies, it is requested that they
+3Inols:
+FRANK B.CHAPPE
+Colonel USAF
+Development Center,
+Directorate of Intelligence
+6July55。
+2.Cy ltr fr AFOIN-4
+14July 55.
+3.Cy ltr fr ARDC
+22July55。
+OUT
+3127
+B/I File Copy
+DIN-LX1
+bllol
+AFOIN-lA3 Comeback Copy
+l3 Operations Section File Cy
+SECRE.
+NW91198Doclld:34745775
+Page 278
+
+=== page 48 ===
+SECRET
+AFOIN-1A3/Maj Bogan/elr/76095
+Wrtn 9 Sep 55,rewrtn13 Sep 55
+AFOIN-1A3
+MEMORANDUM FOR THE DIRECTOR,AFOIN-4,WRIGHT-PATTERSON AFB,OHIO
+SUBJEcT:(Unclaasified) Meteor Data Obtained by An/FPS-17
+l.Reference is mnde to the attached letter from Rome Air
+Development Center, dated 6 July 1955,letter/your Headquarters,
+Cornand, dated 22 July 1955,all with subject as above.
+2. This office has notified Headguarters Air Research and
+bution plan for technical data on redaf returns from meteors and
+missiles is satisfactory.
+3. It is requested that your/Center assume complete responei-
+release to commercial firms should generate any need to kmowor
+security problems, these should|be referred to this Headguarters for
+resolution.
+3Inels:
+1.Cy ltr fr Rome Air
+Development Center,
+6July 55.
+2.Cy ltr fr AFOIN-4
+14July 55.
+3.Cy 1tr fr ARDO
+AFOIN-1A3
+AFOIN-1X2AFOI#-IAAFOIN-/
+I/cAdkins l(coordinated on draft)
+File Copy - Directorate of
+-SECRET:  Intelligence
+239
+NW91198Doclld:34745775
+Page 279
+
+=== page 49 ===
+SECRET
+R1060
+RCDIL
+SUBJECT:（Uncl)Meteor Data Obtained by AN/FPS-17  JUL61955
+THRU  Commander
+Air Research and Development Command
+ATTN:RDTDRR (Col.Edward Friedlander)
+Post Office Box 1395
+Baltimore, 3,Maryland
+TO:  Commander
+Air Technical Intelligence Genter
+ATTNATIAA (Lt. Col.James C Manatt)
+Wright-Patterson AF Base, Ohio
+lRadar Set AN/FPs-l7 is obtaining a large quantity of technical
+data on radar returns from meteors and missiles.These data inelude
+frequency of meteor trail returns, height of meteor trails,duration and
+strength of meteor trail returns,echoing areas of missiles, characteris-
+tics of radar returns from missiles, eto.The great value of this infor
+mation to groups woriing on improvements of Radar Set AN/FPS-l7 and to
+discussed by the AN/FPs-l7 Advisory Committee.This committee recommended
+that provisions be made to furnish the above type of technical data to
+those groups working on ICBM and on the AN/FPs-l7.These groups include
+the Lincoln Laboratory, AFCRC, RADC, and several commereial companies
+2.The technical information listed above is now being obtained by
+the General Electric Company.t is recommended that the General Electric
+Company be given permission by your office to provide ADc with meteor
+data obtained by Radar Set AN/FPS-l7RADC wiil arrange for the dissemina-
+tion of these data to other agencies requiring the information.Itis
+and Hr.Howard Davis of RADC.The missile data could be furnished most
+-SECRET
+05-117003658-1
+NW91198DocJld:34745775
+Page 280
+
+=== page 50 ===
+SECRET-
+conveniently by providing duplicates of the magnetie type and of the
+(SEORET)
+portions of the film containing the data.
+3.It is strongly recommended that the above action be expedited.
+savings to the Air Force of several million dollars
+(OBORBT)
+FOR THE COMMANDER:
+JAMES W.ANDERSON,JR.
+Colonel,USAF
+Dir,Directorate of Intel and EW
+C5-112(  M0-3LJE-
+SECRET
+NW91l198Doclld34745775
+Page 281
+
+=== page 51 ===
+SECRET
+R1109
+ATIA  14JUL1955
+TERU:  Commander
+Air Research and Development Command
+ATTN:RDrDRR (Col Edvard Friealander)
+Post 0ffice Box 1395
+Baltimore 3, Maryland
+Commander
+Rome Air Development Center
+ATTN:RcDIL (Col James W.Anderson, Jr.)
+Griffiss Air Force Base
+Rome, New York
+#
+2.The release of data to RADc,AFCRC and Lincoln
+Iaboratory, is concurred in.Hovever, it is planned to
+release these data from this center rather than from the
+General Electric Company,hich will continue to release
+3.Since neither General Electric nor this center
+have facilities to reproduce the magmetic tape, Site 9
+will be reguested to provide pulse-to-pulse photography,
+which they can do with exdsting eguipment.
+4.The Air Technical Intelligence Center vill repro
+5.With respect to meteor data,if your office will
+specify the number of copies reguired, and other supporting
+details needed, RADc vill be furnished these for distribution.
+6.This center will release these data as expeditiously
+FORTHECOMMANBER
+C:AFOIN1A3
+T.J.CONNAIR,JR
+MAJOR,USAF,
+Adjutant
+#55-11566
+05-117
+SECRET
+NW911198Docld:34745775
+Page 282
+
+=== page 52 ===
+CLCVE-
+19JUL1955
+RECEIVED
+14 JUL1955
+TATIC!
+8760
+NW91198Doclld:34745775
+Page 280
+
+=== page 53 ===
+SEORET
+JUL221955
+RDTSI
+SUBJECT:(Uncl) Meteor Data Obtained by AN/FPS-17
+TO:  Direetor of Intelligence
+Headquarters USAF
+ATTN:AFOIN-1A3
+Washington 25,D.C。
+l.Reference is rade to letter from Rome Air Development Center;
+subject as above, dated 6 July 1955,copy attached and letter from
+Air Technical Intelligence Center, same subjeet, dated 14 July 1955
+in ansver to the referenced 6 July letter, copy also attached.（uNCL)
+2.The procedure outlined by the Air Technical Intelligence
+Center on the subject matter is satisfactory to thia Command.
+Request confirmation of this procedure and/or any additional
+guidance deemed neceasary.
+FOR THE COMMANDER:
+2 Inols
+JOSEPH J.PELLEGRINI
+a/s  Lt Colonel,USAF
+Ch, Intel,Recon & Supporting Sys Div.
+This correspondence is
+classified SEorsr because
+of the inclosures and will
+be dowmgraded to UNCLASSIFIED
+upon their removal.
+C5-46412
+SEORET
+NW91198Docld:34745775
+Page 284
+
+=== page 54 ===
+.. 
+,. 
+.....,_ 
+,.... 
+,. 
+- ,lllllt,---;~ •
+............ ........ ,......... 
+11U111tt1111• 
+-
+. 
+•;' 
+. 
+' 
+. 
+. 
+,.....
+..... 
+... 
+,, 
+•' 
+. 
+. 
+. 
+,•.
+....... 
+',,t· 
+: 
+•• ..... 
+-
+. .
+.........,...
+
+=== page 55 ===
+Wrtn 0IN-1A-P/Maj Buskey/ram/54555/wrtn3 Nov55
+Rewrtn 0IN-1XLt Col Green/mvr/71592/8 Nov 55
+2-2-7
+xmalo
+NOV101955
+SUBJECT:(Unel) Importance of CIRVIS Program
+Commander
+Military Air Transport Service
+Andrews Air Forco Base, Maryland
+lAttached copies of correspondence between this headquarters
+and Headquartars, Air Defense Command,are forwarded for your infor-
+ADC as an aid in the early werming of a possible attack on the United
+2.This headquarters agrees with paragraph 3 of the lst indorse-
+ment and takes this opportumity to reconmend contimuing emphasis on
+impressing CIRVIst importance to the civilian agencies involved.We
+recognize that the MTs effort in indoctrinating the various commercial
+airlines, airline pilots,National Business Aircraft Association member
+companies and pilots, and others in similar organizations,has caused
+them to become active participants in the program.
+3The high value which ADC has placed on the civilian effort in
+CIRVIS attests to the truly excellent job that has been done by MATS
+in thia field.It is considered that continuing work with these agen-
+cies is warranted and will pay off by keeping them active in the CIRVIs
+prograne
+BY ORDER OF THB CHIEF OP STAFF:
+1Inel
+CyIst Ind fr
+Hg ADC dtd 27 0ct55
+w/ey B/Ltr dtd
+8SeP 5SECRET)  OUT
+15NOV1955
+DIHJINI
+HQ USAF
+Reader file -lA-P
+306
+D File Cy
+Soe Coodat lelou
+SECRET
+NW91198Doclldl:34745775
+Page286
+
+=== page 56 ===
+OIN-1A-P/MajBuskey/ram/54544
+Written 3 Nov 55
+SECRET
+AFOIN-lA-P
+SUBJECT:(Uncld) Importance of CIRyIS Program
+TO:
+Commander
+Military Air Transport Service
+Andrews Air Force Base, Maryland
+1.Attached copies of correspondence between this
+headquarters and Headguarters,Air Defense Command,are
+forwarded for your informationand to point up the impor-
+tance placed on the CIRvIs program by ADC as an aid in the
+early warning of a possible attack on the United States or
+its forces.
+2.This headquarters agrees with paragraph 3 of the
+lst indorsement and takes this opportunity to recommend
+continuing emphasis on impressing CiRvIst importance to
+the civilian agencies involved.We recognize that the MATS
+effort in indoctrinating the various commercial airlines,
+airline pilots,National Business Aircraft Association member
+companies and pilots, and others in similar organizations,
+has caused them to become active particpants in the program.
+The present high value placed by ADC on the civilian effort
+in CIRvIs attests to the truly excellent job that has been
+done by MATs in this field, one of which we are well aware.
+It is believed that continuing work with these agencies is
+CIRVIS program.
+BY ORDER OF THE CHIEF OF STAFF:
+Se
+CCROGERS
+ndhtalne
+Directorate of Intelligonce
+lIncl
+Cy lst Ind fr
+Hg ADC dtd 27 0ct 55
+w/cy B/Ltr dtd
+cc: Comeback cy-lA-P
+8 Sep 55 (SECRET)
+Reader file  lA-P
+D/I file cy
+OFFICE SYMBOL
+OIN-lA-P  BINIXI
+2  OIN-IA
+Simgture cl
+Resataibte C
+lnternzl Ollce
+Coardination
+NW91198Doclld:34745775
+Page287
+
+=== page 57 ===
+.. 
+,r 
+NOV 
+3 1955
+IIBIIORANDt111 FOR THE RECORD 
+SUBJECT: 
+CIBVIS Program 
+1. 
+In accordance with AFR 200-3, Bq KATS, is responsible
+for contacting commercial airlines and pilots to indoctrinate 
+them and secure their participation in the CIRVIS program as 
+outlined in the JAMAP 146 series. 
+2. 
+Intelligence Division, Rq JIATS, has done an out­
+standing job in this indoctrination, having contacted coJD.ercial 
+airlines, the National Business Aircraft Association, and the 
+pilots in both. 
+They have secured the cooperation of all 
+coapanies and associations through writing a multitude of 
+letters. 
+They have gone into the field and personally lectured 
+to regional pilots' meetings and have succeeded in getting a 
+real interest in CIRVIS aroused for the first tiae. This has 
+been a treaendous task a.nd has only been accomplished by an' 
+exceptional effort. However, the only way to keep the interest 
+at a peak is to keep. eaphasizing the illlportance of the CIRVIS 
+program to them.. 
+MATS' efforts aust continue. 
+3. Al'OIK-lA-P, wherein lies the responsibility for 11.oni­
+toring the CIRVIS program. for APOIN, and in part for Hq USAF, 
+has long felt that JIATS should be compliaented in writing on 
+their fine job, and ~t the same tiae be urged to continue their 
+prograa. It is felt that any letter of recognition or 
+comaendation should COJl.e originally from CINCON.AD and an in­
+foraal suggestion has been made along these lines. 
+4. 
+However, this seeas like a good opportunity for 
+us to easily and naturally show our awareness of and satisfac­
+tion for a job well done. 
+Hence, the forwarding of the 
+correspondence from ADC by the letter indicating our apprecia­
+tion.· It is felt that we should take this chance to help
+the• continue the good work.
