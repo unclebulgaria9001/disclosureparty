@@ -14,6 +14,60 @@
 - **[🗺️ GeoTimeline Map](https://unclebulgaria9001.github.io/disclosureparty/timeline.html)** - Interactive world map
 - **[📋 Chronology List](https://unclebulgaria9001.github.io/disclosureparty/timeline.html)** - Detailed event viewer
 - **[📡 NHI Contact Message](https://unclebulgaria9001.github.io/disclosureparty/viewer.html#contact)** - Public message to NHI
+- **[📂 2026 UFO Files](https://unclebulgaria9001.github.io/disclosureparty/uap-files.html)** - Search the government's 2026 UFO/UAP releases ([get the data](#-2026-ufo-files-data))
+
+---
+
+## 📂 2026 UFO files data
+
+Everything the [2026 UFO Files page](https://unclebulgaria9001.github.io/disclosureparty/uap-files.html) searches is free to download.
+
+### The easy way: download one zip file
+
+1. Click **[⬇️ Download uap-2026-data.zip](https://github.com/unclebulgaria9001/disclosureparty/releases/latest/download/uap-2026-data.zip)** (about 10 MB).
+2. Unzip it: on Windows, right-click the file and choose **Extract All**; on a Mac, double-click it.
+3. Open **files.json** in your web browser (drag it onto a browser window), or open any **.txt** or **.md** file in Notepad, TextEdit or any text editor. The folder has a README.txt that explains each part.
+
+### What's in it (`dist/uap-2026/`)
+
+- **`files.json`**: one entry for each of the 602 items (documents, videos, pictures and sound): title, agency, release, dates, page count, kind of file, places, tags and the link to the original.
+- **`text/`**: the text of the 416 documents, one `.txt` file each. Each page starts with a line like `=== page 3 ===`. The text was read by machine from old scans, so some of it is garbled.
+- **`summaries/`**: a plain-language summary of each item (602 files), plus one list for each of the 9 releases.
+- **`search-index/`** (in the repository only, not in the zip): the word index the page uses to search quickly. Rebuild it with `python tools/build_uap_index.py`.
+
+The original files are **not** stored here. They stay on [war.gov](https://www.war.gov) (documents and pictures) and [dvidshub.net](https://www.dvidshub.net) (video and sound); `files.json` links to each one. Personal email addresses and phone numbers were removed from the text; office numbers printed in the official papers were left in.
+
+### Direct links
+
+- [files.json on the site](https://unclebulgaria9001.github.io/disclosureparty/dist/uap-2026/files.json)
+- [Browse the folder on GitHub](https://github.com/unclebulgaria9001/disclosureparty/tree/main/dist/uap-2026)
+- [The zip file (latest version)](https://github.com/unclebulgaria9001/disclosureparty/releases/latest/download/uap-2026-data.zip)
+
+### For programmers: with git
+
+The whole site and its data:
+
+```bash
+git clone https://github.com/unclebulgaria9001/disclosureparty.git
+```
+
+Only the UFO files data (a "sparse checkout", which downloads just that folder):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/unclebulgaria9001/disclosureparty.git
+cd disclosureparty
+git sparse-checkout set dist/uap-2026
+```
+
+### Making a new zip after a government release
+
+1. Update `files.json`, `text/` and `summaries/`, then run `python tools/build_uap_index.py`.
+2. Run `python tools/package_uap_data.py`. It writes `build/uap-2026-data.zip`.
+3. On GitHub, open the release **uap-2026-data**, delete the old `uap-2026-data.zip` and upload the new one. The download link above keeps working.
+
+### Can I reuse it?
+
+The government files are US public records. This project's licence is stated at the end of this README (public domain, CC0 1.0); there is no separate licence file yet.
 
 ---
 
