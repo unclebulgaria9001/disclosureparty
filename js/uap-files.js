@@ -142,16 +142,26 @@
   }
 
   // ---------- filters and the address ----------
+  const UNKNOWN = 'unknown';                          // decade option for files with no usable date
+  const FILTER_NAMES = { release: 'Release', agency: 'Agency', decade: 'Decade', type: 'Kind of file', verdict: 'Verdict' };
+  /** The value a file has for a filter ('' = none). Files with no usable date go under "date unknown". */
+  const valueOf = (f, key) => (key === 'decade' ? (f._decade || UNKNOWN) : String(f[key] || ''));
+  const valueName = (key, v) => (key === 'release' ? releaseName(v) : key === 'decade' && v === UNKNOWN ? 'date unknown' : v);
+
   function fillFilters() {
-    const count = (key) => {
-      const c = new Map();
-      files.forEach((f) => { const v = key === 'decade' ? f._decade : f[key]; if (v) c.set(v, (c.get(v) || 0) + 1); });
-      return [...c].sort((a, b) => (key === 'decade' || key === 'release' ? String(a[0]).localeCompare(String(b[0])) : b[1] - a[1]));
-    };
     FILTERS.forEach((key) => {
+      const c = new Map();
+      files.forEach((f) => { const v = valueOf(f, key); if (v) c.set(v, (c.get(v) || 0) + 1); });
+      const vals = [...c].sort((a, b) => (key === 'decade' || key === 'release'
+        ? (a[0] === UNKNOWN) - (b[0] === UNKNOWN) || String(a[0]).localeCompare(String(b[0]))    // "date unknown" last
+        : b[1] - a[1]));
       const sel = $('#f-' + key);
-      const vals = count(key);
-      vals.forEach(([v, n]) => { const o = el('option', null, (key === 'release' ? releaseName(v) : v) + ' (' + n + ')'); o.value = v; sel.append(o); });
+      vals.forEach(([v, n]) => {
+        const o = el('option', null, valueName(key, v) + ' (' + n + ')');
+        o.value = v; o.dataset.label = valueName(key, v);
+        sel.append(o);
+      });
+      sel.options[0].dataset.label = sel.options[0].textContent;
       if (key === 'verdict') $('#verdictBox').hidden = !vals.length;
     });
     const tops = files.filter(isTop).length;          // the toggle appears once the data has top findings
@@ -194,15 +204,14 @@
     terms = parseQuery(q);
     const want = {};
     FILTERS.forEach((k) => { want[k] = $('#f-' + k).value; });
-    let pool = files.filter((f) => FILTERS.every((k) => !want[k] || (k === 'decade' ? f._decade : f[k]) === want[k]) &&
-      (!topOnly || isTop(f)));
 
+    // 1. which files match the search words (all files, so the filter counts can be worked out from it)
     const hits = new Map();                          // file number -> {score, page}
     if (terms.length) {
       status('Searching…');
       const perTerm = await Promise.all(terms.map(textHits));
       if (mine !== searchNo) return;
-      for (const f of pool) {
+      for (const f of files) {
         let score = 0, page = null, ok = true;
         terms.forEach((t, i) => {
           const inTitle = (f.title || '').toLowerCase().includes(t);
@@ -214,7 +223,14 @@
         });
         if (ok) hits.set(f._n, { score, page });
       }
-      pool = pool.filter((f) => hits.has(f._n)).sort((a, b) => hits.get(b._n).score - hits.get(a._n).score);
+    }
+    // 2. the files that pass the search, Top findings and every filter except `skip`
+    const passes = (f, skip) => (!terms.length || hits.has(f._n)) && (!topOnly || isTop(f)) &&
+      FILTERS.every((k) => k === skip || !want[k] || valueOf(f, k) === want[k]);
+    let pool = files.filter((f) => passes(f, null));
+    updateCounts(passes, want);
+    if (terms.length) {
+      pool.sort((a, b) => hits.get(b._n).score - hits.get(a._n).score);
     } else {
       pool.sort((a, b) => String(b.release_date || '').localeCompare(String(a.release_date || '')) ||
         String(a.doc_date || '').localeCompare(String(b.doc_date || '')));
@@ -227,8 +243,41 @@
     status(results.length + (topOnly ? ' top findings' : ' of ' + files.length + ' files') +
       (terms.length ? ' match "' + q + '"' : '') + (filtered ? ' (filtered)' : '') +
       (q && !terms.length ? ' — those words are too common to search on their own' : ''));
-    if (!results.length) $('#results').append(el('p', 'empty', 'No files match. Try fewer words, or clear a filter.'));
+    if (!results.length) $('#results').append(noResults(q, want));
     if (view === 'graph') drawGraph(); else showMore();
+  }
+
+  /** Each option shows how many files it would give with the search and the other filters as they are now.
+   *  Options that would give nothing are greyed out and can't be picked (the one already chosen stays pickable). */
+  function updateCounts(passes, want) {
+    FILTERS.forEach((key) => {
+      const c = new Map();
+      let all = 0;
+      files.forEach((f) => { if (passes(f, key)) { all++; const v = valueOf(f, key); c.set(v, (c.get(v) || 0) + 1); } });
+      [...$('#f-' + key).options].forEach((o, i) => {
+        const n = i === 0 ? all : (c.get(o.value) || 0);
+        o.textContent = o.dataset.label + ' (' + n + ')';
+        o.disabled = i > 0 && n === 0 && o.value !== want[key];
+      });
+    });
+  }
+
+  /** Nothing matched: say which search and filters are in use, with buttons to loosen them in one click. */
+  function noResults(q, want) {
+    const box = el('div', 'empty');
+    const used = FILTERS.filter((k) => want[k]).map((k) => (k === 'release' ? '' : FILTER_NAMES[k] + ': ') + valueName(k, want[k]));
+    if (topOnly) used.push('Top findings only');
+    box.append(el('p', 'why', 'No files match' + (terms.length ? ' "' + q + '"' : '') +
+      (used.length ? ' with these filters: ' + used.join(', ') + '.' : '.')));
+    const row = el('div', 'fixes');
+    const button = (label, fn) => { const b = el('button', 'btn', label); b.type = 'button'; b.addEventListener('click', fn); row.append(b); };
+    const clearFilters = () => { FILTERS.forEach((k) => { $('#f-' + k).value = ''; }); setTop(false); };
+    if (used.length && terms.length) button('Keep the search, clear the filters', () => { clearFilters(); writeUrl(true); search(); });
+    if (used.length && !terms.length) button('Remove the filters', () => { clearFilters(); writeUrl(true); search(); });
+    if (terms.length && !used.length) box.append(el('p', null, 'Try fewer or shorter words.'));
+    if (used.length && terms.length) button('Clear everything', () => { $('#q').value = ''; clearFilters(); writeUrl(true); search(); });
+    box.append(row);
+    return box;
   }
 
   function showMore() {
