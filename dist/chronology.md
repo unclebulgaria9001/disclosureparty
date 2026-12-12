@@ -4,16 +4,29 @@
 
 From July 12 to 29, 1952, a series of UFO sightings occurred over Washington, D.C., becoming known as the Washington flap or the Invasion of Washington. Notably, the events of July 19–20 and July 26–27 saw increased UFO activity. Air traffic controllers, pilots, and radar centers reported unident...
 
+**2026 files say:** Two copies of this Air Force and Navy study were released in 2026 (December 1948 and April 1949). Finding: some real object had been seen but was not identified. Of about 210 sightings only 18 had been explained: 3 hoaxes, 2 unreliable witnesses, and 13 planets or balloons. Its long section on why the Soviet Union might fly such craft is guesswork, not evidence.
+
 **Links:**
 
 [https://catalog.archives.gov/id/40989309](https://catalog.archives.gov/id/40989309) 
 [https://catalog.archives.gov/id/40989309?objectPage=9](https://catalog.archives.gov/id/40989309?objectPage=9) 
+[Summary: DOW-UAP-D094, Analysis of Flying Object Incidents in the United States, 1949](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D094.md)
+[Original file on war.gov: DOW-UAP-D094](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D094_Analysis-of-Flying-Object-Incidents-in-the-US_1949.pdf)
+[Summary: DOW-UAP-D093, Analysis of Flying Object Incidents in the United States, 1948](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D093.md)
+[Original file on war.gov: DOW-UAP-D093](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D093_Analysis-of-Flying-Object-Incidents-in-the-US_1948.pdf)
 
 \
 
 ## 1947 - Maury Island Incident #USA
 
 On June 21, 1947, in Maury Island, Washington, Harold Dahl and his son Al reported encountering UFOs while working near the Puget Sound. Dahl claimed that UFOs dropped molten slag-like material onto his boat, injuring his son and killing his dog. He later received a series of threatening messages...
+
+**2026 files say:** Finding: the FBI file records the story as a hoax. The two men later signed a statement that it was not true, and the "fragments" were waste rock (section 3 of the FBI "flying discs" file, pages 33, 37, 51).
+
+**Links:**
+
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_003, 65 HS1-834228961 62-HQ-83894 Section 003](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_003.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_003](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_3.pdf)
 
 \
 
@@ -47,13 +60,91 @@ The Battle of Los Angeles occurred on February 24-25, 1942, in Los Angeles, Cali
 
 \
 
+## 1948, December 5 - "Green fireballs" begin over the atomic sites of New Mexico #MilitaryEncounters #NuclearSite #ScientificStudies #MultipleWitness #USA
+
+From 5 December 1948 bright green lights were seen crossing the sky almost level and without sound, in the area between Los Alamos, Las Vegas (New Mexico) and west Texas, where the atomic weapons sites were. Witnesses included scientists, pilots, security guards and Air Force investigators (claims). One on 30 January 1949 was seen by "several thousand" people over a worked-out path of about 143 miles, with no boom and no pieces found.
+
+**Findings:** a university meteorite expert, Dr Lincoln LaPaz, listed 11 ways the fireballs differed from normal meteors. At a secret meeting at Los Alamos on 16 February 1949 the physicist Edward Teller argued that a solid object at that speed would make a loud blast; the meeting reached no explanation and agreed to keep studying. Air samples tested for copper dust were "negative or inconclusive". In May 1950 the sightings were still "continuing".
+
+**Event Type**: Sighting_Wave, Scientific_Review
+**Credibility**: 5/5 (Official Air Force and atomic weapons office file and a word-for-word meeting record, many trained witnesses; no explanation was reached)
+**Primary Actors**: Dr Lincoln LaPaz (meteorite expert), Edward Teller (physicist)
+**Agencies**: Air Force, Armed Forces Special Weapons Project (Sandia), Los Alamos laboratory
+**Evidence Strength**: Moderate (3/5) - many consistent witness reports and a plotted path, but nothing recovered and no instrument record
+
+**Links:**
+
+[Summary: DOW-UAP-D017, UAP Reported at Sandia Base, 1948-1950](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D017.md)
+[Original file on war.gov: DOW-UAP-D017](https://www.war.gov/medialink/ufo/052226/release_02/documents/DOW-UAP-D017_General_Correspondence_Of_Sandia.pdf)
+[Summary: DOE-UAP-D004, Los Alamos Conference on Aerial Phenomena, 1949](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOE-UAP-D004.md)
+[Original file on war.gov: DOE-UAP-D004](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949.pdf)
+
+\
+
+## 1948, October 1 - Pilot chases a ball of light over Fargo, North Dakota #MilitaryEncounters #FighterIntercept #PilotReport #USA
+
+A National Guard pilot said he chased a small white ball of light for 27 minutes and that it out-turned and out-climbed his fighter. Two airport controllers and another pilot saw a fast white light (claims). **Finding:** the Air Force ruled out other aircraft and weather balloons. The file gives no cause.
+
+**Event Type**: Military_Encounter
+**Credibility**: 4/5 (Air Force sighting list from the time, several witnesses, no instrument record)
+**Agencies**: Air Force
+
+**Links:**
+
+[Summary: DOW-UAP-D088, U.S. Air Force Analysis of Flying Objects in the United States, 101-172](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D088.md)
+[Original file on war.gov: DOW-UAP-D088](https://www.war.gov/medialink/ufo/061226/release_03/documents/DOW-UAP-D088_US-AirForce_Analysis-of-Flying-Objects-in-the-US_101-172.pdf)
+[Summary: DOW-UAP-D094, Analysis of Flying Object Incidents in the United States, 1949](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D094.md)
+[Original file on war.gov: DOW-UAP-D094](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D094_Analysis-of-Flying-Object-Incidents-in-the-US_1949.pdf)
+
+\
+
+## 1948, January 7 - National Guard pilot dies chasing an object over Kentucky #MilitaryEncounters #FighterIntercept #USA
+
+Tower staff at Godman Field, Kentucky, saw a large object in the sky (claim). A fighter pilot chased it, climbed too high and died in the crash; one officer's note says he passed out from lack of oxygen. An astronomer suggested the object was the planet Venus; another officer wrote that this "does not seem to tally". The Air Force's early incident summaries list the case without a firm explanation.
+
+**Event Type**: Military_Encounter, Aircraft_Loss
+**Credibility**: 4/5 (Air Force incident summaries written at the time; the cause of the sighting is not settled in the file)
+**Agencies**: Air Force
+
+**Links:**
+
+[Summary: 38_143685_box7_Incident_Summaries_1-100, 38 143685 box7 Incident Summaries 1-100](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/38_143685_box7_Incident_Summaries_1-100.md)
+[Original file on war.gov: 38_143685_box7_Incident_Summaries_1-100](https://www.war.gov/medialink/ufo/release_1/38_143685_box7_incident_summaries_1-100.pdf)
+
+\
+
+## 1947, September 27 - FBI Director ends the Bureau's "flying disc" investigations #LegislationPolicy #FOIARelease #FBI #USA
+
+In summer 1947 the FBI checked dozens of reported "discs" at the Army's request. Almost every one it could check was a hoax or an ordinary object. On 27 September 1947 the Director ended all FBI disc investigations and told field offices to pass reports to the Air Forces. For the next 30 years the FBI gave the same answer to the public: not its job, passed to the Air Force.
+
+**Event Type**: Policy_Decision
+**Credibility**: 5/5 (FBI's own headquarters file, released by the government in 2026)
+**Agencies**: FBI, Army Air Forces
+**Related Events**:
+- RESPONDS_TO → 1947 summer wave of "flying disc" reports (evidence: FBI headquarters file, section 3)
+
+**Links:**
+
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_003, 65 HS1-834228961 62-HQ-83894 Section 003](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_003.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_003](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_3.pdf)
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_001, 65 HS1-834228961 62-HQ-83894 Section 001](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_001.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_001](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_1.pdf)
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_002, 65 HS1-834228961 62-HQ-83894 Section 002](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_002.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_002](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_2.pdf)
+
+\
+
 ## 1947, September 23 - General Twinning Memo #HistoricalPreModern #USA
 
 In a document dated September 23, 1947, the Air Materiel Command (AMC) presented its considered opinion on the phenomenon of "Flying Discs," or UFO sightings, which were a subject of intense interest at the time. The document outlined several key points, including the acknowledgment that these si...
 
+**2026 files say:** The memo is in an Air Force file released in 2026 (pages 9 to 11). The general wrote that the objects were real, disc-shaped and metallic, did not rule out a secret United States or foreign project, and noted there was no wreckage. It is an opinion formed from reports, not a finding from physical evidence.
+
 **Links:**
 
 [https://www.documentcloud.org/documents/20797978-twining-memo](https://www.documentcloud.org/documents/20797978-twining-memo) 
+[Summary: 18_100754_-General-1946-7_Vol_2](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/18_100754_-General-1946-7_Vol_2.md)
+[Original file on war.gov: 18_100754_-General-1946-7_Vol_2](https://www.war.gov/medialink/ufo/release_1/18_100754_%20general%201946-7_vol_2.pdf)
 
 \
 
@@ -75,10 +166,14 @@ In a document dated September 23, 1947, the Air Materiel Command (AMC) presented
 
 The Roswell incident in June and July 1947 in New Mexico involved the military's initial announcement of recovering debris from a "flying disc," which was later retracted as a conventional weather balloon. Retired lieutenant Colonel Jesse Marcel's claims in 1978 fueled conspiracy theories that th...
 
+**2026 files say:** The FBI "flying discs" file has one page on this. A message of 8 July 1947 says an Air Force officer described the "disc" as looking like a weather balloon with a radar reflector, and that it was being flown to Ohio for a look (section 1, page 70). Nothing else about Roswell is in the 2026 releases, apart from a 2008 contractor plan that cites a 2002 sworn statement as a claim.
+
 **Links:**
 
 [https://en.wikipedia.org/wiki/Roswellincident](https://en.wikipedia.org/wiki/Roswell_incident) 
 [https://www.reddit.com/r/UFOs/comments/161b6cn/roswell_the_wrightpatterson_air_force_and/](https://www.reddit.com/r/UFOs/comments/161b6cn/roswell_the_wrightpatterson_air_force_and/) 
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_001, 65 HS1-834228961 62-HQ-83894 Section 001](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_001.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_001](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_1.pdf)
 
 **Details:**
 
@@ -95,9 +190,28 @@ It boggles my mind how most people never heard of any of that and instead they j
 
 Civilian pilot Kenneth Arnold. While flying his small aircraft near Washington's Mount Rainier on June 24, 1947, Arnold claimed to have seen nine blue, glowing objects flying fast—at an estimated 1,700 m.p.h.—in a "V" formation.
 
+**2026 files say:** The FBI's "flying discs" file records that an Army agent who interviewed the pilot thought he was sincere (section 2 of the file, pages 161 to 167). The file gives no finding on what he saw.
+
 **Links:**
 
 [https://www.history.com/news/historys-most-infamous-ufo-sightings](https://www.history.com/news/historys-most-infamous-ufo-sightings)
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_002, 65 HS1-834228961 62-HQ-83894 Section 002](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_002.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_002](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_2.pdf)
+
+\
+
+## 1946, July - "Ghost rockets" reported over Sweden #MilitaryEncounters #HistoricalPreModern #Europe
+
+By the end of July 1946 about 1,000 reports of fireballs and cigar shapes had come in from Scandinavia (claim, as counted at the time). A United States War Department intelligence digest judged that only "2 or 3 real incidents, perhaps 5 or 10" looked like real missiles, and that the high ones were "meteors or fireworks". Only bits of slag were ever found.
+
+**Event Type**: Sighting_Wave, Intelligence_Assessment
+**Credibility**: 4/5 (Single official intelligence digest written at the time; it reports others' sightings second-hand)
+**Agencies**: War Department intelligence
+
+**Links:**
+
+[Summary: DOW-UAP-D099, Intelligence Review of “Ghost Rocket” Incidents, 1947](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D099.md)
+[Original file on war.gov: DOW-UAP-D099](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D099_Intelligence-Review-of-Ghost-Rocket-Incidents_1947.pdf)
 
 \
 
@@ -181,10 +295,14 @@ Three months before Roswell, Navy Secretary James Forrestal drafted a confidenti
 
 1813, August 27 - Extraordinary phenomena in the sun On the morning of the 27th August, 1813, the Majestic being then off Boston, the men on board observed, at the rising of the sun, the complete figure of a man in the centre of that luminary, with a flag divided by three lines, in his hand. He w...
 
+**2026 files say:** A wartime file released in 2026 holds reports from night fighter crews over Germany in late 1944 that blinking coloured lights followed them (claims). The British Air Ministry guessed at German jets or rockets and called it "something of a mystery". No finding.
+
 **Links:**
 
 [https://www.reddit.com/r/UFOs/comments/1g6oe97/internationally_reported_ufo_sighting_circa_1815/#lightbox](https://www.reddit.com/r/UFOs/comments/1g6oe97/internationally_reported_ufo_sighting_circa_1815/#lightbox) 
 [https://www.nytimes.com/1944/12/14/archives/floating-mystery-ball-is-new-nazi-air-weapon.html](https://www.nytimes.com/1944/12/14/archives/floating-mystery-ball-is-new-nazi-air-weapon.html) 
+[Summary: 331_120752_Numeric_Files_1944-1945_37153_German_Armament_Equipment_Documents, 331 120752 Numeric Files 1944–1945 37153 German Armament Equipment Documents](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/331_120752_Numeric_Files_1944-1945_37153_German_Armament_Equipment_Documents.md)
+[Original file on war.gov: 331_120752_Numeric_Files_1944-1945_37153_German_Armament_Equipment_Documents](https://www.war.gov/medialink/ufo/release_1/331_120752_numeric_files_1944%E2%80%931945_37153_german_armament_equipment_documents.pdf)
 
 **Photos:**
 
@@ -213,12 +331,22 @@ The United States Air Force established Project Blue Book on March 25, 1952, as 
 **Related Events**: Succeeds Project Sign and Project Grudge; terminated 1969 following Condon Report; influences modern AATIP/AARO programs
 **Causal Impact**: Established first systematic government UAP investigation framework; created classification and analysis protocols; generated extensive case files used by later researchers
 
+**2026 files say:** In a March 1952 talk the head of the office, Captain Edward Ruppelt, said about 1 in 5 of 800 cases were good reports from reliable people with "no conclusions", and about 2 in 100 were hoaxes. The Air Force's 1955 statistical study (Special Report 14) left 434 of 2,199 sightings "unknown" and found no physical evidence; the unknown share fell to 3 in 100 once trained teams went to the scene. In March 1966 the Air Force's science advisers called the office "not investigative enough"; it had three staff.
+
 **Links:**
 
 [Project Blue Book Archive - National Archives](https://www.archives.gov/research/military/air-force/ufos)
 [Project Blue Book - Fold3 Complete Collection](https://www.fold3.com/title/461/project-blue-book-ufo-investigations)
 [Air Force Historical Support Division](https://www.afhistory.af.mil/)
 [Wikipedia - Project Blue Book](https://en.wikipedia.org/wiki/Project_Blue_Book)
+[Summary: DOW-UAP-D154, Transcript of a Presentation by Captain Edward J. Ruppelt, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D154.md)
+[Original file on war.gov: DOW-UAP-D154](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D154_Transcript-of-a-Presentation-by-Captain-Edward-J-Ruppelt-1952.pdf)
+[Summary: CIA-UAP-015, Project Blue Book Special Report No. 14 (Analysis of Reports of Unidentified Aerial Objects)](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-015.md)
+[Original file on war.gov: CIA-UAP-015](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-015-Project_Blue_Book_Special_Report_No_14.pdf)
+[Summary: DOW-UAP-D092, Department of the Air Force Committee to Review Project Bluebook, 1966-1967](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D092.md)
+[Original file on war.gov: DOW-UAP-D092](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D092_DAF-Committee-to-Review-Project-Bluebook_1966-1967.pdf)
+[Summary: DOW-UAP-D096, Correspondence Relating to Project Blue Book, 1955](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D096.md)
+[Original file on war.gov: DOW-UAP-D096](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D096_Correspondence-Relating-to-Project-Blue-Book_1955.pdf)
 
 \
 
@@ -255,10 +383,22 @@ During the Cold War, recently revealed secret files indicate that two U.S. fight
 
 In the film Close Encounters of the Third Kind, there’s a famous scene where a UFO makes the electronics in a car go haywire. The real-life inspiration for that scene came from an incident in 1957, when dozens of citizens of Levelland, Texas, individually reported seeing a rocket or strange light...
 
+**2026 files say:** The Air Force report on Levelland, Texas (2 to 4 November 1957) was released in 2026. **Claims:** six separate sources said car engines and lights died near a glowing egg or torpedo shape. **Finding:** the investigating officer suggested lightning, ball lightning, St Elmo's fire or a burning gas flare, and forwarded the case as "unresolved" (page 21). Other reports from the same week had ordinary answers: at White Sands the setting Moon and Venus; at Kearney, Nebraska, a claimed landing was judged not a real event.
+
 **Links:**
 
 [https://www.history.com/news/historys-most-infamous-ufo-sightings](https://www.history.com/news/historys-most-infamous-ufo-sightings) 
 [https://en.wikipedia.org/wiki/Levelland_UFO_incident](https://en.wikipedia.org/wiki/Levelland_UFO_incident) 
+[Summary: DOW-UAP-D191, Air Intelligence Information Report, Texas, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D191.md)
+[Original file on war.gov: DOW-UAP-D191](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D191-Air_Intelligence_Information_Report_Texas-1957.pdf)
+[Summary: DOW-UAP-D193, Air Intelligence Information Report, New Mexico, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D193.md)
+[Original file on war.gov: DOW-UAP-D193](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D193-Air_Intelligence_Information_Report_New_Mexico-1957.pdf)
+[Summary: DOW-UAP-D192, Air Intelligence Information Report, Nebraska, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D192.md)
+[Original file on war.gov: DOW-UAP-D192](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D192-Air_Intelligence_Information_Report_Nebraska-1957.pdf)
+[Summary: DOW-UAP-D194, Air Intelligence Information Report, New Mexico, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D194.md)
+[Original file on war.gov: DOW-UAP-D194](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D194-Air_Intelligence_Information_Report_New_Mexico-1957.pdf)
+[Summary: DOW-UAP-D195, Air Intelligence Information Report, New Mexico, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D195.md)
+[Original file on war.gov: DOW-UAP-D195](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D195-Air_Intelligence_Information_Report_New_Mexico-1957.pdf)
 
 \
 
@@ -307,6 +447,26 @@ Operation Deep Freeze is the codename for continuous United States military logi
 [U.S. Navy - Operation Deep Freeze](https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/operation-deep-freeze/)
 [NSF U.S. Antarctic Program](https://www.nsf.gov/geo/opp/antarct/)
 [109th Airlift Wing - Antarctic Operations](https://www.109aw.ang.af.mil/)
+
+\
+
+## 1955, October - United States senator reports two discs from a train in the Soviet Union #MilitaryEncounters #CIA #WitnessTestimony #Europe #International
+
+Senator Richard Russell and two staff said two discs rose almost straight up near their train in the Soviet Caucasus (claim). The Air Force officer who wrote it up called the report "remarkable". **Finding:** the CIA later said most of it could "probably be explained" by aircraft or rocket exhaust.
+
+**Event Type**: Sighting, Intelligence_Assessment
+**Credibility**: 4/5 (Named senior official as witness, written up at the time by the Air Force, assessed by the CIA; no instrument record)
+**Primary Actors**: Senator Richard Russell
+**Agencies**: Air Force, CIA, FBI
+
+**Links:**
+
+[Summary: 341_110677_Numerical_File-_5-2500, 341 110677 Numerical File, 5-2500](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/341_110677_Numerical_File-_5-2500.md)
+[Original file on war.gov: 341_110677_Numerical_File-_5-2500](https://www.war.gov/medialink/ufo/release_1/341_110677_numerical_file_5-2500.pdf)
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_008, 65 HS1-834228961 62-HQ-83894 Section 008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_008.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_008](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_8.pdf)
+[Summary: CIA-UAP-D020, Memorandum on Unconventional Aircraft Sightings, 1955](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D020.md)
+[Original file on war.gov: CIA-UAP-D020](https://www.war.gov/medialink/ufo/071026/release_04/documents/CIA-UAP-D020_Memorandum-on-Unconventional-Aircraft-Sightings_1955.pdf)
 
 \
 
@@ -371,11 +531,80 @@ This photograph, taken in 1955, depicts a crashed Flying Saucer that was reporte
 
 \
 
+## 1953, January - CIA science panel advises the government to "debunk" UFOs #ScientificStudies #LegislationPolicy #CIA #USA
+
+Five senior scientists met for a few days at the CIA's request and reviewed the Air Force's best cases. **Findings:** no direct physical threat, no sign of hostile foreign craft, and nothing that called for changing science. The danger they saw was the reports themselves, which could clog emergency channels and hide a real attack. They recommended that the government "strip" UFOs of their "special status" and "aura of mystery", using mass media and psychologists to lower public interest. Members would not rule out visitors from elsewhere but saw no evidence.
+
+The CIA's own papers from 1952 show how it got there: about 1,500 reports, about 20 in 100 unexplained, fewer than 100 "reasonably credible" reports left unexplained, and a wish that "no indication of CIA interest" reach the press. A December 1953 follow-up says the debunking advice had few visible results.
+
+**Event Type**: Scientific_Review, Policy_Recommendation
+**Credibility**: 5/5 (The panel's own report and CIA memos, released by the government)
+**Agencies**: CIA, Air Force
+**Related Events**:
+- RESPONDS_TO → 1952 July Washington DC radar sightings (evidence: CIA memos of August to October 1952)
+
+**Links:**
+
+[Summary: CIA-UAP-002, Scientific Advisory Panel on Unidentified Flying Objects, Report, 1952-1953](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-002.md)
+[Original file on war.gov: CIA-UAP-002](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-002_Scientific-Advisory-Panel-on-Unidentified-Flying-Objects_Report_1952-1953.pdf)
+[Summary: CIA-UAP-007, Current Status Of Unidentified Flying Objects (UFO) Project.](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-007.md)
+[Original file on war.gov: CIA-UAP-007](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-007_Current_Status_of_Unidentified_Flying_Objects_UFO_Project.pdf)
+[Summary: CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D026.md)
+[Original file on war.gov: CIA-UAP-D026](https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.pdf)
+[Summary: CIA-UAP-D027, Office of Scientific Intelligence Briefing on “Flying Saucers,” 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D027.md)
+[Original file on war.gov: CIA-UAP-D027](https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D027-Office_of_Scientific_Intelligence_Briefing_on_Flying_Saucers-1952.pdf)
+[Summary: CIA-UAP-D024, Approval in Principle, Research Concerned with UFOs, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D024.md)
+[Original file on war.gov: CIA-UAP-D024](https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D024-Approval_in_Principle_Research_Concerned_with_UFOs-1952.pdf)
+[Summary: DOW-UAP-D092, Department of the Air Force Committee to Review Project Bluebook, 1966-1967](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D092.md)
+[Original file on war.gov: DOW-UAP-D092](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D092_DAF-Committee-to-Review-Project-Bluebook_1966-1967.pdf)
+
+\
+
 ## 1952, July 12 - Washington, D.C., UFO incident #USA
+
+**2026 files say:** 59 documents on this event were released on 11 December 2026. **Claims (reports written at the time):** on the night of 19 to 20 July 1952 air traffic controllers at Washington National Airport saw 8 to 10 unknown radar blips; tower staff saw orange lights and an airline captain saw 6 or 7 lights. The Andrews Air Force Base radar saw almost nothing that night. On 26 to 27 July up to 12 blips were seen on both radars; F-94 fighters arrived about two hours late and found nothing solid. One jet pilot thought haze was reflecting ground lights. **Finding:** the Air Force said the blips were probably ground objects picked up because layers of warm air bent the radar beam. Its own technical memo says a "positive and final explanation" was not possible because data was missing. Of 36 short reports from the same weeks, about 24 carry no Air Force view; one is marked "unknown".
 
 **Links:**
 
 [https://en.wikipedia.org/wiki/1952_Washington,_D.C.,_UFO_incident](https://en.wikipedia.org/wiki/1952_Washington,_D.C.,_UFO_incident) 
+[Summary: DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D216.md)
+[Original file on war.gov: DOW-UAP-D216](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D216-%20Air_Intelligence_Information_Report_Washington_%20DC-1952.pdf)
+[Summary: DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D215.md)
+[Original file on war.gov: DOW-UAP-D215](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D215-Air_Intelligence_Information_Report_Washington_D.C-1952.pdf)
+[Summary: DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D225.md)
+[Original file on war.gov: DOW-UAP-D225](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D225-Air_Intelligence_Information_Report_Washington_DC-1952.pdf)
+[Summary: DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D265.md)
+[Original file on war.gov: DOW-UAP-D265](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D265-Project_Blue_Book_July_1952_File_Folder_1_%20Washington_DC-1952.pdf)
+[Summary: DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D266.md)
+[Original file on war.gov: DOW-UAP-D266](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D266-%20Project_Blue_Book_July_1952_File_Folder_2_Washington_DC-1952.pdf)
+[Summary: DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D214.md)
+[Original file on war.gov: DOW-UAP-D214](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D214-US_Air_Force_Flying_Discs_File-1952.pdf)
+[Summary: DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D250.md)
+[Original file on war.gov: DOW-UAP-D250](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D250-Project_Blue_Book_Case_File_Virginia-1952.pdf)
+
+\
+
+## 1952, July 2 - Navy photographer films bright objects near Tremonton, Utah #MilitaryEncounters #PhotoEvidence #VideoEvidence #ProjectBlueBook #USA
+
+A Navy photographer driving with his family said he saw 10 to 14 bright objects "milling about" and filmed them by hand (claim). The Air Force judged him honest and skilled.
+
+**Findings, step by step:** in 1952 to 1953 a Navy photo laboratory said the film showed "light sources", not birds, aircraft or balloons; its size and speed figures assume the lights were five miles away, which nobody measured. Balloon makers said they looked "very closely" like a kind of research balloon. In January 1953 the CIA science panel rejected the Navy view and leaned to birds or reflections. In February 1953 astronomers said the Navy's brightness method was wrong. In 1956 the Air Force concluded the objects were "indeed seagulls". Distance, size and true speed could never be worked out.
+
+**Event Type**: Sighting, Film_Analysis
+**Credibility**: 5/5 (Air Force case file, Navy laboratory report and CIA panel report all released; the film exists)
+**Agencies**: Navy, Air Force, CIA
+**Sensor Type**: 16 mm film, hand held
+
+**Links:**
+
+[Summary: DOW-UAP-D102, Project Blue Book File on Tremonton Film, Utah, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D102.md)
+[Original file on war.gov: DOW-UAP-D102](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D102_Project-Blue-Book-File-on-Tremonton-Film-Utah-1952.pdf)
+[Summary: DOW-UAP-D098, Film Analysis of Unidentified Objects, 1953](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D098.md)
+[Original file on war.gov: DOW-UAP-D098](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D098_Film-Analysis-of-Unidentified-Objects_1953.pdf)
+[Summary: CIA-UAP-002, Scientific Advisory Panel on Unidentified Flying Objects, Report, 1952-1953](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-002.md)
+[Original file on war.gov: CIA-UAP-002](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-002_Scientific-Advisory-Panel-on-Unidentified-Flying-Objects_Report_1952-1953.pdf)
+[Summary: DOW-UAP-PR159, Historical Film of Reported UFOs, Utah, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-PR159.md)
+[Original video on dvidshub.net (the official military media site): DOW-UAP-PR159](https://www.dvidshub.net/video/1023402)
 
 \
 
@@ -494,6 +723,41 @@ The Westall UFO was a reported UFO sighting in Australia that occurred on 6 Apri
 
 \
 
+## 1966, March - Air Force science advisers call Project Blue Book "not investigative enough" #ScientificStudies #LegislationPolicy #ProjectBlueBook #USA
+
+A committee of the Air Force's science advisers reviewed Project Blue Book. The office had three staff and had answered over 3,300 letters. By September 1965 the Air Force had looked into 9,267 reports since 1947 and left 663 unexplained, with no sign of a threat. **Finding:** Blue Book was "not investigative enough"; the advisers recommended paying university teams to study selected cases properly. The Air Force accepted this in April 1966. It led to the University of Colorado study, and the office closed in 1969.
+
+**Event Type**: Program_Review, Policy_Recommendation
+**Credibility**: 5/5 (The advisers' own papers, released by the government)
+**Agencies**: Air Force Scientific Advisory Board
+**Related Events**:
+- CAUSES → University of Colorado UFO study and the 1969 end of Project Blue Book (evidence: the advisers approved the Colorado report in 1969, same file)
+
+**Links:**
+
+[Summary: DOW-UAP-D092, Department of the Air Force Committee to Review Project Bluebook, 1966-1967](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D092.md)
+[Original file on war.gov: DOW-UAP-D092](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D092_DAF-Committee-to-Review-Project-Bluebook_1966-1967.pdf)
+
+\
+
+## 1964, November - Navy radar tracks a fast object near Puerto Rico #MilitaryEncounters #RadarContact #CIA #Navy #LatinAmerica #USA
+
+Radar on a Navy destroyer tracked an object chasing a Navy fighter at over three times the speed of sound; the pilot called it delta-shaped and about the size of a fighter (claims). The Navy first said it was a secret American jet. The CIA wrote that the Navy was "finally convinced" it was not, and asked its scientists to study the radar film. The answer is not in the released file.
+
+**Event Type**: Military_Encounter, Radar_Track
+**Credibility**: 4/5 (CIA memos from the time; the study's result is missing)
+**Agencies**: Navy, CIA
+**Sensor Type**: Ship radar, radar film
+
+**Links:**
+
+[Summary: CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D022.md)
+[Original file on war.gov: CIA-UAP-D022](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D022_Unidentified-Flying-Object-Reported-near-Puerto-Rico_1965.pdf)
+[Summary: CIA-UAP-D023, Briefing Notes for Mr. Walter Elder](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D023.md)
+[Original file on war.gov: CIA-UAP-D023](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D023_Briefing-Notes-for-Mr-Walter-Elder.pdf)
+
+\
+
 ## 1964, April 24 - Lonnie Zamora incident #CivilianSightings #GroundTrace #PoliceWitness #HistoricalPreModern #PhysicalEvidence #USA #NewMexico
 
 On April 24, 1964, at approximately 5:45 p.m., Socorro Police radio dispatcher Nep Lopez received a radio call from Sergeant Lonnie Zamora reporting a possible motor vehicle accident. Zamora advised Lopez that he would be "checking the car down in the arroyo".  Shortly after, Lopez received anoth...
@@ -601,6 +865,23 @@ In Arizona's Apache-Sitgreaves National Forest, logger Travis Walton vanished af
 **Links:**
 
 [https://en.wikipedia.org/wiki/Travis_Walton_abduction](https://en.wikipedia.org/wiki/Travis_Walton_abduction)
+
+\
+
+## 1975, October 27 - Sightings reported at northern United States air bases (as retold in 2009 by a contractor) #MilitaryEncounters #NuclearSite #ContractorClaims #USA
+
+Between late October and early November 1975, security staff at Loring (Maine), Wurtsmith (Michigan) and Malmstrom (Montana) air bases reported low craft or lights near weapons areas, with some radar returns (claims). The 2026 files hold no official papers from 1975 on these events. What they hold is a 2009 retelling by the private contractor for the Advanced Aerospace Weapon System Applications Program, built from books, published accounts and Air Defence log entries. The contractor tried to trace old witnesses and found almost none (at one base, 2 out of 588 names). It wrote that "no true conclusions can be reached".
+
+**Event Type**: Sighting_Wave, Contractor_Review
+**Credibility**: 2/5 (Second-hand retelling by a contractor 34 years later, mostly from books; the contractor itself reached no conclusion)
+**Agencies**: Air Force (1975), DIA contractor (2009)
+
+**Links:**
+
+[Summary: DOW-UAP-D172, BAASS Ten-Month Report, July 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D172.md)
+[Original file on war.gov: DOW-UAP-D172](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf)
+[Summary: DOW-UAP-D171, BAASS Monthly Report, June 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D171.md)
+[Original file on war.gov: DOW-UAP-D171](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D171-BAASS_Monthly_Report_June_2009.pdf)
 
 \
 
@@ -737,6 +1018,62 @@ Multiple townspeople reported humanoid "grey" beings and nearby craft. One of La
 \
 
 # UAP/UFO Chronology - 2000s
+
+## 2009, November 13 - Defense Intelligence Agency refuses extra secrecy for AAWSAP #LegislationPolicy #AAWSAP #DIA #USA
+
+On 24 June 2009 Senator Harry Reid wrote to the Deputy Secretary of Defense that the programme had made "several highly sensitive, unconventional aerospace-related findings" and asked for it to become a restricted special access programme (claim). **Finding, 13 November 2009:** the Defense Intelligence Agency replied that it "cannot find adequate justification". Every paper from 2009 was unclassified, and it was "unaware of any report containing information sufficiently sensitive". **Finding, December 2010:** the agency's director wrote that "we determined the reports were of limited value" to the agency. The programme ended on 21 December 2010.
+
+**Event Type**: Policy_Decision, Program_Termination
+**Credibility**: 5/5 (The senator's letter and the agency's own memos, released by the government)
+**Primary Actors**: Senator Harry Reid, Defense Intelligence Agency
+**Agencies**: DIA, the Pentagon's intelligence office
+**Related Events**:
+- RESPONDS_TO → 2009-06-24 senator's request for restricted status (evidence: the memo answers the letter)
+- CONTRADICTS → claims that the programme produced findings too sensitive to release (evidence: agency memo of 13 November 2009)
+
+**Links:**
+
+[Summary: DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D185.md)
+[Original file on war.gov: DOW-UAP-D185](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf)
+[Summary: DOW-UAP-D183, Correspondence from Senator Harry Reid, June 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D183.md)
+[Original file on war.gov: DOW-UAP-D183](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf)
+[Summary: DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D186.md)
+[Original file on war.gov: DOW-UAP-D186](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf)
+[Summary: DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D188.md)
+[Original file on war.gov: DOW-UAP-D188](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf)
+[Summary: DOW-UAP-D116, AAWSAP Contract Modification P00005, September 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D116.md)
+[Original file on war.gov: DOW-UAP-D116](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D116_AAWSAP-Contract-Modification-P00005-September-28-2010.pdf)
+
+\
+
+## 2008, September 22 - Defense Intelligence Agency signs the AAWSAP contract #LegislationPolicy #AAWSAP #DIA #ScientificStudies #USA
+
+The Defense Intelligence Agency signed the contract for the Advanced Aerospace Weapon System Applications Program (AAWSAP) with a private space company in Las Vegas, the only bidder. The work began because two senators added wording to a 2008 spending bill. **What the contract says:** its purpose is to understand foreign "breakthrough" aerospace technology out to 2050, across twelve study subjects. The words UFO, UAP and "unidentified" do not appear in it. Year one cost about 10 million dollars; about 22 million was paid in all.
+
+**What the contractor did (its own account):** its first plan, in December 2008, was about UFO sightings, a ranch in Utah and a 1977 wave of reports in Brazil, and claimed that non-human biological material had been recovered. No report in the 2026 files shows any such material.
+
+**Event Type**: Program_Creation, Contract_Award
+**Credibility**: 5/5 (The contract and the agency's own papers; the contractor's claims inside its reports are 2/5, with no evidence shown)
+**Primary Actors**: Senator Harry Reid (asked for the work), Defense Intelligence Agency
+**Agencies**: DIA
+**Related Events**:
+- ENABLES → 2009-2010 contractor reports and 37 science papers (evidence: contract deliverables)
+- CONTRADICTS → later public accounts that describe the contract as a UFO study on paper (evidence: the contract text)
+
+**Links:**
+
+[Summary: DOW-UAP-D110, AAWSAP Statement of Objectives, July 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D110.md)
+[Original file on war.gov: DOW-UAP-D110](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf)
+[Summary: DOW-UAP-D111, AAWSAP Solicitation and Original Order, September 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D111.md)
+[Original file on war.gov: DOW-UAP-D111](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D111_AAWSAP-Solicitation-and-Original-Order-September-22-2008.pdf)
+[Summary: DOW-UAP-D182, AAWSAP Statement of Work, August 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D182.md)
+[Original file on war.gov: DOW-UAP-D182](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D182-AAWSAP_Statement_of_Work_August-2008.pdf)
+[Summary: DOW-UAP-D187, DIA Talking Paper for Senator Reid Engagement, January 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D187.md)
+[Original file on war.gov: DOW-UAP-D187](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D187-DIA_Talking_Paper_for_Senator_Reid_Engagement_January-2009.pdf)
+[Summary: DOW-UAP-D168, BAASS Project Management Plan, December 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D168.md)
+[Original file on war.gov: DOW-UAP-D168](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D168-BAASS_Project_Management_Plan-December_2008.pdf)
+
+\
 
 ## 2008, August 28 - Hello from Earth #Outbound #International
 
@@ -1039,12 +1376,20 @@ The New York Times published "Glowing Auras and 'Black Money': The Pentagon's My
 **Policy Impact**: Contributed to 2020-2024 NDAA UAP provisions; enabled whistleblower protections; catalyzed UAPTF and AARO creation
 **Evidence Strength**: Strong (5/5) - Primary source documentation, multiple confirmations, clear temporal precedence, explicit congressional citations
 
+**2026 files say:** The contract and agency papers for the Defense Intelligence Agency programme of 2008 to 2010 (the Advanced Aerospace Weapon System Applications Program) were released in 2026. The contract describes a study of future aerospace technology and does not mention UFOs. About 22 million dollars was paid. In November 2009 the agency refused a request to make the programme a restricted secret programme, and in December 2010 its director wrote that the reports were "of limited value" to the agency.
+
 **Links:**
 
 [NYT Article - Glowing Auras and Black Money](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html)
 [FLIR1/Nimitz Video - DoD Release](https://www.defense.gov/News/Releases/Release/Article/2165713/)
 [Luis Elizondo Resignation Letter](https://www.documentcloud.org/documents/4326714-Elizondo-resignation-letter.html)
 [To The Stars Academy Announcement](https://home.tothestarsacademy.com/)
+[Summary: DOW-UAP-D110, AAWSAP Statement of Objectives, July 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D110.md)
+[Original file on war.gov: DOW-UAP-D110](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf)
+[Summary: DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D185.md)
+[Original file on war.gov: DOW-UAP-D185](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf)
+[Summary: DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D186.md)
+[Original file on war.gov: DOW-UAP-D186](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf)
 
 \
 
@@ -1105,6 +1450,32 @@ Avi Loeb, a prominent astrophysicist at Harvard University, has gained attention
 **Photos:**
 
 ![The First Known Interstellar Object To Visit Our S 1](images/2017-the-first-known-interstellar-object-to-visit-our-s-1.png)
+
+## 2016 - Military aircrews in the Middle East report small fast objects on sensors, 2016 to 2025 #MilitaryEncounters #Infrared #PilotReport #VideoEvidence #MiddleEast
+
+About 35 flight reports and Navy "range fouler" forms from 2016 to 2025, most from the Middle East, were released in 2026 with matching video clips. **Everything in them is what the crew reported; no file has an investigation result.** Crews described, on heat cameras and targeting sensors: a "bouncy ball" that kept pace at over 420 knots for 7 minutes over Syria (November 2023); a small round object just above the Aegean Sea making right-angle turns (October 2023); 10 to 20 bright fast objects over Iraq (March 2023); and six small "agile" spheres in a group (July 2025). Nine reports carry the crew's own rating "benign". The one explained case, a fast low object off Syria in 2016, was called "standard activity". Large parts of the reports are blacked out.
+
+**Event Type**: Military_Encounter, Sensor_Report
+**Credibility**: 4/5 (Official military mission reports; single-crew sensor observations with no follow-up result released)
+**Agencies**: Department of War, Navy, Air Force, AARO
+**Sensor Type**: Infrared and targeting cameras
+
+**Links:**
+
+[Summary: DOW-UAP-D074, Mission Report, Syria, November 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D074.md)
+[Original file on war.gov: DOW-UAP-D074](https://www.war.gov/medialink/ufo/release_1/dow-uap-d74-mission-report-syria-november-2023.pdf)
+[Summary: DOW-UAP-D033, Mission Report, Greece, October 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D033.md)
+[Original file on war.gov: DOW-UAP-D033](https://www.war.gov/medialink/ufo/release_1/dow-uap-d33-mission-report-greece-october-2023.pdf)
+[Summary: DOW-UAP-D020, Mission Report, Iraq, 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D020.md)
+[Original file on war.gov: DOW-UAP-D020](https://www.war.gov/medialink/ufo/release_1/dow-uap-d20-mission-report-iraq-2023.pdf)
+[Summary: DOW-UAP-D027, Mission Report, United Arab Emirates, October 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D027.md)
+[Original file on war.gov: DOW-UAP-D027](https://www.war.gov/medialink/ufo/release_1/dow-uap-d27-mission-report-united-arab-emirates-october-2023.pdf)
+[Summary: DOW-UAP-D055, Mission Report, Syria, November 2016](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D055.md)
+[Original file on war.gov: DOW-UAP-D055](https://www.war.gov/medialink/ufo/release_1/dow-uap-d55-mission-report-syria-november-2016.pdf)
+[Summary: DOW-UAP-D108, Mission Report, Middle East, 2025](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D108.md)
+[Original file on war.gov: DOW-UAP-D108](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D108_Mission-Report-Middle-East-2025.pdf)
+
+\
 
 ## 2016, April - Tom DeLonge states he was told by unnamed "advisors" that there were multiple UAP crashes and recoveries #FOIARelease #VideoEvidence #MilitaryUAP #MosulOrb #Image #USA
 
@@ -1230,6 +1601,21 @@ Note: The emails also reveal the DOD Inspector General (DOD/IG) interviewed seve
 
 \
 
+## 2015, September - Guards report a diamond-shaped object over the Pantex nuclear weapons plant #MilitaryEncounters #NuclearSite #MultipleWitness #USA
+
+Guards at the Pantex plant in Texas said they saw a silent object about 4 feet tall and diamond-shaped, 100 to 200 feet up, moving at 10 to 15 miles an hour before it sped up and turned. They disagreed on its colour (claims). Video went to a government laboratory and evidence to the FBI. No result is in the released file; the object was not identified.
+
+**Event Type**: Security_Incident
+**Credibility**: 4/5 (Official Department of Energy report with several guards as witnesses; no analysis result released)
+**Agencies**: Department of Energy, FBI
+
+**Links:**
+
+[Summary: DOE-UAP-D005, Pantex Unidentified Object Incident Report, 2015](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOE-UAP-D005.md)
+[Original file on war.gov: DOE-UAP-D005](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOE-UAP-D005_Pantex-Unidentified-Object-Incident-Report_2015.pdf)
+
+\
+
 ## 2015, March 13 - Kit Green states the records of Ret. USAF John Burroughs, Rendlesham Forest incident witness, were legally classified by the DOD. Green states only a handful of medical records were classified and the reasons were because inside the doctors notes, nursing, etc. are a “myriad of references to Special Access Projects” and the names of other adjacent and ancillary programs and projects that can not be disentangled and could uncover active/recent projects related to Rendlesham. Green states broadband non-ionizing electromagnetic radiation caused the injuries, the data is sparse and it is not well understood or peer reviewed. #HistoricalPreModern? #FOIA #ClassifiedRecords #Rendlesham #UAPRecordsCollection #USA
 
 **Links:**
@@ -1293,13 +1679,49 @@ Pope Francis expressed his openness to baptizing aliens during a homily on accep
 
 Beginning in 2014, I was stationed near Virginia Beach, and my squadron, VFA-11, was equipped with upgraded radar systems. It was then that we began detecting unexplained UAP in our airspace. Initially considered software glitches, we confirmed their physical presence through infrared sensors. Ov...
 
+**2026 files say:** Eight Navy hazard reports released in 2026 cover the same airspace off Virginia from June 2013 to April 2014. Crews reported small white or silver objects, some still in strong winds, some held on radar and heat sensors but never seen by eye (claims). Finding: the Navy's safety review treated them as drones flown by someone unknown; nobody claimed them.
+
 **Links:**
 
 [https://oversight.house.gov/wp-content/uploads/2023/07/Ryan-HOC-Testimony.pdf](https://oversight.house.gov/wp-content/uploads/2023/07/Ryan-HOC-Testimony.pdf) 
+[Summary: DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D270.md)
+[Original file on war.gov: DOW-UAP-D270](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D270-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
+[Summary: DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D272.md)
+[Original file on war.gov: DOW-UAP-D272](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272-%20US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
 
 **Photos:**
 
 ![Testimony Under Oath Ryan Fobs Graves A Former F 1 1](images/2014-testimony-under-oath-ryan-fobs-graves-a-former-f-1-1.png)
+
+\
+
+## 2013, June 27 - Navy jet crews begin reporting small objects in training airspace off Virginia #MilitaryEncounters #PilotReport #RadarContact #Navy #USA
+
+Seven Navy hazard reports from June 2013 to April 2014 describe small objects in "Warning Area 72", a military training area over the sea off Virginia (claims by the crews): a white object "the size and shape of a drone or missile" passing about 200 feet away; a small white aircraft with a wingspan of about 5 feet followed for an hour; a suitcase-sized silver object in winds of over 100 knots; and still objects held on radar and on a missile's heat seeker that the crew never saw by eye. One squadron counted three meetings in five days. Two commanders wrote that a mid-air crash was "only a matter of time".
+
+**Finding:** the Navy's safety review treated the objects as drones flown by someone who had not told air traffic control. That is an assumption: controllers and local drone operators were asked, and nobody claimed them. Ground radar never saw them. An eighth report (2019, off Maryland) was a weather balloon.
+
+**Event Type**: Military_Encounter, Safety_Report
+**Credibility**: 5/5 (Official Navy hazard reports written at the time by the crews and their commands)
+**Agencies**: Navy
+**Sensor Type**: Aircraft radar, infrared targeting camera, missile seeker, visual
+**Related Events**:
+- CORRELATES_WITH → 2014 Navy pilot testimony about objects off Virginia Beach (evidence: same area and period)
+
+**Links:**
+
+[Summary: DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D271.md)
+[Original file on war.gov: DOW-UAP-D271](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D271-US-Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf)
+[Summary: DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D268.md)
+[Original file on war.gov: DOW-UAP-D268](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D268-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf)
+[Summary: DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D270.md)
+[Original file on war.gov: DOW-UAP-D270](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D270-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
+[Summary: DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D272.md)
+[Original file on war.gov: DOW-UAP-D272](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272-%20US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
+[Summary: DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D273.md)
+[Original file on war.gov: DOW-UAP-D273](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
+[Summary: DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D275.md)
+[Original file on war.gov: DOW-UAP-D275](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D275-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
 
 \
 
@@ -1367,7 +1789,303 @@ Cheyenne, WY see a large cigar-shaped UAP above its missile field. Later that da
 
 \
 
+## 2010, March - AAWSAP contractor's investigation of a Utah ranch records no creature or light #ScientificStudies #AAWSAP #ContractorClaims #USA
+
+In March and April 2010 the contractor for the Advanced Aerospace Weapon System Applications Program investigated a ranch in Utah. **Claims collected:** over 25 local people were interviewed; eleven described a dog-like creature on two legs or balls of light. **What the instruments recorded (the contractor's own report):** seven to nine motion-triggered cameras produced no picture of a creature or light. An outside laboratory found that hairs from a fence were dog; a hair on a stained rock was raccoon. Plants set out to show radiation damage showed nothing. Strong radio signals on one hilltop were left unexplained. Guards' logs from 2009 list a stereo switching itself on and coins moving; the report says the coin reports "can be easily explained".
+
+**Event Type**: Contractor_Investigation
+**Credibility**: 3/5 (Contractor's own field report; the negative instrument results are documented, the witness stories are unchecked)
+**Agencies**: DIA contractor
+
+**Links:**
+
+[Summary: DOW-UAP-D174, Utah Ranch Investigation Report, April 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D174.md)
+[Original file on war.gov: DOW-UAP-D174](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf)
+[Summary: DOW-UAP-D173, BAASS Monthly Report, November 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D173.md)
+[Original file on war.gov: DOW-UAP-D173](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D173-BAASS_Monthly_Report_November_2009.pdf)
+[Summary: DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D175.md)
+[Original file on war.gov: DOW-UAP-D175](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf)
+
+\
+
 # UAP/UFO Chronology - 2020s
+
+## 2026, December 11 - War Department publishes UAP file release 09: Washington DC 1952 and pilot safety reports #FOIARelease #OfficialRelease #Declassified #RadarContact #USA
+
+The ninth batch: 81 items (78 documents, 3 sound recordings). 59 of the documents are about the radar and eye-witness sightings over Washington DC in July 1952. The newer files are eight Navy hazard reports (2013 to 2019), twelve Federal Aviation Administration incident reports (2015 to 2024), a 2026 witness interview memo and two National Archives emails.
+
+**Findings in the files:** in 1952 the Air Force said the Washington radar blips were probably ground objects picked up because layers of warm air bent the radar beam; its own technical memo says a "positive and final explanation" was not possible because data was missing. The Navy's safety review treated the objects its jets met off Virginia as drones flown by someone unknown; nobody claimed them. **Claims only:** the 2026 "smoke object" memo, and the two emails, which are second-hand and third-hand stories.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records; the two National Archives emails inside it are unchecked hearsay, 1/5)
+**Agencies**: Department of War, Federal Aviation Administration, National Archives, Navy, AARO
+
+**Links:**
+
+[All files in release 09, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-09.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D216.md)
+[Original file on war.gov: DOW-UAP-D216](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D216-%20Air_Intelligence_Information_Report_Washington_%20DC-1952.pdf)
+[Summary: DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D214.md)
+[Original file on war.gov: DOW-UAP-D214](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D214-US_Air_Force_Flying_Discs_File-1952.pdf)
+[Summary: DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D265.md)
+[Original file on war.gov: DOW-UAP-D265](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D265-Project_Blue_Book_July_1952_File_Folder_1_%20Washington_DC-1952.pdf)
+[Summary: DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D272.md)
+[Original file on war.gov: DOW-UAP-D272](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272-%20US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf)
+[Summary: DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D276.md)
+[Original file on war.gov: DOW-UAP-D276](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D276-MFR_Reviewed_UAP_Smoke.pdf)
+[Summary: DOW-UAP-D277, Flying Saucers March 1948 to July 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D277.md)
+[Original file on war.gov: DOW-UAP-D277](https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D277-Flying_Sacuers_March_1948_to_July_1952.pdf)
+
+\
+
+## 2026, November 20 - War Department publishes UAP file release 08: the government's verdict on AAWSAP, the CIA in 1952, and November 1957 #FOIARelease #OfficialRelease #Declassified #AAWSAP #DIA #CIA #USA
+
+The eighth batch: 43 items (40 documents, 3 videos). It holds seven Defense Intelligence Agency papers on the Advanced Aerospace Weapon System Applications Program (AAWSAP), the contractor's 538-page ten-month report, six CIA papers from 1952, and 25 Air Force sighting reports from 1949 to 1966, including the week of sightings in November 1957.
+
+**Findings in the files:** in November 2009 the Defense Intelligence Agency refused a senator's request to make the programme a restricted secret programme, saying it "cannot find adequate justification". In December 2010 its director wrote that the reports were "of limited value" to the agency. The Air Force officer who looked into the Levelland, Texas, reports of November 1957 suggested lightning and sent the case on as "unresolved". In 1952 the CIA counted fewer than 100 believable reports it could not explain.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records)
+**Agencies**: Department of War, DIA, CIA, Air Force
+
+**Links:**
+
+[All files in release 08, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-08.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D185.md)
+[Original file on war.gov: DOW-UAP-D185](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf)
+[Summary: DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D186.md)
+[Original file on war.gov: DOW-UAP-D186](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf)
+[Summary: DOW-UAP-D183, Correspondence from Senator Harry Reid, June 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D183.md)
+[Original file on war.gov: DOW-UAP-D183](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf)
+[Summary: DOW-UAP-D172, BAASS Ten-Month Report, July 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D172.md)
+[Original file on war.gov: DOW-UAP-D172](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf)
+[Summary: DOW-UAP-D191, Air Intelligence Information Report, Texas, 1957](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D191.md)
+[Original file on war.gov: DOW-UAP-D191](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D191-Air_Intelligence_Information_Report_Texas-1957.pdf)
+[Summary: CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D026.md)
+[Original file on war.gov: CIA-UAP-D026](https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.pdf)
+
+\
+
+## 2026, October 23 - War Department publishes UAP file release 07: the AAWSAP contractor's own reports #FOIARelease #OfficialRelease #Declassified #AAWSAP #ContractorClaims #USA
+
+The seventh batch: 28 documents. Nine are reports written by the private contractor for the Advanced Aerospace Weapon System Applications Program (AAWSAP), 2008 to 2010. The rest are 14 Air Force sighting reports from 1949 to 1957, one officer's service record, papers from 1962 to 1964 on fallen pieces of spacecraft, and a 2026 report of a black triangle seen by federal agents.
+
+**Claims in the files:** the contractor's first plan (December 2008) said non-human biological material had been recovered; no report in the release shows any. **What the reports record:** at a ranch in Utah, months of cameras, guards and tests recorded no creature and no light; the one laboratory result, on hairs from a fence, was dog and raccoon. The contractor's speed and force figures for the 2004 Navy "Tic Tac" case rest on guessed timings. **No finding yet** on the 2026 triangle.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 for the release itself (official); the contractor's statements inside it are claims, not government findings
+**Agencies**: Department of War, DIA, FBI, AARO
+
+**Links:**
+
+[All files in release 07, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-07.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D168, BAASS Project Management Plan, December 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D168.md)
+[Original file on war.gov: DOW-UAP-D168](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D168-BAASS_Project_Management_Plan-December_2008.pdf)
+[Summary: DOW-UAP-D174, Utah Ranch Investigation Report, April 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D174.md)
+[Original file on war.gov: DOW-UAP-D174](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf)
+[Summary: DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D175.md)
+[Original file on war.gov: DOW-UAP-D175](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf)
+[Summary: DOW-UAP-D171, BAASS Monthly Report, June 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D171.md)
+[Original file on war.gov: DOW-UAP-D171](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D171-BAASS_Monthly_Report_June_2009.pdf)
+[Summary: DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D176.md)
+[Original file on war.gov: DOW-UAP-D176](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf)
+[Summary: DOW-UAP-D156, Air Intelligence Information Report, Guam, 1956](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D156.md)
+[Original file on war.gov: DOW-UAP-D156](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf)
+
+\
+
+## 2026, September 18 - War Department publishes UAP file release 06: the AAWSAP contract and 37 science papers #FOIARelease #OfficialRelease #Declassified #AAWSAP #DIA #ScientificStudies #USA
+
+The sixth batch: 75 items (59 documents, 15 videos, 1 sound recording). Most of it is the paperwork of the Advanced Aerospace Weapon System Applications Program (AAWSAP), the Defense Intelligence Agency study programme of 2008 to 2010: seven contract papers and 37 science papers. It also holds the Air Force case file on the 1952 Utah film and a 1952 talk by the head of Project Blue Book.
+
+**Findings in the files:** the contract describes a study of future aircraft and weapons technology and never uses the words UFO or UAP. About 22 million dollars was paid in all; the second year was paid at less than half its price and the work ended on 21 December 2010. In 1956 the Air Force concluded the objects on the Utah film were "indeed seagulls". **Claims only:** 36 of the 37 science papers do not mention UFOs; the one that does (on injuries to people) is a review and an argument with no new investigation.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records and contract papers)
+**Agencies**: Department of War, DIA, Air Force
+
+**Links:**
+
+[All files in release 06, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-06.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D110, AAWSAP Statement of Objectives, July 2008](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D110.md)
+[Original file on war.gov: DOW-UAP-D110](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf)
+[Summary: DOW-UAP-D113, AAWSAP Contract Modification P00002, February 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D113.md)
+[Original file on war.gov: DOW-UAP-D113](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D113_AAWSAP-Contract-Modification-P00002-February-2-2010.pdf)
+[Summary: DOW-UAP-D128, AAWSAP DIRD, Anomalous Acute and Subacute Field Effects on Human Biological Tissues, March 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D128.md)
+[Original file on war.gov: DOW-UAP-D128](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D128_AAWSAP-DIRD-Anomalous-Acute-and-Subacute-Field-Effects-on-Human-Biological-Tissues-March-11-2010.pdf)
+[Summary: DOW-UAP-D102, Project Blue Book File on Tremonton Film, Utah, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D102.md)
+[Original file on war.gov: DOW-UAP-D102](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D102_Project-Blue-Book-File-on-Tremonton-Film-Utah-1952.pdf)
+[Summary: DOW-UAP-D154, Transcript of a Presentation by Captain Edward J. Ruppelt, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D154.md)
+[Original file on war.gov: DOW-UAP-D154](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D154_Transcript-of-a-Presentation-by-Captain-Edward-J-Ruppelt-1952.pdf)
+[Summary: DOW-UAP-D105, U.S. Air Force Flying Discs File, 1952](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D105.md)
+[Original file on war.gov: DOW-UAP-D105](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D105_US-Air-Force-Flying-Discs-File-September-December-1952.pdf)
+
+\
+
+## 2026, August 7 - War Department publishes UAP file release 05: FBI triangle interviews and a gunship report #FOIARelease #OfficialRelease #Declassified #FBI #USA
+
+The fifth batch: 41 items (22 documents, 16 videos, 3 pictures). It holds eight FBI witness interview forms from 2023 to 2026 (several about dark triangles), a 2021 report from an AC-130 gunship crew over the Gulf of Oman, and old papers from 1946 to 1964.
+
+**Findings in the files:** a 1963 story of a metal ball with a body inside in Brazil was "apparently fabricated". A 1948 Air Force review of about 180 sightings found no physical evidence. A 1946 War Department digest judged that only a handful of the Swedish "ghost rocket" reports looked like real missiles. **Claims only:** the FBI interview forms record what witnesses said and give no FBI view; the gunship report has no finding.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records)
+**Agencies**: FBI, Department of War, CIA, Department of State
+
+**Links:**
+
+[All files in release 05, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-05.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D101, Intelligence Information Report, Unresolved UAP Report, Gulf of Oman, 2021](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D101.md)
+[Original file on war.gov: DOW-UAP-D101](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf)
+[Summary: FBI-UAP-D024, FD-302, “Airborne Lights and Triangle,” 2002, 2023-2024](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/FBI-UAP-D024.md)
+[Original file on war.gov: FBI-UAP-D024](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D024_FD-302_Airborne-Lights-and-Triangle_2002_2023-2024.pdf)
+[Summary: DOW-UAP-D098, Film Analysis of Unidentified Objects, 1953](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D098.md)
+[Original file on war.gov: DOW-UAP-D098](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D098_Film-Analysis-of-Unidentified-Objects_1953.pdf)
+[Summary: DOW-UAP-D099, Intelligence Review of “Ghost Rocket” Incidents, 1947](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D099.md)
+[Original file on war.gov: DOW-UAP-D099](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D099_Intelligence-Review-of-Ghost-Rocket-Incidents_1947.pdf)
+[Summary: DOW-UAP-D100, Air Materiel Command Report on Unidentified Flying Objects, 1947-1948](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D100.md)
+[Original file on war.gov: DOW-UAP-D100](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D100_Air-Materiel-Command-Report-on-UFOs_1947-1948.pdf)
+[Summary: CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D022.md)
+[Original file on war.gov: CIA-UAP-D022](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D022_Unidentified-Flying-Object-Reported-near-Puerto-Rico_1965.pdf)
+
+\
+
+## 2026, July 10 - War Department publishes UAP file release 04: how the Air Force ran its UFO office #FOIARelease #OfficialRelease #Declassified #ProjectBlueBook #USA
+
+The fourth batch: 40 items (14 documents, 19 videos, 4 sound recordings, 3 pictures). The documents follow the Air Force's UFO work from the first study in 1948 (Project Sign) to the 1966 review of Project Blue Book. Also included: the word-for-word record of the 1949 Los Alamos meeting on the green fireballs, a 2015 guard report from the Pantex nuclear weapons plant, and three Navy pilot forms from 2019 to 2020.
+
+**Findings in the files:** in March 1966 the Air Force's science advisers said Project Blue Book was "not investigative enough"; it had three staff. By mid-1965 the Air Force counted 663 unexplained cases out of 9,267. The Los Alamos meeting reached no conclusion. **Claims only:** the modern items have no findings.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records)
+**Agencies**: Department of War, Department of Energy, CIA, FBI, NASA
+
+**Links:**
+
+[All files in release 04, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-04.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D092, Department of the Air Force Committee to Review Project Bluebook, 1966-1967](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D092.md)
+[Original file on war.gov: DOW-UAP-D092](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D092_DAF-Committee-to-Review-Project-Bluebook_1966-1967.pdf)
+[Summary: DOW-UAP-D097, Project Sign Progress Report, 1948](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D097.md)
+[Original file on war.gov: DOW-UAP-D097](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D097_Project-Sign-Progress-Report_1948.pdf)
+[Summary: DOW-UAP-D094, Analysis of Flying Object Incidents in the United States, 1949](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D094.md)
+[Original file on war.gov: DOW-UAP-D094](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D094_Analysis-of-Flying-Object-Incidents-in-the-US_1949.pdf)
+[Summary: DOE-UAP-D004, Los Alamos Conference on Aerial Phenomena, 1949](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOE-UAP-D004.md)
+[Original file on war.gov: DOE-UAP-D004](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949.pdf)
+[Summary: DOW-UAP-D095, Joint U.S.-Canadian Aviation Projects and UFO Sighting Reports, 1954-1955](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D095.md)
+[Original file on war.gov: DOW-UAP-D095](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOW-UAP-D095_Joint-US-Canadian-Aviation-Projects-and-UFO-Sighting-Reports_1954-1955.pdf)
+[Summary: DOE-UAP-D005, Pantex Unidentified Object Incident Report, 2015](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOE-UAP-D005.md)
+[Original file on war.gov: DOE-UAP-D005](https://www.war.gov/medialink/ufo/071026/release_04/documents/DOE-UAP-D005_Pantex-Unidentified-Object-Incident-Report_2015.pdf)
+
+\
+
+## 2026, June 12 - War Department publishes UAP file release 03: CIA and NASA records #FOIARelease #OfficialRelease #Declassified #CIA #NASA #USA
+
+The third batch: 72 items (53 documents, 10 pictures, 6 videos, 3 sound recordings), mostly from the CIA and NASA. It holds the 1953 CIA science panel report, the Air Force's 1955 statistical study (Project Blue Book Special Report 14), a CIA history of the U-2 spy plane, Mercury and Gemini astronaut debriefings, and the witness accounts and verdict for the 2023 "Western US event".
+
+**Findings in the files:** the 1953 panel saw no threat and advised the government to "debunk" UFOs. The 1955 study left 434 of 2,199 sightings (about 1 in 5) as "unknown" and found no physical evidence. CIA historians wrote that U-2 flights caused more than half of UFO reports in the late 1950s. The "fireflies" astronauts saw were ice and dust from their own capsules. On 5 June 2026 the Pentagon's UAP office left the 2023 Western US event unresolved.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records)
+**Agencies**: CIA, NASA, Department of War, FBI, AARO
+
+**Links:**
+
+[All files in release 03, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-03.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: CIA-UAP-002, Scientific Advisory Panel on Unidentified Flying Objects, Report, 1952-1953](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-002.md)
+[Original file on war.gov: CIA-UAP-002](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-002_Scientific-Advisory-Panel-on-Unidentified-Flying-Objects_Report_1952-1953.pdf)
+[Summary: CIA-UAP-015, Project Blue Book Special Report No. 14 (Analysis of Reports of Unidentified Aerial Objects)](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-015.md)
+[Original file on war.gov: CIA-UAP-015](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-015-Project_Blue_Book_Special_Report_No_14.pdf)
+[Summary: CIA-UAP-003, The Central Intelligence Agency and Overhead Reconnaissance; The U-2 and OXCART Programs, 1954-1974](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-003.md)
+[Original file on war.gov: CIA-UAP-003](https://www.war.gov/medialink/ufo/061226/release_03/documents/CIA-UAP-003-THE_CENTRAL_INTELLIGENCE_AGENCY_AND_OVERHEAD_RECONNAISSANCE-THE_U-2_AND_OXCART_PROGRAMS_1954-1974.pdf)
+[Summary: DOW-UAP-D077, AARO Unresolved Case Analysis Update: Western United States Event](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D077.md)
+[Original file on war.gov: DOW-UAP-D077](https://www.war.gov/medialink/ufo/061226/release_03/documents/DOW-UAP-D077_Unresolved-Case-Analysis-Update_Western-United-States-Event.pdf)
+[Summary: NASA-UAP-D015, Astronaut Scientific Debriefings, 1962-1963](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/NASA-UAP-D015.md)
+[Original file on war.gov: NASA-UAP-D015](https://www.war.gov/medialink/ufo/061226/release_03/documents/NASA-UAP-D015_Astronaut-Scientific-Debriefings_1962-1963.pdf)
+[Summary: ICA-UAP-D001, Analysis: Colorado Springs UAP Incident, 2022](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/ICA-UAP-D001.md)
+[Original file on war.gov: ICA-UAP-D001](https://www.war.gov/medialink/ufo/061226/release_03/documents/ICA-UAP-D001_Analysis_Colorado-Springs-UAP-Incident.pdf)
+
+\
+
+## 2026, June - Federal agents report a small black triangle in the western United States #MilitaryEncounters #MultipleWitness #Infrared #FBI #AARO #USA
+
+Federal agents at a lookout post at dusk said they saw a flat matte-black triangle about 13 to 15 feet wide rise straight up to 200 to 300 feet, hover for about 20 seconds, then shoot into a canyon in 2 to 3 seconds, with no sound. It looked evenly warm on a heat viewer. A ground search the next morning found nothing (claims). The FBI's form differs: 9 to 15 feet wide, "most resembling a delta wing drone". **Finding: none yet.** The Pentagon's UAP office says its memo records the witnesses' own reading of events.
+
+**Event Type**: Sighting, Witness_Interview
+**Credibility**: 3/5 (Two official write-ups of trained witnesses that differ on details; no recording, no assessment yet)
+**Agencies**: FBI, AARO
+
+**Links:**
+
+[Summary: DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D176.md)
+[Original file on war.gov: DOW-UAP-D176](https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf)
+[Summary: FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/FBI-UAP-D043.md)
+[Original file on war.gov: FBI-UAP-D043](https://www.war.gov/medialink/ufo/release-07/documents/FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf)
+
+\
+
+## 2026, May 22 - War Department publishes UAP file release 02: 51 videos and the "green fireballs" file #FOIARelease #OfficialRelease #Declassified #VideoEvidence #AARO #USA
+
+The second batch: 64 items (6 documents, 51 videos, 7 sound recordings). The one large document is the Sandia file on the "green fireballs" seen near the atomic weapons sites of New Mexico and Texas, 1948 to 1950. The 51 video clips were posted by unnamed users on a secret government network and released after members of Congress asked for them.
+
+**Findings in the files:** the scientists who studied the green fireballs could not explain them and agreed to keep watching. The Pentagon's UAP office says it cannot vouch for where many of the videos came from; most are "likely" heat-camera clips from United States military aircraft. **Claims only:** a senior intelligence official's own account of orange balls of light around a helicopter in late 2025.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release; many of the videos have no proven record of who filmed them or when, by the releasing office's own statement)
+**Agencies**: Department of War, Department of Energy, CIA, ODNI, NASA, AARO
+**Sensor Type**: Infrared video (not viewed for this entry; described from the official list)
+
+**Links:**
+
+[All files in release 02, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-02.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: DOW-UAP-D017, UAP Reported at Sandia Base, 1948-1950](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D017.md)
+[Original file on war.gov: DOW-UAP-D017](https://www.war.gov/medialink/ufo/052226/release_02/documents/DOW-UAP-D017_General_Correspondence_Of_Sandia.pdf)
+[Summary: ODNI-UAP-D001, USPER Narrative, Senior USIC Official](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/ODNI-UAP-D001.md)
+[Original file on war.gov: ODNI-UAP-D001](https://www.war.gov/medialink/ufo/052226/release_02/documents/ODNI-UAP-D001_USPER_Narrative_Senior_USIC.pdf)
+[Summary: CIA-UAP-D001, Intelligence Information Report, USSR, 1973](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/CIA-UAP-D001.md)
+[Original file on war.gov: CIA-UAP-D001](https://www.war.gov/medialink/ufo/052226/release_02/documents/CIA-UAP-D001_Intelligence_Information_Report_USSR_1973.pdf)
+[Summary: DOW-UAP-PR071, "USAF ANG F-16C (callsign (CALLSIGN)) Shoots Down UAP over Lake Huron with (Weapon System), 12 Feb 2023"](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-PR071.md)
+[Original video on dvidshub.net (the official military media site): DOW-UAP-PR071](https://www.dvidshub.net/video/1007784)
+
+\
+
+## 2026, May 8 - War Department publishes UAP file release 01: the FBI "flying discs" file and Middle East aircrew reports #FOIARelease #OfficialRelease #Declassified #AARO #USA
+
+The United States Department of War published the first batch of government UAP (unidentified anomalous phenomena) files at war.gov/UFO: 158 items (116 documents, 27 videos, 14 pictures, 1 sound recording). Most of the pages are the FBI's "flying discs" headquarters file, 1947 to 1977. The release also holds the Air Force's first sighting lists (about 230 sightings, 1947 to 1949), about 35 aircrew reports from the Middle East (2016 to 2025) and slides on a 2023 "Western US event".
+
+**Findings in the files:** in summer 1947 the FBI checked dozens of "discs" for the Army; almost every one it could check was a hoax or an ordinary object, and on 27 September 1947 its Director ended the work. **Claims only:** the modern aircrew reports describe small fast objects on sensor screens; none has an investigation result. Two large files are about rocket launch safety, not UFOs.
+
+**Event Type**: FOIA_Release, Official_Release
+**Credibility**: 5/5 (Official government release of its own records; what the records say ranges from checked findings to unchecked witness claims)
+**Agencies**: Department of War, FBI, NASA, Department of State, AARO
+**Related Events**:
+- DOCUMENTS → 1947 FBI disc investigations, 1948 Kentucky pilot crash, 2016-2025 Middle East aircrew reports (evidence: the released files)
+
+**Links:**
+
+[All files in release 01, with a summary for each](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/release-01.md)
+[War Department UFO page](https://www.war.gov/UFO/)
+[Summary: 65_HS1-834228961_62-HQ-83894_Section_003, 65 HS1-834228961 62-HQ-83894 Section 003](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/65_HS1-834228961_62-HQ-83894_Section_003.md)
+[Original file on war.gov: 65_HS1-834228961_62-HQ-83894_Section_003](https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_section_3.pdf)
+[Summary: 18_100754_-General-1946-7_Vol_2](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/18_100754_-General-1946-7_Vol_2.md)
+[Original file on war.gov: 18_100754_-General-1946-7_Vol_2](https://www.war.gov/medialink/ufo/release_1/18_100754_%20general%201946-7_vol_2.pdf)
+[Summary: 38_143685_box7_Incident_Summaries_1-100, 38 143685 box7 Incident Summaries 1-100](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/38_143685_box7_Incident_Summaries_1-100.md)
+[Original file on war.gov: 38_143685_box7_Incident_Summaries_1-100](https://www.war.gov/medialink/ufo/release_1/38_143685_box7_incident_summaries_1-100.pdf)
+[Summary: 341_110677_Numerical_File-_5-2500, 341 110677 Numerical File, 5-2500](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/341_110677_Numerical_File-_5-2500.md)
+[Original file on war.gov: 341_110677_Numerical_File-_5-2500](https://www.war.gov/medialink/ufo/release_1/341_110677_numerical_file_5-2500.pdf)
+[Summary: DOW-UAP-D074, Mission Report, Syria, November 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D074.md)
+[Original file on war.gov: DOW-UAP-D074](https://www.war.gov/medialink/ufo/release_1/dow-uap-d74-mission-report-syria-november-2023.pdf)
+[Summary: Western-US-Event](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/Western-US-Event.md)
+[Original file on war.gov: Western-US-Event](https://www.war.gov/medialink/ufo/release_1/western_us_event_slides_5.08.2026.pdf)
+
+\
 
 ## 2026, February 19 - Trump Orders Pentagon to Declassify and Release All UFO/UAP Files #LeaksDeclass #ExecutiveAction #Declassification #PentagonDisclosure #TruthSocial #USA
 
@@ -1419,6 +2137,21 @@ NASA physicist claims NASA is covering up proof of astronaut encounters with UFO
 **Links:**
 
 https://www.reddit.com/r/UFOs/comments/1qwor2q/a_shuttle_pilot_saw_snakelike_things_in_space/
+
+\
+
+## 2025 - Senior intelligence official describes orange "orbs" around a helicopter #MilitaryEncounters #WitnessTestimony #USA
+
+A senior United States intelligence official wrote his own account of a helicopter search over a weapons test range in late 2025. After sunset, he says, radar picked up something nearby; ground teams and the pilots saw a low object come within ten feet of the helicopter, split in two and speed away; then orange balls of light appeared close to the helicopter and above fighter jets, and seemed to "chase" the jets (claims). No finding is in the released file.
+
+**Event Type**: Sighting, Witness_Statement
+**Credibility**: 3/5 (First-hand written statement by a senior official, released officially; single source, no recording released)
+**Agencies**: ODNI
+
+**Links:**
+
+[Summary: ODNI-UAP-D001, USPER Narrative, Senior USIC Official](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/ODNI-UAP-D001.md)
+[Original file on war.gov: ODNI-UAP-D001](https://www.war.gov/medialink/ufo/052226/release_02/documents/ODNI-UAP-D001_USPER_Narrative_Senior_USIC.pdf)
 
 \
 
@@ -1698,11 +2431,21 @@ The Defense Intelligence Agency (DIA) released over 1,500 pages of scientific an
 **Policy Impact**: Demonstrates government scientific interest; supports AARO research mission; enables academic engagement
 **Evidence Strength**: Strong (5/5) - Official DIA documents, contractor reports, technical peer review
 
+**2026 files say:** The War Department released 37 of the programme's science papers again in September 2026, with the contract. Read for the 2026 summaries, 36 of the 37 do not mention UFOs; they are studies of ideas (warp drive, wormholes, antigravity, lasers, materials) and several are frank that the ideas cannot be built. The one paper about UFOs, on injuries to people, is a review and an argument with no new investigation or medical records. The agency's own 2009 review rated the papers positively; its director wrote in December 2010 that they were "of limited value" to the agency.
+
 **Links:**
 
 [DIA FOIA Electronic Reading Room](https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/)
 [AAWSAP Document Index](https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/)
 [Reddit Analysis Thread](https://www.reddit.com/r/UFOs/comments/1ewlvql/the_dia_reading_room_just_dropped_over_1500_pages/)
+[Summary: DOW-UAP-D128, AAWSAP DIRD, Anomalous Acute and Subacute Field Effects on Human Biological Tissues, March 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D128.md)
+[Original file on war.gov: DOW-UAP-D128](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D128_AAWSAP-DIRD-Anomalous-Acute-and-Subacute-Field-Effects-on-Human-Biological-Tissues-March-11-2010.pdf)
+[Summary: DOW-UAP-D132, AAWSAP DIRD, Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering, March 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D132.md)
+[Original file on war.gov: DOW-UAP-D132](https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D132_AAWSAP-DIRD-Advanced-Space-Propulsion-Based-on-Vacuum-Spacetime%20Metric-Engineering-March-29-2010.pdf)
+[Summary: DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D188.md)
+[Original file on war.gov: DOW-UAP-D188](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf)
+[Summary: DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D186.md)
+[Original file on war.gov: DOW-UAP-D186](https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf)
 
 \
 
@@ -2020,6 +2763,30 @@ In a shocking revelation, it has emerged that the CIA has a secretive office whi
 **Links:**
 
 [https://www.mirror.co.uk/news/us-news/cia-secret-office-retrieved-ufos-31563776](https://www.mirror.co.uk/news/us-news/cia-secret-office-retrieved-ufos-31563776)
+
+\
+
+## 2023, October - "Western US event": federal agents report orange lights releasing red lights #MilitaryEncounters #MultipleWitness #AARO #FBI #USA
+
+Federal agents working in pairs near a secure site in the western United States, at dusk over two days, said they saw an orange light appear for a second or two, release two to four red lights, then vanish. Several also described a "vehicle" with one red and one white light that floated off-road without raising dust (claims). The written accounts agree on the main pattern and differ in the details. There are no photos or video; the drawings were made by computer two and a half years later.
+
+**Finding (the Pentagon's UAP office, 5 June 2026): still unresolved.** About 60 in 100 parts of it plausibly match military aircraft dropping flares; flight logs and radar fit. About 40 in 100 has no known aircraft in view. Judged unlikely: drones, weather, stars. Foreign spying: "highly unlikely". A secret United States programme: "plausible, inconclusive".
+
+**Event Type**: Sighting, Official_Assessment
+**Credibility**: 4/5 (Several trained federal witnesses interviewed by the FBI and an official assessment; no photos, video or instrument record)
+**Agencies**: FBI, AARO
+**Evidence Strength**: Moderate (3/5) - consistent witness accounts and a partial match to flight logs; no recording
+
+**Links:**
+
+[Summary: DOW-UAP-D077, AARO Unresolved Case Analysis Update: Western United States Event](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D077.md)
+[Original file on war.gov: DOW-UAP-D077](https://www.war.gov/medialink/ufo/061226/release_03/documents/DOW-UAP-D077_Unresolved-Case-Analysis-Update_Western-United-States-Event.pdf)
+[Summary: Western-US-Event](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/Western-US-Event.md)
+[Original file on war.gov: Western-US-Event](https://www.war.gov/medialink/ufo/release_1/western_us_event_slides_5.08.2026.pdf)
+[Summary: DOW-UAP-D078, Notional Map: Western United States Event](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D078.md)
+[Original file on war.gov: DOW-UAP-D078](https://www.war.gov/medialink/ufo/061226/release_03/documents/DOW-UAP-D078_Notional-Map_Western-United-States-Event.pdf)
+[Summary: FBI-UAP-PR005, Digital Recreation, Narrative Statement 3-1, Western United States Event, 2023](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/FBI-UAP-PR005.md)
+[Original video on dvidshub.net (the official military media site): FBI-UAP-PR005](https://www.dvidshub.net/video/1010272)
 
 \
 
@@ -2621,6 +3388,23 @@ Ronald S. Moultrie, Under Secretary of Defense for Intelligence and Security, an
 
 \
 
+## 2022, February 15 - Soldiers report a "bean" shape over Colorado Springs #MilitaryEncounters #MultipleWitness #FBI #USA
+
+Five Army soldiers said they saw a still, silent, off-white "bean" shape over a mountain gap for a few minutes; it vanished when they looked away (claims). **Finding:** analysts said it was "possibly" low sunlight bouncing off snow onto low cloud, and marked this as low confidence. The accounts differ on the time of day, and one witness says the Pentagon's UAP office never interviewed him.
+
+**Event Type**: Sighting, Intelligence_Assessment
+**Credibility**: 3/5 (FBI interview forms and an official analysis that rates its own answer low confidence)
+**Agencies**: FBI, AARO
+
+**Links:**
+
+[Summary: FBI-UAP-D001, FD-302, Unresolved UAP Report, Colorado Springs, 2022](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/FBI-UAP-D001.md)
+[Original file on war.gov: FBI-UAP-D001](https://www.war.gov/medialink/ufo/061226/release_03/documents/FBI-UAP-D001_FD-302_Unresolved-UAP-Report_ColoradoSprings_2022.pdf)
+[Summary: ICA-UAP-D001, Analysis: Colorado Springs UAP Incident, 2022](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/ICA-UAP-D001.md)
+[Original file on war.gov: ICA-UAP-D001](https://www.war.gov/medialink/ufo/061226/release_03/documents/ICA-UAP-D001_Analysis_Colorado-Springs-UAP-Incident.pdf)
+
+\
+
 ## 2022, January - James Webb Space Telescope (JWST) arrived at its destination, a solar orbit near the Sun–Earth L2 Lagrange point, about 1.5 million kilometers (930,000 mi) from Earth #FOIARelease #VideoEvidence #MQ9 #MilitaryUAP #Sensors #AARO #International
 
 **Links:**
@@ -2768,6 +3552,24 @@ In 2021, the National Reconnaissance Office (NRO) utilized its classified analys
 **Photos:**
 
 ![Highly Classified Nro System Captures Possible Tic 1](images/2021-highly-classified-nro-system-captures-possible-tic-1.png)
+
+\
+
+## 2021, September 8 - Gunship crew reports about 25 "cold orbs" over the Gulf of Oman #MilitaryEncounters #Infrared #VideoEvidence #MiddleEast
+
+The crew of an AC-130 gunship said about 25 cold round objects showed on their heat camera. Two of them, about four feet wide, sat just above the sea over a flare for 15 seconds and flew off the moment the cannon fired. The crew guessed speeds of 250 to 1,300 miles an hour (claims). The aircraft's video recorder "inexplicably failed"; what was released is six phone recordings of the screen. No finding. The report is partly blacked out.
+
+**Event Type**: Military_Encounter
+**Credibility**: 4/5 (Official mission report by one crew; the main recording was lost and no analysis is released)
+**Agencies**: Air Force, AARO
+**Sensor Type**: Infrared camera (phone recordings of the screen)
+
+**Links:**
+
+[Summary: DOW-UAP-D101, Intelligence Information Report, Unresolved UAP Report, Gulf of Oman, 2021](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-D101.md)
+[Original file on war.gov: DOW-UAP-D101](https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf)
+[Summary: DOW-UAP-PR117, Unresolved UAP Report, Gulf of Oman, 2021](https://github.com/unclebulgaria9001/disclosureparty/blob/main/dist/uap-2026/summaries/DOW-UAP-PR117.md)
+[Original video on dvidshub.net (the official military media site): DOW-UAP-PR117](https://www.dvidshub.net/video/1017793)
 
 \
 
