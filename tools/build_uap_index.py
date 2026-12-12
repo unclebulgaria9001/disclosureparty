@@ -123,7 +123,8 @@ def main():
                 else:
                     hit[1] += 1
         keep = {k: r.get(k) for k in ("id", "title", "agency", "release", "release_date", "doc_date", "type",
-                                      "original_url", "places", "tags", "verdict", "events") if r.get(k) not in (None, "", [])}
+                                      "original_url", "places", "tags", "verdict", "events",
+                                      "top", "top_reason", "top_group") if r.get(k) not in (None, "", [])}
         keep["id"] = fid
         keep["pages"] = r.get("pages") or len(pages) or None
         keep["text_pages"] = len(pages)

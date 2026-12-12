@@ -146,7 +146,10 @@
   "verdict": "no verdict",
   "events": [
    "Washington, D.C., UFO incident"
-  ]
+  ],
+  "top": 1,
+  "top_reason": "In July 1952 fighter radar, ground radar and tower staff near Langley, Virginia, all reported objects, and the Air Force's own final mark on the case is \"unknown\".",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D251",
@@ -775,7 +778,10 @@
    "Maury Island Incident",
    "War Department publishes UAP file release 01: the FBI \"flying discs\" file and Middle East aircrew reports",
    "FBI Director ends the Bureau's \"flying disc\" investigations"
-  ]
+  ],
+  "top": 21,
+  "top_reason": "The FBI's 1947 file shows that almost every \"flying disc\" it could check was a hoax or an ordinary object, including the Maury Island story, and records the order to stop investigating.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "65_HS1-834228961_62-HQ-83894_Section_004",
@@ -1213,7 +1219,10 @@
    "War Department publishes UAP file release 03: CIA and NASA records",
    "Navy photographer films bright objects near Tremonton, Utah",
    "CIA science panel advises the government to \"debunk\" UFOs"
-  ]
+  ],
+  "top": 10,
+  "top_reason": "The 1953 CIA science panel reviewed the Air Force's best cases, found no threat and no evidence of visitors, and advised the government to \"debunk\" UFOs.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "CIA-UAP-003",
@@ -1241,7 +1250,10 @@
   "verdict": "finding",
   "events": [
    "War Department publishes UAP file release 03: CIA and NASA records"
-  ]
+  ],
+  "top": 20,
+  "top_reason": "CIA historians wrote that secret U-2 spy plane flights caused more than half of all UFO reports in the late 1950s and most of the 1960s.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "CIA-UAP-004",
@@ -1538,7 +1550,10 @@
   "events": [
    "Project Blue Book Established by US Air Force",
    "War Department publishes UAP file release 03: CIA and NASA records"
-  ]
+  ],
+  "top": 5,
+  "top_reason": "The Air Force's 1955 study of 2,199 sightings left about 1 in 5 as \"unknown\" but found no physical evidence in any case and no sign of technology beyond known science.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "CIA-UAP-016",
@@ -1745,7 +1760,10 @@
   "events": [
    "War Department publishes UAP file release 05: FBI triangle interviews and a gunship report",
    "Navy radar tracks a fast object near Puerto Rico"
-  ]
+  ],
+  "top": 13,
+  "top_reason": "In 1964 a Navy ship's radar tracked a fast object following a Navy fighter near Puerto Rico; the Navy dropped its own explanation, and the result of the CIA's study is not in the file.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "CIA-UAP-D023",
@@ -2022,7 +2040,10 @@
   "events": [
    "War Department publishes UAP file release 04: how the Air Force ran its UFO office",
    "\"Green fireballs\" begin over the atomic sites of New Mexico"
-  ]
+  ],
+  "top": 18,
+  "top_reason": "The word-for-word record of the secret 1949 Los Alamos meeting on the green fireballs, where senior physicists reached no explanation.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOE-UAP-D005",
@@ -2049,7 +2070,10 @@
   "events": [
    "War Department publishes UAP file release 04: how the Air Force ran its UFO office",
    "Guards report a diamond-shaped object over the Pantex nuclear weapons plant"
-  ]
+  ],
+  "top": 23,
+  "top_reason": "In 2015 guards at the Pantex nuclear weapons plant reported a silent diamond-shaped object overhead; video went to a laboratory and no result has been released.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOS-UAP-D001",
@@ -2372,7 +2396,10 @@
   "events": [
    "War Department publishes UAP file release 02: 51 videos and the \"green fireballs\" file",
    "\"Green fireballs\" begin over the atomic sites of New Mexico"
-  ]
+  ],
+  "top": 7,
+  "top_reason": "Scientists, pilots and guards saw silent green fireballs near the atomic weapons sites from 1948 to 1950, and the experts who studied them could not explain them.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOW-UAP-D018",
@@ -3161,7 +3188,10 @@
   "events": [
    "War Department publishes UAP file release 03: CIA and NASA records",
    "\"Western US event\": federal agents report orange lights releasing red lights"
-  ]
+  ],
+  "top": 9,
+  "top_reason": "The Pentagon's UAP office ruled in June 2026 that the 2023 sighting by six federal agents is still unresolved: about 60 in 100 parts fit military flares and about 40 in 100 has no explanation.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOW-UAP-D078",
@@ -3538,7 +3568,10 @@
    "War Department publishes UAP file release 04: how the Air Force ran its UFO office",
    "CIA science panel advises the government to \"debunk\" UFOs",
    "Air Force science advisers call Project Blue Book \"not investigative enough\""
-  ]
+  ],
+  "top": 6,
+  "top_reason": "In 1966 the Air Force's own science advisers said its UFO office was \"not investigative enough\", with 663 of 9,267 cases unexplained and no sign of a threat.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D093",
@@ -3619,7 +3652,10 @@
   "verdict": "finding",
   "events": [
    "War Department publishes UAP file release 04: how the Air Force ran its UFO office"
-  ]
+  ],
+  "top": 4,
+  "top_reason": "In July 1955 a tanker aircraft crew and a ground radar off Newfoundland picked up the same object, and the reviewing committee could not explain the match.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D096",
@@ -3780,7 +3816,10 @@
   "events": [
    "War Department publishes UAP file release 05: FBI triangle interviews and a gunship report",
    "Gunship crew reports about 25 \"cold orbs\" over the Gulf of Oman"
-  ]
+  ],
+  "top": 25,
+  "top_reason": "A gunship crew over the Gulf of Oman in 2021 reported about 25 cold round objects on their heat camera, but the aircraft's recorder failed and no analysis has been released.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOW-UAP-D102",
@@ -3808,7 +3847,10 @@
   "events": [
    "War Department publishes UAP file release 06: the AAWSAP contract and 37 science papers",
    "Navy photographer films bright objects near Tremonton, Utah"
-  ]
+  ],
+  "top": 19,
+  "top_reason": "The Air Force file on the 1952 Utah film shows the verdict changing over four years and ending in 1956 with \"indeed seagulls\".",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D103",
@@ -5430,7 +5472,10 @@
   "events": [
    "War Department publishes UAP file release 07: the AAWSAP contractor's own reports",
    "Defense Intelligence Agency signs the AAWSAP contract"
-  ]
+  ],
+  "top": 29,
+  "top_reason": "The contractor's first plan in 2008 claimed that non-human biological material had been recovered, but no report in any release shows an object, sample or measurement.",
+  "top_group": "Big claim, weak evidence"
  },
  {
   "id": "DOW-UAP-D169",
@@ -5603,7 +5648,10 @@
   "events": [
    "War Department publishes UAP file release 07: the AAWSAP contractor's own reports",
    "AAWSAP contractor's investigation of a Utah ranch records no creature or light"
-  ]
+  ],
+  "top": 28,
+  "top_reason": "The contractor's months of cameras and tests at a Utah ranch said to be haunted recorded no creature or light; the one laboratory result was dog and raccoon hair.",
+  "top_group": "Big claim, weak evidence"
  },
  {
   "id": "DOW-UAP-D175",
@@ -5631,7 +5679,10 @@
   "events": [
    "War Department publishes UAP file release 07: the AAWSAP contractor's own reports",
    "AAWSAP contractor's investigation of a Utah ranch records no creature or light"
-  ]
+  ],
+  "top": 27,
+  "top_reason": "The contractor's famous speed and force figures for the 2004 Navy \"Tic Tac\" case rest on guessed timings, and it admits \"there was little hard data\".",
+  "top_group": "Big claim, weak evidence"
  },
  {
   "id": "DOW-UAP-D176",
@@ -5658,7 +5709,10 @@
   "events": [
    "War Department publishes UAP file release 07: the AAWSAP contractor's own reports",
    "Federal agents report a small black triangle in the western United States"
-  ]
+  ],
+  "top": 26,
+  "top_reason": "Federal agents reported a small silent black triangle in 2026; two official write-ups differ on its size, there is no recording, and there is no finding yet.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOW-UAP-D177",
@@ -5882,7 +5936,10 @@
    "New York Times Reveals AATIP and Releases Navy UAP Videos",
    "War Department publishes UAP file release 08: the government's verdict on AAWSAP, the CIA in 1952, and November 1957",
    "Defense Intelligence Agency refuses extra secrecy for AAWSAP"
-  ]
+  ],
+  "top": 12,
+  "top_reason": "In November 2009 the Defense Intelligence Agency refused to make that programme more secret, saying it knew of no report sensitive enough to need it.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D186",
@@ -5911,7 +5968,10 @@
    "DIA Reading Room Releases 1,500+ Pages of AAWSAP/AATIP Scientific Studies",
    "War Department publishes UAP file release 08: the government's verdict on AAWSAP, the CIA in 1952, and November 1957",
    "Defense Intelligence Agency refuses extra secrecy for AAWSAP"
-  ]
+  ],
+  "top": 11,
+  "top_reason": "The head of the Defense Intelligence Agency wrote in December 2010 that the reports from the Pentagon's 2008 to 2010 study programme were \"of limited value\" to the agency.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D187",
@@ -6044,7 +6104,10 @@
   "events": [
    "Levelland",
    "War Department publishes UAP file release 08: the government's verdict on AAWSAP, the CIA in 1952, and November 1957"
-  ]
+  ],
+  "top": 15,
+  "top_reason": "At Levelland, Texas, in November 1957 six separate sources said car engines and lights died near a glowing object; the Air Force officer suggested lightning but sent the case on as \"unresolved\".",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "DOW-UAP-D192",
@@ -6655,7 +6718,10 @@
   "events": [
    "Washington, D.C., UFO incident",
    "War Department publishes UAP file release 09: Washington DC 1952 and pilot safety reports"
-  ]
+  ],
+  "top": 3,
+  "top_reason": "The first Washington DC night, 19 to 20 July 1952: airport radar, tower staff and airline pilots reported objects at the same time, although a second radar saw almost nothing.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D217",
@@ -6851,7 +6917,10 @@
   "verdict": "no verdict",
   "events": [
    "Washington, D.C., UFO incident"
-  ]
+  ],
+  "top": 2,
+  "top_reason": "On 26 to 27 July 1952 two separate radars near Washington DC tracked up to 12 unknown blips at once, and the base report says no weather condition was known that could explain them.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D227",
@@ -7547,7 +7616,10 @@
    "USA"
   ],
   "verdict": "finding",
-  "events": []
+  "events": [],
+  "top": 22,
+  "top_reason": "A piece of material sent in as possible UFO debris in 1952 was tested by an Air Force laboratory and found to look like waste slag from a steel furnace.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D262",
@@ -7651,7 +7723,10 @@
   "events": [
    "Washington, D.C., UFO incident",
    "War Department publishes UAP file release 09: Washington DC 1952 and pilot safety reports"
-  ]
+  ],
+  "top": 14,
+  "top_reason": "The main Air Force file on Washington DC 1952 gives the official answer, radar beams bent by layers of warm air, while its own technical memo says a final explanation was not possible.",
+  "top_group": "Key official verdict"
  },
  {
   "id": "DOW-UAP-D266",
@@ -7787,7 +7862,10 @@
   "events": [
    "Testimony under oath. Ryan “FOBS” Graves, a former F-18 pilot in the U.S. Navy with over a decade of service UAP (Unidentified Aerial Phenomena) events that he witnessed during my service. #new #alien (2023-08-10)",
    "Navy jet crews begin reporting small objects in training airspace off Virginia"
-  ]
+  ],
+  "top": 17,
+  "top_reason": "In April 2014 a Navy crew off Virginia found two objects standing still at height and confirmed them with a heat camera; their commander wrote that a mid-air crash was only a matter of time.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D271",
@@ -7845,7 +7923,10 @@
    "Testimony under oath. Ryan “FOBS” Graves, a former F-18 pilot in the U.S. Navy with over a decade of service UAP (Unidentified Aerial Phenomena) events that he witnessed during my service. #new #alien (2023-08-10)",
    "War Department publishes UAP file release 09: Washington DC 1952 and pilot safety reports",
    "Navy jet crews begin reporting small objects in training airspace off Virginia"
-  ]
+  ],
+  "top": 8,
+  "top_reason": "In April 2014 two Navy jets off Virginia held a still object on radar and on a missile's heat seeker, flew 200 feet under it, and never saw it by eye.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-D273",
@@ -7957,7 +8038,10 @@
   "verdict": "no verdict",
   "events": [
    "War Department publishes UAP file release 09: Washington DC 1952 and pilot safety reports"
-  ]
+  ],
+  "top": 16,
+  "top_reason": "Holds the Sandy Hook, New Jersey, case of September 1951: two jet pilots chased a silver disc while Army radar tracked something at over 700 miles an hour, and air defence had no explanation.",
+  "top_group": "Unexplained, several sensors"
  },
  {
   "id": "DOW-UAP-PR019",
@@ -11208,7 +11292,10 @@
    "USA"
   ],
   "verdict": "claim only",
-  "events": []
+  "events": [],
+  "top": 24,
+  "top_reason": "In November 2015 two different aircraft reported six small black objects in military training airspace off Virginia, one of twelve air traffic reports from 2015 to 2024 with no finding.",
+  "top_group": "Unexplained, trained witnesses"
  },
  {
   "id": "FAA-UAP-D002",
@@ -13771,7 +13858,10 @@
    "USA"
   ],
   "verdict": "claim only",
-  "events": []
+  "events": [],
+  "top": 30,
+  "top_reason": "A 2006 email passes on a friend's story of an alien body near Minot Air Force Base in the 1960s; it is second-hand, names no source, and nothing in it was checked.",
+  "top_group": "Big claim, weak evidence"
  },
  {
   "id": "NARA-UAP-D002",
