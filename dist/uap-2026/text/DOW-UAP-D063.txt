@@ -1,0 +1,333 @@
+=== page 1 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM ChiefofStaff
+Declassified on:16 March 2026
+FOUO / Privacy Acl applies
+Misrep4871281
+Narrative
+AT2249Z,  1.4aTOOKOFFFROMOKAS.AT2300Z  1.4a  HANDEDOVERFROMTHE
+LRE.FROM2338ZTO0825Z,  1.4a  FROM1319ZTO
+1855Z  1.4a  FROM0117ZTO1835Z  1.4a
+SUPPORTEDNAVCENTFOROPERATION  (b)(1)1.4a  JIVOARABIANGULF,STRAIT
+OFHORMUZANDGULFOFOMAN.SEEISRLINE1.AT0727Z,  RECEIVEDA
+1.4a
+GUARDCALL.SEEGUARDCALLLINE1.AT0854Z  1.4a  RECEIVEDAGUARD CALL.SEE
+GUARDCALLLINE2.AT1122Z  1.4a  RECEIVEDAGUARDCALL.SEEGUARDCALLLINE3.
+AT1236Z  1.4a  RECEIVEDAGUARDCALL.SEEGUARDCALLLINE4.AT1315Z  1.4a
+RECEIVEDGUARDCALL.SEEGUARDCALLLINE5.AT1829Z  1.4a  OBSERVEDXUAP,SEE
+OBSERVATIONLINE1.AT1835Z  1.4a  WASCLEAREDTORTB.AT1922Z  1.4a  HANDED
+BACKTOTHELRE.AT1953Z
+1.4a
+MISSIQNHOURS,17.3IMINTHOURS,1IMINTTASKINGPROSECUTED,15.3  1.4a  HOURS,3
+1.4a  IASKINGPROSECUTED,4TOTALTASKINGSPROSECUTED
+Admin
+CLASSIFICATION
+·Classification:
+·Associated Caveats:
+·Classification Source MS or Classification Guide ID):MULTIPLE SOURCES
+·Declassification Date(YYYYMMDD):20450301
+OPERATION
+Operation:  (b)(1)1.4a
+*Domain:AIR
+Operations Center:609th
+·Major Command (MAJCOM):AFCENT
+Combatant Command(COCOM):USCENTCOM
+MSGID
+·Report Type:MISREP
+·Originator(Unit or Sqnadron):482ATKS
+.Submit Date (Auto-generated):
+3.5c.(b)(6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000001
+
+=== page 2 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM ChiefofStaff
+Declassified on:16 March 2026
+FOUO / Privacy Acl applies
+MSNID
+TaskingOrder(ATO):DR
+·Mission Type:AREC
+·ATO MissionNumber:bl1)1.4
+·Country Tasked:US-UNITED STATES
+·ServiceTasked:A-AIRFORCE
+Poc
+POC
+·Rank:AlC
+·FullName5c.(b)3）.130b.（b)6)
+·Unit:482ATKS
+·Wing:432AEW
+Phone Number:
+3.5c.(b)6)
+Email:
+3.5c.(b)6)
+Service:Air Force
+·Operations Center:609 CAOC
+0
+·Rank:Ctr
+Full Name:3.5c.(b)(6)
+·Unit:PAROC
+Wing: Other
+Phone Number:3.5c.(b6)
+·Email:
+3.5c(b6)
+Service:AirForce
+·Operations Center: Other
+APPROVER
+Rank:Capt
+Full Namg.(b)3).130b.(b6)
+·Unit:609AOCISRD Unit Support
+·Wing: Other
+Phone Number:
+3.5c.(b)6)
+Email:
+3.5c.(b)(6)
+Service:AirForce
+·Operations Center:609 CAOC
+3.5c.(b6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000002
+
+=== page 3 ===
+Declassified by MG Richard A. Harrison
+USCENTCOM ChiefofStaff
+Declassified on:16 March 2026
+FoUO / Privacy Acl applies
+INGEST
+·Rank:
+·Full Name:
+.Unit:
+.Wing:
+·Phone Number:
+·Email:
+.Service:
+.Operations Center:
+ACEQUIP
+ACEQUIP
+·Aircraft Callsign
+1.4a
+·Radar Name or Destination:-
+·Radar Software Load or Mission Data:-
+·Radar Warning Receiver (RWR) Name or Designator:-
+·RWR Software Load or Mission Data:-
+·MWS Name or Designator:-
+·MwS SoftwareLoadorMissionData:-
+·IRCM Name orDesignator:-
+·IRCM SoftwareLoad or Mission Data:
+·ECM Name or Designator:-
+·ECM Software Load or Mission Data:-
+.CMD Name or Designator:-
+·Chaff Designator:-
+·Num Chaff or Cartridges:-
+·Flare Designator:-
+·Num Flares:-
+·Towed Decoy Name or Designator:-
+·Towed Decoy Software Load orMission Data:-
+·Num Towed Decoys:-
+Type of Radar-Guided AAM:-
+.Num Radar-Guided AAM:-
+·Type ofIR-Guided AAM:-
+Num IR-Guided AAM:-
+·Gun Name or Designator:
+·Num Gun Rounds:-
+·Air-to-Ground Wpn to Include Num of Each:1.4(a)
+·TGTPod NameorDesignator:ANDAS4
+Additional Avionics:AH-BS_WARIO
+3.5c.(b)6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUOPAapplies  03/16/26000003
+
+=== page 4 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM Chiefof Staff
+Declassified on.16 March 2026
+FoUO/ Piivacy   Acl applles
+Data Link:-
+.Gentext:-
+Timeline
+Landing
+·Last Land Location(ICAO Code):OKAS
+·LastLand Time:021953:00ZOCT20
+Last Engine Shutdown Time:022003:00ZOCT20
+*Total Mission Time:21 hours 4minutes
+*Gentext/Additional Details:-
+Takeoff
+.Callsign:
+1.4a
+Number ofAircraft: 1
+Asset Type(AircraL4a.(b)）1.4g
+·Aircraft Tai Number)4a.(b)1.4g
+·Takeoff Location(ICAO Code):OKAS
+·TakcoffTimeDTG:012249:00ZOCT20
+Mode3(IFFCodes):-
+·Gentext/Additional Details:-
+·Mission Canceled:
+On Station
+·TimeOnStationDTG:012300:00ZOCT20
+Callsign
+1.48
+·JTAR Number:-
+·Killbox(Location):-
+·Mission Type:AREC
+*JTAC Callsign!-
+·Gentext/Additional Details:-
+·Did not Arrive On Station:
+ISR
+·Time-0nStationDTG:020117:00ZOCT20
+·Time-ofIStationDTG:021835:00ZOCT20
+·Aircraft Callsign:  1.4a
+·Msn Type:AREC
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000004
+
+=== page 5 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM ChiefofStaff
+Declassified on:16 March2026
+FOUO / Privacy Acl applies
+·Primary Sensor:ANDAS4
+·SensorsAvailable:AHGMESH
+·Tasking Type:PLANNED
+·Tasking or Request Number(JTAR#,AEM#,PRI#,or TIC#):-
+BE Number (ir NTISR):-
+·Tasked StartPoint:39RWK711ka(111.4a
+ActivityDescription:ISR
+·FMV or Image File Name (if NTISR):-
+GENTEXT/ISR
+Gentext:  COORDINATEDWITHNAVCENT24HOURSPRIOR
+1.4a
+TO TAKEOFF.PRECOORDWASSATISFACTORY.AT0117Z1.4aARRIVEDONSTATIONISO
+NAVCENTFOROPERATION  TOCHARACTERIZEIRINVRGCNVESSELS,
+(b1)1.4a
+UASACTIVITY,ACTIVITYOUTSIDEOFPORTS,ANDTOESTABLISHPATTERNOFLIFE.
+FROM0117ZTO1835Z
+1.4a  CONDUCTEDSCANSIAWTHETARGETDECKINTHE
+MUSAISLANDAIRFIELD.AT1344Z  1.48  DBSERVED1XU/IAIRCRAFTATABUMUSA
+OBSERVEDIXPOSS
+1.4a
+RECEIVEDAGUARD
+1.4a
+CALL.SEEGUARDCALLLINE1.AT0854Z
+1.4a  RECEIVEDAGUARDCALL.SEE
+GUARDCALLLINE2.AT1122Z  RECEIVEDAGUARDCALL.SEEGUARDCALLLINE3.
+1.4a
+AT1236Z,  1.4a  RECEIVEDAGUARDCALL.SEEGUARDCALLLINE4.AT1835Z  WAS
+1.4a
+CLEAREDOFFTASKINGANDRETURNEDTOBASE(RTB)
+ISRASSETUTILIZATION
+Supported Unit:NAVCENT
+Supported Operation:OPERATION
+(b)1)1.4a
+Precoord Time:24HOURS
+Precoord Effectiveness:SATISFACTORY
+WEATHER
+Weather:(U)HEAVYHAZEPRECLUDEDIMINTANALYSIS
+EFFECTIVENESS
+Tasker:
+·Intel Gap Filled?: No
+.Gentext:-
+3.5c_(h)6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000005
+
+=== page 6 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM ChiefofStaff
+Declassified on:16 March 2026
+FoUo/Pivacy   Acl applles
+OffStation
+·TimeOffStationDTG:021922:00ZOCT20
+·Total TimeOnStation:20hours22minutes
+GUARDCALL
+·GUARDCALLDTG:020727:00ZOCT20
+·Aircraft Callsign:
+1.4a
+·Ground Station Cailsign:
+1.4a,1.4g
+·AircraftLocation:40RCP76(1)1(114a
+·AircraftHeading:020M
+·AircraftAItitude:FL180
+Aircraft Airspeed:-
+Number of Calls Noted from the Same Agency:1
+GuardcallTone:PROFESSIONAL
+GENTEXT/GUARDCALL
+Gentext:  AT0727Z  1.4a  WASHAILEDONGUARD  (b)（1)1.4a,(b)(1)1.4g
+RESPONDEDWITHSTANDARD
+DEFENSE.ORDERSGIVEN:STANDARDCALL  1.4a
+RESPONSEI.NOIMPACTTOTHEMISSION
+GUARDCALL
+·GUARDCALLDTG:020854:00ZOCT20
+·Aircraft Callsign
+1.4a
+·Ground Station Callsign
+1.4a,1.4g
+AircraftLocation:40RDP781114a
+·Aircraff Heading:145 M
+·AircraftAltitude:FL180
+*Aircraft Airspeed:-
+·Number of Calls Noted from the Same Agency:
+·Guardcall Tone:PROFESSIONAL
+GENTEXT/GUARDCALL
+Gentext:  (b)(1)1.4a.(b)(1)1.4g
+AT0854Z  1.4a  WASHAILEDONGUARD
+DEFENSE.ORDERSGIVEN:STANDARD CALL  RESPONDEDWITHSTANDARD
+1.4a
+RESPONSEI.NOIMPACTTOTHEMISSION
+GUARDCALL
+3.5c(b6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000006
+
+=== page 7 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM Chiefof Staff
+Declassified on.16 March 2026
+FOUO/ Pvacy   Acl applles
+·GUARDCALLDTG:021I22:00ZOCT20
+·Aircraft Callsign
+14a
+Ground Station Callsign:  1.4a,1.4g
+Aircraft Location:40RCQ711（1)14a
+·Aircraft Heading:264M
+Aircraft Altitude:FL160
+·Aircraft Airspeed:-
+·Number of Calls Noted from the Same Agency: 1
+Guardcall Tone:Directive
+GENTEXT/GUARDCALL
+.Gentext:  AT1122Z  1.4a  WASHAILEDONGUARD  (b）(1)1.4a,(b)(1)1.4g
+DEFENSE.ORDERSGIVEN:STANDARD CALI  1.4a  RESPONDEDWITHSTANDARD
+RESPONSE1.NOIMPACTTOTHEMISSION
+GUARDCALL
+·GUARDCALLDTG:021236:00ZOCT20
+Aircraft Callsign  14a
+·Ground Station Callsign;  1.4日,1.4g
+AircraftLocation:40RCP36k11114a
+·Aircraft Heading:128 M
+AircraftAltitude:FL160
+Aircraft Airspeed:-
+·Number of CallsNoted from the Same Agency:1
+·Guardcall Tone:Professional
+GENTEXT/GUARDCALL
+(b）（1)1.4a,(b)(1)1.4g
+*Gentext:(S//RELAT 1236Z,  1.4a  WASHAILEDONGUARD
+DEFENSE.ORDERSGIVEN:STANDARD CALL  1.4a  RESPONDEDWITHSTANDARD
+RESPONSE1.NOIMPACTTOTHEMISSION
+GUARDCALL
+·GUARDCALLDTG:021315:00ZOCT20
+·Aircraft Callsign:  1.4a
+Ground Station Callsign
+1.4a,1.4g
+AircraftLocation:40RCP1114a
+AircraftHeading:227M
+·AircraftAltitude:FL160
+Aircraft Airspeed:-
+3.5c.(b)(6)
+USCENTCOMMDR26-0028  Approved for Release to AARO-FOUO/PA applies  03/16/26000007
+
+=== page 8 ===
+Declassified by MG Richard A.Harrison
+USCENTCOM Chiefof Staff
+Declassified on:16 March 2026
+Fouo/ Privacy  Acl applle
+·Number of Calls Noted from the Same Agency: 1
+·Guardcall Tone:Directive
+GENTEXT/GUARDCALL
+(b)（1)1.4a,(b)(1)1.4g
+"Gentext:  AT1315Z,1.4aWASHAILEDONGUARD
+DEFENSE.ORDERSGIVEN:STANDARDCALL  1.4a  RESPONDEDWITHSTANDARD
+3.5c.(h)6)
+USCENTCOMMDR26-0028  ApprovedforReleasetoAARO-FOUO/PAapplies  03/16/26000008
