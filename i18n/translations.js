@@ -21,6 +21,9 @@ const translations = {
         uapFiles: "📂 UFO FILES 2026",
         backToIndex: "← Back to Index",
         backToViewer: "← Back to Main Viewer",
+        networkGraph: "NETWORK GRAPH",
+        geoTimeline: "GEOTIMELINE",
+        about: "ABOUT",
         
         // Filters
         filters: "FILTERS",
@@ -121,6 +124,9 @@ const translations = {
         uapFiles: "📂 2026 UFO 文件",
         backToIndex: "← 返回索引",
         backToViewer: "← 返回主查看器",
+        networkGraph: "网络图",
+        geoTimeline: "地理时间线",
+        about: "关于",
         
         // Filters
         filters: "筛选器",
@@ -221,6 +227,9 @@ const translations = {
         uapFiles: "📂 ARCHIVOS OVNI 2026",
         backToIndex: "← Volver al Índice",
         backToViewer: "← Volver al Visor Principal",
+        networkGraph: "GRÁFICO DE RED",
+        geoTimeline: "LÍNEA TIEMPO GEO",
+        about: "ACERCA DE",
         
         // Filters
         filters: "FILTROS",
@@ -321,6 +330,9 @@ const translations = {
         uapFiles: "📂 ملفات الأجسام الطائرة 2026",
         backToIndex: "← العودة إلى الفهرس",
         backToViewer: "← العودة إلى العارض الرئيسي",
+        networkGraph: "الرسم الشبكي",
+        geoTimeline: "الجدول الزمني الجغرافي",
+        about: "حول",
         
         // Filters
         filters: "المرشحات",
@@ -421,6 +433,9 @@ const translations = {
         uapFiles: "📂 ARQUIVOS ÓVNI 2026",
         backToIndex: "← Voltar ao Índice",
         backToViewer: "← Voltar ao Visualizador Principal",
+        networkGraph: "GRÁFICO DE REDE",
+        geoTimeline: "LINHA TEMPO GEO",
+        about: "SOBRE",
         
         // Filters
         filters: "FILTROS",
