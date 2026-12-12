@@ -93,6 +93,18 @@
         mark { background: rgba(227, 179, 65, 0.35); color: #fff; border-bottom: 2px solid var(--yellow); padding: 0 1px; }
         mark.current { background: rgba(219, 97, 162, 0.45); border-bottom-color: var(--magenta); }
         #more { margin: 16px auto; display: block; }
+        /* get the data */
+        .getdata-top { margin-top: 10px; }
+        a.getdata-btn { display: inline-block; text-decoration: none; color: var(--text); border-color: var(--cyan); min-height: 0; padding: 6px 14px; }
+        a.getdata-btn:hover { border-color: var(--yellow); }
+        .getdata { max-width: 1200px; margin: 30px auto 10px; padding: 20px; background: var(--panel); border: 1px solid var(--line);
+                   border-top: 4px solid var(--cyan); border-radius: 6px; line-height: 1.6; font-size: 15px; }
+        .getdata h2 { font-size: 22px; margin-bottom: 8px; }
+        .getdata h3 { font-size: 17px; margin: 18px 0 6px; color: #e6edf3; }
+        .getdata ol, .getdata ul { padding-left: 24px; }
+        .getdata li { margin: 6px 0; }
+        .getdata pre { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; overflow-x: auto; margin: 6px 0; }
+        .getdata code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; }
         /* top findings: a star, a label and a thick yellow edge, so colour is never the only signal */
         .top-toggle[aria-pressed="true"] { border: 2px solid var(--yellow); box-shadow: inset 0 -3px 0 var(--yellow); font-weight: 600; }
         .result.top { border-left: 8px double var(--yellow); }
@@ -147,6 +159,7 @@
             <p>Search every file in the US government's 2026 UFO/UAP releases: titles, plain-language summaries and the full text.
                Each result links to the original file on war.gov, to its text, and to the matching events in our chronology.
                Switch to <b>Connections</b> to see how the files link to events, places, agencies and releases.</p>
+            <p class="getdata-top"><a class="btn getdata-btn" href="#get-data" data-i18n="getData">⬇️ Get the data</a></p>
         </div>
         <div id="languageSwitcherContainer"></div>
     </div>
@@ -198,6 +211,53 @@
             <div id="graph"></div>
         </div>
         <aside id="side"><h3>Click a dot or shape</h3><p class="meta">It lists the files linked to it. The graph shows the files that match your search and filters.</p></aside>
+    </section>
+
+    <section id="get-data" class="getdata" aria-labelledby="getDataTitle">
+        <h2 id="getDataTitle" data-i18n="getDataTitle">⬇️ Get the data</h2>
+        <p>Everything this page searches is free to download: the list of all 602 items, the text of the 416 documents
+           and a plain-language summary of each item.</p>
+
+        <h3 data-i18n="getDataEasy">The easy way: download one zip file</h3>
+        <ol>
+            <li>Click <a class="btn getdata-btn" href="https://github.com/unclebulgaria9001/disclosureparty/releases/latest/download/uap-2026-data.zip">⬇️ Download uap-2026-data.zip</a> (about 10 MB).</li>
+            <li>Unzip it: on Windows, right-click the file and choose <b>Extract All</b>; on a Mac, double-click it.</li>
+            <li>Open <b>files.json</b> in your web browser (drag it onto a browser window), or open any <b>.txt</b> or
+                <b>.md</b> file in Notepad, TextEdit or any text editor. The folder has a README.txt that explains each part.</li>
+        </ol>
+
+        <h3 data-i18n="getDataWhat">What's in it</h3>
+        <ul>
+            <li><b>files.json</b>: one entry for each of the 602 items (documents, videos, pictures and sound), with its title,
+                agency, release, dates, page count, kind of file, places, tags and the link to the original.</li>
+            <li><b>text/</b>: the text of the 416 documents, one .txt file each. Each page starts with a line like
+                <code>=== page 3 ===</code>. The text was read by machine from old scans, so some of it is garbled.</li>
+            <li><b>summaries/</b>: a plain-language summary of each item (602 files), plus one list for each of the 9 releases.</li>
+            <li><b>search-index/</b> (on GitHub only, not in the zip): the word index this page uses to search quickly.</li>
+        </ul>
+        <p>The original files are <b>not</b> stored here. They stay on <a href="https://www.war.gov" target="_blank" rel="noopener noreferrer">war.gov</a>
+           (documents and pictures) and <a href="https://www.dvidshub.net" target="_blank" rel="noopener noreferrer">dvidshub.net</a>
+           (video and sound); files.json links to each one. Personal email addresses and phone numbers were removed from the text;
+           office numbers printed in the official papers were left in.</p>
+
+        <h3 data-i18n="getDataLinks">Direct links</h3>
+        <ul>
+            <li><a href="dist/uap-2026/files.json">files.json on this site</a></li>
+            <li><a href="https://github.com/unclebulgaria9001/disclosureparty/tree/main/dist/uap-2026" target="_blank" rel="noopener noreferrer">Browse the folder on GitHub</a></li>
+            <li><a href="https://github.com/unclebulgaria9001/disclosureparty/releases/latest/download/uap-2026-data.zip">The zip file (latest version)</a></li>
+        </ul>
+
+        <h3 data-i18n="getDataGit">For programmers: with git</h3>
+        <p>The whole site and its data:</p>
+        <pre><code>git clone https://github.com/unclebulgaria9001/disclosureparty.git</code></pre>
+        <p>Only the UFO files data (a "sparse checkout", which downloads just that folder):</p>
+        <pre><code>git clone --filter=blob:none --sparse https://github.com/unclebulgaria9001/disclosureparty.git
+cd disclosureparty
+git sparse-checkout set dist/uap-2026</code></pre>
+
+        <h3 data-i18n="getDataReuse">Can I reuse it?</h3>
+        <p>The government files are US public records. This project's README says its own work is public domain
+           (CC0 1.0); there is no separate licence file yet.</p>
     </section>
 
     <div id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
