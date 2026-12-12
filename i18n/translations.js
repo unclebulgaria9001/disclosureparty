@@ -18,6 +18,7 @@ const translations = {
         inbound: "INBOUND",
         arecibo: "ARECIBO 1974",
         timelineViz: "TIMELINE VIZ",
+        uapFiles: "📂 UFO FILES 2026",
         backToIndex: "← Back to Index",
         backToViewer: "← Back to Main Viewer",
         
@@ -117,6 +118,7 @@ const translations = {
         inbound: "接收",
         arecibo: "阿雷西博 1974",
         timelineViz: "时间线可视化",
+        uapFiles: "📂 2026 UFO 文件",
         backToIndex: "← 返回索引",
         backToViewer: "← 返回主查看器",
         
@@ -216,6 +218,7 @@ const translations = {
         inbound: "ENTRANTE",
         arecibo: "ARECIBO 1974",
         timelineViz: "VIZ LÍNEA TIEMPO",
+        uapFiles: "📂 ARCHIVOS OVNI 2026",
         backToIndex: "← Volver al Índice",
         backToViewer: "← Volver al Visor Principal",
         
@@ -315,6 +318,7 @@ const translations = {
         inbound: "وارد",
         arecibo: "أريسيبو 1974",
         timelineViz: "تصور الجدول الزمني",
+        uapFiles: "📂 ملفات الأجسام الطائرة 2026",
         backToIndex: "← العودة إلى الفهرس",
         backToViewer: "← العودة إلى العارض الرئيسي",
         
@@ -414,6 +418,7 @@ const translations = {
         inbound: "ENTRADA",
         arecibo: "ARECIBO 1974",
         timelineViz: "VIZ LINHA TEMPO",
+        uapFiles: "📂 ARQUIVOS ÓVNI 2026",
         backToIndex: "← Voltar ao Índice",
         backToViewer: "← Voltar ao Visualizador Principal",
         

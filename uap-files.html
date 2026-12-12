@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 UFO Files - Search and Connections | UAP Disclosure Database</title>
+    <meta name="description" content="Search all of the US government's 2026 UFO/UAP file releases by title, summary and full text, and see how the files connect to events, places, agencies and releases.">
+    <link rel="manifest" href="manifest.json?v=20260103">
+    <link rel="icon" href="icon-192.png">
+    <link rel="stylesheet" href="i18n/language-switcher.css">
+    <script src="i18n/translations.js"></script>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        [hidden] { display: none !important; }
+        :root {
+            --bg: #0d1117; --panel: #161b22; --raised: #21262d; --line: #30363d;
+            --text: #c9d1d9; --dim: #8b949e; --blue: #58a6ff;
+            /* the three signal colours of this page: never red or green alone */
+            --cyan: #39c5cf; --yellow: #e3b341; --magenta: #db61a2;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+            color: var(--text); min-height: 100vh;
+        }
+        a { color: var(--blue); }
+        .header {
+            background: rgba(22, 27, 34, 0.95); border-bottom: 1px solid var(--line);
+            padding: 20px; display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap;
+        }
+        .header h1 {
+            font-size: 28px; font-weight: 700; margin-bottom: 8px;
+            background: linear-gradient(135deg, #58a6ff 0%, #79c0ff 100%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .header p { color: var(--dim); font-size: 14px; max-width: 820px; line-height: 1.5; }
+        .tabs {
+            display: flex; justify-content: center; gap: 10px; padding: 20px; flex-wrap: wrap;
+            background: var(--panel); border-bottom: 1px solid var(--line);
+        }
+        .tab {
+            padding: 12px 24px; background: var(--raised); border: 1px solid var(--line); border-radius: 6px;
+            cursor: pointer; font-weight: 500; color: var(--text); min-height: 44px;
+            display: flex; align-items: center; justify-content: center; text-decoration: none;
+        }
+        .tab:hover { background: var(--line); border-color: var(--blue); }
+        .tab.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+        .controls { max-width: 1200px; margin: 0 auto; padding: 20px 20px 0; }
+        .searchrow { display: flex; gap: 10px; flex-wrap: wrap; }
+        #q {
+            flex: 1; min-width: 240px; padding: 12px 14px; font-size: 16px; color: var(--text);
+            background: var(--bg); border: 1px solid var(--line); border-radius: 6px;
+        }
+        #q:focus { outline: 2px solid var(--cyan); border-color: var(--cyan); }
+        .viewswitch { display: flex; gap: 6px; }
+        .viewswitch button, .btn {
+            padding: 10px 16px; background: var(--raised); color: var(--text); border: 1px solid var(--line);
+            border-radius: 6px; cursor: pointer; font-size: 14px; min-height: 44px;
+        }
+        .viewswitch button[aria-pressed="true"] { border-color: var(--cyan); box-shadow: inset 0 -3px 0 var(--cyan); }
+        .btn:hover, .viewswitch button:hover { border-color: var(--blue); }
+        .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+        .filters label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--dim); }
+        .filters select {
+            padding: 8px; background: var(--raised); color: var(--text); border: 1px solid var(--line);
+            border-radius: 6px; min-width: 150px; font-size: 14px;
+        }
+        #status { color: var(--dim); font-size: 14px; margin: 14px 0 0; min-height: 20px; }
+        #status.warn { color: var(--yellow); }
+
+        main { max-width: 1200px; margin: 0 auto; padding: 10px 20px 40px; }
+        .result {
+            background: rgba(22, 27, 34, 0.9); border: 1px solid var(--line); border-left: 4px solid var(--cyan);
+            border-radius: 6px; padding: 16px; margin: 12px 0;
+        }
+        .result h2 { font-size: 17px; margin-bottom: 6px; color: #e6edf3; }
+        .meta { color: var(--dim); font-size: 13px; margin-bottom: 8px; }
+        .meta .chip, .chip {
+            display: inline-block; border: 1px solid var(--line); border-radius: 12px; padding: 1px 8px;
+            margin: 2px 4px 2px 0; font-size: 12px; color: var(--text);
+        }
+        .chip.place { border-color: var(--cyan); }
+        .chip.tag { border-color: var(--magenta); }
+        .summary { line-height: 1.55; font-size: 14px; }
+        .snippet {
+            margin-top: 8px; padding: 8px 10px; background: var(--bg); border-left: 3px solid var(--yellow);
+            font-size: 13px; line-height: 1.5; color: var(--text); white-space: pre-wrap;
+        }
+        .snippet .where { color: var(--yellow); font-weight: 600; margin-right: 6px; }
+        .links { margin-top: 10px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; }
+        mark { background: rgba(227, 179, 65, 0.35); color: #fff; border-bottom: 2px solid var(--yellow); padding: 0 1px; }
+        mark.current { background: rgba(219, 97, 162, 0.45); border-bottom-color: var(--magenta); }
+        #more { margin: 16px auto; display: block; }
+        .empty { color: var(--dim); padding: 30px 0; text-align: center; }
+
+        /* graph */
+        #graphwrap { display: none; max-width: none; padding: 10px 20px 20px; }
+        #graphwrap.on { display: grid; grid-template-columns: 1fr 340px; gap: 14px; }
+        #graph { height: calc(100vh - 330px); min-height: 460px; background: rgba(13, 17, 23, 0.8); border: 1px solid var(--line); border-radius: 6px; }
+        #side { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px; overflow: auto; max-height: calc(100vh - 330px); min-height: 460px; }
+        #side h3 { font-size: 15px; margin-bottom: 8px; }
+        #side .item { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+        .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--dim); margin: 0 0 8px; }
+        .legend span::before { margin-right: 4px; }
+        .lg-file::before { content: "●"; color: #8b949e; }
+        .lg-agency::before { content: "■"; color: var(--yellow); }
+        .lg-release::before { content: "◆"; color: var(--magenta); }
+        .lg-place::before { content: "▲"; color: var(--cyan); }
+        .lg-event::before { content: "★"; color: #e6edf3; }
+        @media (max-width: 900px) { #graphwrap.on { grid-template-columns: 1fr; } #side { max-height: none; min-height: 0; } }
+
+        /* reader */
+        #reader {
+            position: fixed; inset: 0; background: rgba(1, 4, 9, 0.85); z-index: 2000; display: none;
+        }
+        #reader.on { display: flex; justify-content: center; }
+        #reader .box {
+            background: var(--panel); border: 1px solid var(--line); width: min(900px, 100%); margin: 20px; border-radius: 8px;
+            display: flex; flex-direction: column; max-height: calc(100vh - 40px);
+        }
+        #reader header { padding: 12px 16px; border-bottom: 1px solid var(--line); display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        #reader header h2 { font-size: 16px; flex: 1; min-width: 200px; }
+        #readerBody { overflow: auto; padding: 16px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; line-height: 1.6; }
+        .page { white-space: pre-wrap; padding-bottom: 18px; border-bottom: 1px dashed var(--line); margin-bottom: 18px; }
+        .page h4 { font-family: inherit; color: var(--cyan); margin-bottom: 6px; position: sticky; top: -16px; background: var(--panel); padding: 4px 0; }
+        footer.site { text-align: center; color: var(--dim); font-size: 13px; padding: 20px; border-top: 1px solid var(--line); }
+        :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>📂 2026 UFO Files</h1>
+            <p>Search every file in the US government's 2026 UFO/UAP releases: titles, plain-language summaries and the full text.
+               Each result links to the original file on war.gov, to its text, and to the matching events in our chronology.
+               Switch to <b>Connections</b> to see how the files link to events, places, agencies and releases.</p>
+        </div>
+        <div id="languageSwitcherContainer"></div>
+    </div>
+
+    <div class="tabs">
+        <a class="tab" href="viewer.html#contact" data-i18n="requestContact">📡 NHI MESSAGE</a>
+        <a class="tab" href="timeline.html#chronology" data-i18n="chronology">📋 CHRONOLOGY</a>
+        <a class="tab" href="timeline.html" data-i18n="timelineViz">📊 TIMELINE VIZ</a>
+        <a class="tab" href="network-graph.html">🕸️ NETWORK GRAPH</a>
+        <a class="tab active" href="uap-files.html" data-i18n="uapFiles">📂 UFO FILES 2026</a>
+        <a class="tab" href="timeline.html#map">🗺️ GEOTIMELINE</a>
+        <a class="tab" href="about.html">ℹ️ ABOUT</a>
+    </div>
+
+    <div class="controls">
+        <div class="searchrow">
+            <input id="q" type="search" autocomplete="off" aria-label="Search the files"
+                   placeholder="Search titles, summaries and full text, for example: Malmstrom radar">
+            <div class="viewswitch" role="group" aria-label="View">
+                <button id="viewList" type="button" aria-pressed="true">☰ List</button>
+                <button id="viewGraph" type="button" aria-pressed="false">🕸️ Connections</button>
+            </div>
+        </div>
+        <div class="filters">
+            <label>Release <select id="f-release"><option value="">all releases</option></select></label>
+            <label>Agency <select id="f-agency"><option value="">all agencies</option></select></label>
+            <label>Decade of the document <select id="f-decade"><option value="">any decade</option></select></label>
+            <label>Kind of file <select id="f-type"><option value="">any kind</option></select></label>
+            <label id="verdictBox" hidden>Verdict <select id="f-verdict"><option value="">any verdict</option></select></label>
+            <button id="clear" class="btn" type="button">Clear search</button>
+        </div>
+        <p id="status" role="status">Loading the file list…</p>
+    </div>
+
+    <main id="listwrap">
+        <div id="results"></div>
+        <button id="more" class="btn" type="button" hidden>Show 25 more</button>
+    </main>
+
+    <section id="graphwrap" aria-label="Connections between the files">
+        <div>
+            <div class="legend">
+                <span class="lg-file">a file</span><span class="lg-agency">agency</span><span class="lg-release">release</span>
+                <span class="lg-place">place</span><span class="lg-event">chronology event</span>
+            </div>
+            <div id="graph"></div>
+        </div>
+        <aside id="side"><h3>Click a dot or shape</h3><p class="meta">It lists the files linked to it. The graph shows the files that match your search and filters.</p></aside>
+    </section>
+
+    <div id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+        <div class="box">
+            <header>
+                <h2 id="readerTitle">File text</h2>
+                <button id="prevHit" class="btn" type="button" title="Previous match">▲ Previous match</button>
+                <button id="nextHit" class="btn" type="button" title="Next match">▼ Next match</button>
+                <a id="readerOriginal" target="_blank" rel="noopener noreferrer">Original file (war.gov)</a>
+                <button id="closeReader" class="btn" type="button">✕ Close</button>
+            </header>
+            <div id="readerBody"></div>
+        </div>
+    </div>
+
+    <footer class="site">
+        Files are linked to war.gov; this site keeps only their text and summaries for searching.
+        <a href="about.html">About this site</a> •
+        <a href="https://github.com/unclebulgaria9001/disclosureparty/issues/new?template=correction.md">Report a mistake</a>
+    </footer>
+
+    <script src="js/uap-files.js"></script>
+</body>
+</html>
